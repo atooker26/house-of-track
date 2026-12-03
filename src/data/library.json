@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:49:08.263Z",
+  "generatedAt": "2026-12-03T06:45:38.280Z",
   "source": "youtube:data-api-v3",
   "runId": null,
   "quotaUnits": 82,
@@ -42,7 +42,7 @@
       "description": "Just running around the world. ",
       "avatar": "https://yt3.ggpht.com/PHy-OUtm6Sznye8_V-XEDcXooiDP-IS391OqG8MsEH_dNfQ8pBSwy6DppZQR9HQDOgbsnXIfUA=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 917000,
-      "videoCount": 757,
+      "videoCount": 759,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -112,7 +112,7 @@
       "description": "non elite runner who reviews shoes\n",
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3XwPwWSYZpWcrJ7xUZi4hj33WfMTkwsL4rDZL0C-MwQ=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 244000,
-      "videoCount": 3507,
+      "videoCount": 3508,
       "kind": "creative",
       "claimState": "unclaimed"
     },
@@ -154,7 +154,7 @@
       "description": "Trail runner & filmmaker, based in Vancouver, Canada.\n\nSubscribe to my newsletter or get in touch: http://jeffpelletier.com\n",
       "avatar": "https://yt3.ggpht.com/YLRllcd7Q0iPYDIkJjXGEiOiJStz4KK7iepwcfTVK0yveHKqFSaLVzTvvZ0anO-SeUlXs1jNCIE=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 176000,
-      "videoCount": 214,
+      "videoCount": 213,
       "kind": "creative",
       "claimState": "unclaimed"
     },
@@ -196,7 +196,7 @@
       "description": "I’m a 2:18 marathoner, 39 years old, with the goal of running 2:10 one day. This is my journey.\n\nFor the past 8 years I’ve studied the world’s best distance runners, learning everything I can from them and applying those lessons to my own training.\n\nI coach athletes for the 5k, 10k, half marathon and marathon all over the world. To enquire: https://sweatelite.co/coaching/personalized-1-1/\n\nMore in",
       "avatar": "https://yt3.ggpht.com/aMXszUuRPRTXMPdFeb0aEiG-66530HJ4aJoi5an4ckvxpjx2O6FWOkgOIjpBJxe6tUo6w7BKRQ=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 147000,
-      "videoCount": 426,
+      "videoCount": 428,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -307,7 +307,7 @@
       "url": "https://www.youtube.com/channel/UCm3ERqka5Tzpzdki3RAmKiQ",
       "description": "Mile World Record Holder | 222\nWorld Champion & Olympic Medalist",
       "avatar": "https://yt3.ggpht.com/k0VaGSjJwQfANf-bwiWh386WDHqjgrZZ0kM91wVaJTFQJrC9FCUyQIlaB4AQdKmbfd6UYfIc0A=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 33800,
+      "subscriberCount": 33900,
       "videoCount": 155,
       "kind": "athlete",
       "claimState": "unclaimed"
@@ -321,7 +321,7 @@
       "url": "https://www.youtube.com/@thecolehocker",
       "description": "Olympic Champion · 1500 m · Olympic Record Holder",
       "avatar": "https://yt3.ggpht.com/xMrCfPw4dXNAjt9TMNugWks4xFIDCB1biD3TlnoQVQTlb9ClzGz9qeg_H_4AAtpq7Svg6wSlk_E=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 23600,
+      "subscriberCount": 23700,
       "videoCount": 94,
       "kind": "athlete",
       "claimState": "unclaimed"
@@ -399,6 +399,44 @@
   ],
   "items": [
     {
+      "id": "ARWNvJIxHko",
+      "videoId": "ARWNvJIxHko",
+      "title": "Saucony Endorphin Zenith",
+      "url": "https://www.youtube.com/watch?v=ARWNvJIxHko",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-02T14:00:05.000Z",
+      "durationSeconds": 732,
+      "viewCount": 28444,
+      "kind": "video"
+    },
+    {
+      "id": "GVf_L9DCg14",
+      "videoId": "GVf_L9DCg14",
+      "title": "Valencia Marathon race practice - 5 days before sub 2:20 attempt",
+      "url": "https://www.youtube.com/watch?v=GVf_L9DCg14",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Matt Fox",
+        "slug": "matt-fox",
+        "handle": "SweatElite",
+        "url": "https://www.youtube.com/@SweatElite",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-02T05:56:20.000Z",
+      "durationSeconds": 585,
+      "viewCount": 6716,
+      "kind": "video"
+    },
+    {
       "id": "jmwYwfWqfdQ",
       "videoId": "jmwYwfWqfdQ",
       "title": "I bought the new Adidas EVO SL 2 - here’s my 100% honest review!",
@@ -414,45 +452,7 @@
       "athlete": null,
       "publishedAt": "2026-12-01T20:00:19.000Z",
       "durationSeconds": 709,
-      "viewCount": 66423,
-      "kind": "video"
-    },
-    {
-      "id": "0ZHKtlHg3Es",
-      "videoId": "0ZHKtlHg3Es",
-      "title": "New Balance Rebel Run v6",
-      "url": "https://www.youtube.com/watch?v=0ZHKtlHg3Es",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-12-01T14:00:27.000Z",
-      "durationSeconds": 881,
-      "viewCount": 36315,
-      "kind": "video"
-    },
-    {
-      "id": "xbPWjbjfHXs",
-      "videoId": "xbPWjbjfHXs",
-      "title": "Can we survive 22 miles?",
-      "url": "https://www.youtube.com/watch?v=xbPWjbjfHXs",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Allie Ostrander",
-        "slug": "allie-ostrander",
-        "handle": "allie_ostrander",
-        "url": "https://www.youtube.com/@allie_ostrander",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-30T15:41:46.000Z",
-      "durationSeconds": 61,
-      "viewCount": 63325,
+      "viewCount": 224921,
       "kind": "video"
     },
     {
@@ -471,7 +471,7 @@
       "athlete": null,
       "publishedAt": "2026-11-30T13:30:38.000Z",
       "durationSeconds": 1140,
-      "viewCount": 177066,
+      "viewCount": 218488,
       "kind": "video"
     },
     {
@@ -490,7 +490,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:26:50.000Z",
       "durationSeconds": 1525,
-      "viewCount": 1946,
+      "viewCount": 2090,
       "kind": "video"
     },
     {
@@ -509,7 +509,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:00:24.000Z",
       "durationSeconds": 923,
-      "viewCount": 207611,
+      "viewCount": 222073,
       "kind": "video"
     },
     {
@@ -528,7 +528,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:24:39.000Z",
       "durationSeconds": 2017,
-      "viewCount": 80655,
+      "viewCount": 90277,
       "kind": "video"
     },
     {
@@ -547,7 +547,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:00:08.000Z",
       "durationSeconds": 1098,
-      "viewCount": 34885,
+      "viewCount": 36750,
       "kind": "video"
     },
     {
@@ -566,7 +566,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T09:18:23.000Z",
       "durationSeconds": 597,
-      "viewCount": 4500,
+      "viewCount": 4933,
       "kind": "video"
     },
     {
@@ -585,26 +585,26 @@
       "athlete": null,
       "publishedAt": "2026-11-28T13:00:08.000Z",
       "durationSeconds": 1050,
-      "viewCount": 60955,
+      "viewCount": 66124,
       "kind": "video"
     },
     {
-      "id": "PRjEN1XTriM",
-      "videoId": "PRjEN1XTriM",
-      "title": "my goal is 2:19 at Valencia Marathon next week",
-      "url": "https://www.youtube.com/watch?v=PRjEN1XTriM",
+      "id": "wqVyZo7ovJs",
+      "videoId": "wqVyZo7ovJs",
+      "title": "My Hardest Marathon Workout Yet... With My Debut on the Line",
+      "url": "https://www.youtube.com/watch?v=wqVyZo7ovJs",
       "discipline": "Distance",
       "creator": {
-        "name": "Matt Fox",
-        "slug": "matt-fox",
-        "handle": "SweatElite",
-        "url": "https://www.youtube.com/@SweatElite",
+        "name": "Allie Ostrander",
+        "slug": "allie-ostrander",
+        "handle": "allie_ostrander",
+        "url": "https://www.youtube.com/@allie_ostrander",
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-27T17:19:35.000Z",
-      "durationSeconds": 773,
-      "viewCount": 11405,
+      "publishedAt": "2026-11-27T19:30:00.000Z",
+      "durationSeconds": 925,
+      "viewCount": 112496,
       "kind": "video"
     },
     {
@@ -623,26 +623,7 @@
       "athlete": null,
       "publishedAt": "2026-11-26T14:23:10.000Z",
       "durationSeconds": 935,
-      "viewCount": 34660,
-      "kind": "video"
-    },
-    {
-      "id": "qOXw7W3Idb8",
-      "videoId": "qOXw7W3Idb8",
-      "title": "The work doesn’t stop",
-      "url": "https://www.youtube.com/watch?v=qOXw7W3Idb8",
-      "discipline": "Field",
-      "creator": {
-        "name": "Tara & Hunter Woodhall",
-        "slug": "tara-hunter-woodhall",
-        "handle": "thewoodhalls",
-        "url": "https://www.youtube.com/@thewoodhalls",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-25T23:33:03.000Z",
-      "durationSeconds": 139,
-      "viewCount": 339370,
+      "viewCount": 36703,
       "kind": "video"
     },
     {
@@ -661,7 +642,7 @@
       "athlete": null,
       "publishedAt": "2026-11-25T18:13:36.000Z",
       "durationSeconds": 639,
-      "viewCount": 108657,
+      "viewCount": 116049,
       "kind": "video"
     },
     {
@@ -680,7 +661,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T21:05:05.000Z",
       "durationSeconds": 1207,
-      "viewCount": 36653,
+      "viewCount": 37315,
       "kind": "video"
     },
     {
@@ -699,7 +680,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T18:06:57.000Z",
       "durationSeconds": 1167,
-      "viewCount": 35409,
+      "viewCount": 35898,
       "kind": "video"
     },
     {
@@ -718,7 +699,7 @@
       "athlete": null,
       "publishedAt": "2026-11-17T18:16:33.000Z",
       "durationSeconds": 1903,
-      "viewCount": 286203,
+      "viewCount": 292952,
       "kind": "video"
     },
     {
@@ -737,7 +718,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T19:59:10.000Z",
       "durationSeconds": 1452,
-      "viewCount": 73071,
+      "viewCount": 74171,
       "kind": "video"
     },
     {
@@ -756,7 +737,7 @@
       "athlete": null,
       "publishedAt": "2026-11-10T13:17:54.000Z",
       "durationSeconds": 844,
-      "viewCount": 35494,
+      "viewCount": 35579,
       "kind": "video"
     },
     {
@@ -775,7 +756,7 @@
       "athlete": null,
       "publishedAt": "2026-11-05T12:00:01.000Z",
       "durationSeconds": 801,
-      "viewCount": 9644,
+      "viewCount": 9690,
       "kind": "video"
     },
     {
@@ -794,7 +775,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T17:07:17.000Z",
       "durationSeconds": 1014,
-      "viewCount": 62684,
+      "viewCount": 62872,
       "kind": "video"
     },
     {
@@ -813,7 +794,7 @@
       "athlete": null,
       "publishedAt": "2026-10-09T20:29:01.000Z",
       "durationSeconds": 3032,
-      "viewCount": 194069,
+      "viewCount": 194984,
       "kind": "video"
     },
     {
@@ -832,7 +813,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T16:07:23.000Z",
       "durationSeconds": 7387,
-      "viewCount": 3504,
+      "viewCount": 3505,
       "kind": "video"
     },
     {
@@ -870,7 +851,7 @@
       "athlete": null,
       "publishedAt": "2026-03-06T16:10:58.000Z",
       "durationSeconds": 1168,
-      "viewCount": 20388,
+      "viewCount": 20397,
       "kind": "video"
     },
     {
@@ -889,7 +870,7 @@
       "athlete": null,
       "publishedAt": "2026-02-22T15:08:07.000Z",
       "durationSeconds": 875,
-      "viewCount": 126001,
+      "viewCount": 126125,
       "kind": "video"
     },
     {
@@ -908,7 +889,45 @@
       "athlete": null,
       "publishedAt": "2025-10-17T13:00:55.000Z",
       "durationSeconds": 1110,
-      "viewCount": 727795,
+      "viewCount": 729147,
+      "kind": "video"
+    },
+    {
+      "id": "0ZHKtlHg3Es",
+      "videoId": "0ZHKtlHg3Es",
+      "title": "New Balance Rebel Run v6",
+      "url": "https://www.youtube.com/watch?v=0ZHKtlHg3Es",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-01T14:00:27.000Z",
+      "durationSeconds": 881,
+      "viewCount": 62867,
+      "kind": "video"
+    },
+    {
+      "id": "PRjEN1XTriM",
+      "videoId": "PRjEN1XTriM",
+      "title": "my goal is 2:19 at Valencia Marathon next week",
+      "url": "https://www.youtube.com/watch?v=PRjEN1XTriM",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Matt Fox",
+        "slug": "matt-fox",
+        "handle": "SweatElite",
+        "url": "https://www.youtube.com/@SweatElite",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-27T17:19:35.000Z",
+      "durationSeconds": 773,
+      "viewCount": 11894,
       "kind": "video"
     },
     {
@@ -927,52 +946,14 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:11:04.000Z",
       "durationSeconds": 831,
-      "viewCount": 107990,
+      "viewCount": 125443,
       "kind": "video"
     },
     {
-      "id": "oDI5VJj3pXg",
-      "videoId": "oDI5VJj3pXg",
-      "title": "turkey trot - nsm w5",
-      "url": "https://www.youtube.com/watch?v=oDI5VJj3pXg",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-27T21:17:40.000Z",
-      "durationSeconds": 1374,
-      "viewCount": 29265,
-      "kind": "video"
-    },
-    {
-      "id": "wqVyZo7ovJs",
-      "videoId": "wqVyZo7ovJs",
-      "title": "My Hardest Marathon Workout Yet... With My Debut on the Line",
-      "url": "https://www.youtube.com/watch?v=wqVyZo7ovJs",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Allie Ostrander",
-        "slug": "allie-ostrander",
-        "handle": "allie_ostrander",
-        "url": "https://www.youtube.com/@allie_ostrander",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-27T19:30:00.000Z",
-      "durationSeconds": 925,
-      "viewCount": 106737,
-      "kind": "video"
-    },
-    {
-      "id": "or1Elptttdc",
-      "videoId": "or1Elptttdc",
-      "title": "Simpler Times In The Fitness Industry…",
-      "url": "https://www.youtube.com/watch?v=or1Elptttdc",
+      "id": "BMu4DO3jlIs",
+      "videoId": "BMu4DO3jlIs",
+      "title": "A Full Day of Hybrid Training | LIFT, RUN, SHOOT",
+      "url": "https://www.youtube.com/watch?v=BMu4DO3jlIs",
       "discipline": "Distance",
       "creator": {
         "name": "Nick Bare",
@@ -982,9 +963,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-09T11:00:15.000Z",
-      "durationSeconds": 65,
-      "viewCount": 83368,
+      "publishedAt": "2026-11-07T13:58:01.000Z",
+      "durationSeconds": 1686,
+      "viewCount": 563315,
       "kind": "video"
     },
     {
@@ -1003,7 +984,7 @@
       "athlete": null,
       "publishedAt": "2026-11-16T01:27:37.000Z",
       "durationSeconds": 1143,
-      "viewCount": 2705,
+      "viewCount": 2711,
       "kind": "video"
     },
     {
@@ -1022,7 +1003,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T19:00:02.000Z",
       "durationSeconds": 1837,
-      "viewCount": 241074,
+      "viewCount": 243473,
       "kind": "video"
     },
     {
@@ -1041,7 +1022,7 @@
       "athlete": null,
       "publishedAt": "2026-11-13T01:01:04.000Z",
       "durationSeconds": 1466,
-      "viewCount": 94425,
+      "viewCount": 94827,
       "kind": "video"
     },
     {
@@ -1060,7 +1041,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T16:00:30.000Z",
       "durationSeconds": 1195,
-      "viewCount": 56349,
+      "viewCount": 56936,
       "kind": "video"
     },
     {
@@ -1079,7 +1060,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T16:27:51.000Z",
       "durationSeconds": 671,
-      "viewCount": 9629,
+      "viewCount": 9732,
       "kind": "video"
     },
     {
@@ -1098,33 +1079,33 @@
       "athlete": null,
       "publishedAt": "2026-11-14T21:30:10.000Z",
       "durationSeconds": 513,
-      "viewCount": 24513,
+      "viewCount": 24666,
       "kind": "video"
     },
     {
-      "id": "16UwksHV5ng",
-      "videoId": "16UwksHV5ng",
-      "title": "I Tore My Calf at the Melbourne Marathon in the Puma Fast-R 3. Here's What Happened...",
-      "url": "https://www.youtube.com/watch?v=16UwksHV5ng",
+      "id": "6JkTahnz1Xs",
+      "videoId": "6JkTahnz1Xs",
+      "title": "I'm Running Out of Time to Save My Marathon Debut",
+      "url": "https://www.youtube.com/watch?v=6JkTahnz1Xs",
       "discipline": "Distance",
       "creator": {
-        "name": "Matt Fox",
-        "slug": "matt-fox",
-        "handle": "SweatElite",
-        "url": "https://www.youtube.com/@SweatElite",
+        "name": "Allie Ostrander",
+        "slug": "allie-ostrander",
+        "handle": "allie_ostrander",
+        "url": "https://www.youtube.com/@allie_ostrander",
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-10-15T04:50:41.000Z",
-      "durationSeconds": 803,
-      "viewCount": 33820,
+      "publishedAt": "2026-11-21T20:00:37.000Z",
+      "durationSeconds": 804,
+      "viewCount": 120299,
       "kind": "video"
     },
     {
-      "id": "hOnedVTEeto",
-      "videoId": "hOnedVTEeto",
-      "title": "The In-between Marathon gains are there to raise your floor and cieling. #marathontraining",
-      "url": "https://www.youtube.com/watch?v=hOnedVTEeto",
+      "id": "o0reC-ARjTI",
+      "videoId": "o0reC-ARjTI",
+      "title": "Road To Valencia - EP II “Checking the Ego”",
+      "url": "https://www.youtube.com/watch?v=o0reC-ARjTI",
       "discipline": "Distance",
       "creator": {
         "name": "Rory Linkletter",
@@ -1134,9 +1115,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-17T18:20:31.000Z",
-      "durationSeconds": 119,
-      "viewCount": 10845,
+      "publishedAt": "2026-11-15T14:00:29.000Z",
+      "durationSeconds": 952,
+      "viewCount": 52265,
       "kind": "video"
     },
     {
@@ -1155,7 +1136,7 @@
       "athlete": null,
       "publishedAt": "2026-10-05T20:00:24.000Z",
       "durationSeconds": 975,
-      "viewCount": 27291,
+      "viewCount": 27411,
       "kind": "video"
     },
     {
@@ -1174,7 +1155,7 @@
       "athlete": null,
       "publishedAt": "2026-10-13T22:39:29.000Z",
       "durationSeconds": 1723,
-      "viewCount": 530891,
+      "viewCount": 534105,
       "kind": "video"
     },
     {
@@ -1193,7 +1174,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T20:08:03.000Z",
       "durationSeconds": 1425,
-      "viewCount": 66953,
+      "viewCount": 67078,
       "kind": "video"
     },
     {
@@ -1212,7 +1193,7 @@
       "athlete": null,
       "publishedAt": "2026-10-26T19:53:20.000Z",
       "durationSeconds": 3650,
-      "viewCount": 108215,
+      "viewCount": 108798,
       "kind": "video"
     },
     {
@@ -1231,7 +1212,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T14:05:02.000Z",
       "durationSeconds": 1314,
-      "viewCount": 44031,
+      "viewCount": 44229,
       "kind": "video"
     },
     {
@@ -1250,7 +1231,7 @@
       "athlete": null,
       "publishedAt": "2026-10-28T00:06:40.000Z",
       "durationSeconds": 818,
-      "viewCount": 21583,
+      "viewCount": 21617,
       "kind": "video"
     },
     {
@@ -1269,7 +1250,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T00:05:49.000Z",
       "durationSeconds": 734,
-      "viewCount": 12289,
+      "viewCount": 12307,
       "kind": "video"
     },
     {
@@ -1288,7 +1269,7 @@
       "athlete": null,
       "publishedAt": "2026-10-03T15:31:22.000Z",
       "durationSeconds": 923,
-      "viewCount": 73638,
+      "viewCount": 73687,
       "kind": "video"
     },
     {
@@ -1307,7 +1288,7 @@
       "athlete": null,
       "publishedAt": "2026-05-29T15:42:53.000Z",
       "durationSeconds": 903,
-      "viewCount": 22927,
+      "viewCount": 22949,
       "kind": "video"
     },
     {
@@ -1326,7 +1307,7 @@
       "athlete": null,
       "publishedAt": "2026-06-22T04:27:00.000Z",
       "durationSeconds": 22221,
-      "viewCount": 11052,
+      "viewCount": 11053,
       "kind": "video"
     },
     {
@@ -1364,7 +1345,7 @@
       "athlete": null,
       "publishedAt": "2025-09-19T15:05:04.000Z",
       "durationSeconds": 1303,
-      "viewCount": 47746,
+      "viewCount": 47763,
       "kind": "video"
     },
     {
@@ -1383,14 +1364,14 @@
       "athlete": null,
       "publishedAt": "2025-10-23T20:43:51.000Z",
       "durationSeconds": 1208,
-      "viewCount": 124560,
+      "viewCount": 124692,
       "kind": "video"
     },
     {
-      "id": "x00XT5LcH90",
-      "videoId": "x00XT5LcH90",
-      "title": "Crafting dreams.One cut at a time.My time is coming.",
-      "url": "https://www.youtube.com/watch?v=x00XT5LcH90",
+      "id": "IrcOzd8Cc5E",
+      "videoId": "IrcOzd8Cc5E",
+      "title": "25x400 DOWN TO SUB 60\" | Getting Close to Marathon Shape!",
+      "url": "https://www.youtube.com/watch?v=IrcOzd8Cc5E",
       "discipline": "Distance",
       "creator": {
         "name": "Paul Chelimo",
@@ -1400,9 +1381,47 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2025-10-16T16:09:07.000Z",
-      "durationSeconds": 132,
-      "viewCount": 439593,
+      "publishedAt": "2025-08-08T21:00:29.000Z",
+      "durationSeconds": 1244,
+      "viewCount": 335266,
+      "kind": "video"
+    },
+    {
+      "id": "oDI5VJj3pXg",
+      "videoId": "oDI5VJj3pXg",
+      "title": "turkey trot - nsm w5",
+      "url": "https://www.youtube.com/watch?v=oDI5VJj3pXg",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-27T21:17:40.000Z",
+      "durationSeconds": 1374,
+      "viewCount": 30288,
+      "kind": "video"
+    },
+    {
+      "id": "16UwksHV5ng",
+      "videoId": "16UwksHV5ng",
+      "title": "I Tore My Calf at the Melbourne Marathon in the Puma Fast-R 3. Here's What Happened...",
+      "url": "https://www.youtube.com/watch?v=16UwksHV5ng",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Matt Fox",
+        "slug": "matt-fox",
+        "handle": "SweatElite",
+        "url": "https://www.youtube.com/@SweatElite",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-15T04:50:41.000Z",
+      "durationSeconds": 803,
+      "viewCount": 33836,
       "kind": "video"
     },
     {
@@ -1421,53 +1440,15 @@
       "athlete": null,
       "publishedAt": "2026-11-27T06:00:03.000Z",
       "durationSeconds": 1979,
-      "viewCount": 266696,
+      "viewCount": 277937,
       "kind": "video"
     },
     {
-      "id": "HH7j1xNSGjI",
-      "videoId": "HH7j1xNSGjI",
-      "title": "adidas Hyperboost Run",
-      "url": "https://www.youtube.com/watch?v=HH7j1xNSGjI",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-25T12:56:55.000Z",
-      "durationSeconds": 890,
-      "viewCount": 53354,
-      "kind": "video"
-    },
-    {
-      "id": "6JkTahnz1Xs",
-      "videoId": "6JkTahnz1Xs",
-      "title": "I'm Running Out of Time to Save My Marathon Debut",
-      "url": "https://www.youtube.com/watch?v=6JkTahnz1Xs",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Allie Ostrander",
-        "slug": "allie-ostrander",
-        "handle": "allie_ostrander",
-        "url": "https://www.youtube.com/@allie_ostrander",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-21T20:00:37.000Z",
-      "durationSeconds": 804,
-      "viewCount": 119379,
-      "kind": "video"
-    },
-    {
-      "id": "BMu4DO3jlIs",
-      "videoId": "BMu4DO3jlIs",
-      "title": "A Full Day of Hybrid Training | LIFT, RUN, SHOOT",
-      "url": "https://www.youtube.com/watch?v=BMu4DO3jlIs",
-      "discipline": "Distance",
+      "id": "A-SwQe38nng",
+      "videoId": "A-SwQe38nng",
+      "title": "I Invited 200 People To Run My Ultra Course At Bare Ranch",
+      "url": "https://www.youtube.com/watch?v=A-SwQe38nng",
+      "discipline": "Trail",
       "creator": {
         "name": "Nick Bare",
         "slug": "nick-bare",
@@ -1476,9 +1457,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-07T13:58:01.000Z",
-      "durationSeconds": 1686,
-      "viewCount": 553466,
+      "publishedAt": "2026-10-30T13:00:33.000Z",
+      "durationSeconds": 1313,
+      "viewCount": 102992,
       "kind": "video"
     },
     {
@@ -1516,7 +1497,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T18:00:07.000Z",
       "durationSeconds": 2122,
-      "viewCount": 347383,
+      "viewCount": 348288,
       "kind": "video"
     },
     {
@@ -1535,7 +1516,7 @@
       "athlete": null,
       "publishedAt": "2026-10-31T20:00:32.000Z",
       "durationSeconds": 1867,
-      "viewCount": 131053,
+      "viewCount": 131261,
       "kind": "video"
     },
     {
@@ -1554,14 +1535,14 @@
       "athlete": null,
       "publishedAt": "2026-11-15T16:00:20.000Z",
       "durationSeconds": 1205,
-      "viewCount": 48225,
+      "viewCount": 48312,
       "kind": "video"
     },
     {
-      "id": "kE2LwBHfQNI",
-      "videoId": "kE2LwBHfQNI",
-      "title": "Why Tracer x Higher Running Dynamic Training Programs: Marathon and Ultra ! #marathontraining",
-      "url": "https://www.youtube.com/watch?v=kE2LwBHfQNI",
+      "id": "9sPQqcvAH6I",
+      "videoId": "9sPQqcvAH6I",
+      "title": "New Suunto Race 3S GPS Sports Watch! Lightweight w/navigation. Sponsored Product Feature",
+      "url": "https://www.youtube.com/watch?v=9sPQqcvAH6I",
       "discipline": "Trail",
       "creator": {
         "name": "Sage Canaday",
@@ -1571,9 +1552,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-18T09:27:27.000Z",
-      "durationSeconds": 74,
-      "viewCount": 973,
+      "publishedAt": "2026-11-06T06:24:56.000Z",
+      "durationSeconds": 397,
+      "viewCount": 3285,
       "kind": "video"
     },
     {
@@ -1592,33 +1573,33 @@
       "athlete": null,
       "publishedAt": "2026-11-01T22:00:13.000Z",
       "durationSeconds": 345,
-      "viewCount": 93554,
+      "viewCount": 93725,
       "kind": "video"
     },
     {
-      "id": "rUBONRmZ9OU",
-      "videoId": "rUBONRmZ9OU",
-      "title": "Can I Run 2:15 at Melbourne Marathon?",
-      "url": "https://www.youtube.com/watch?v=rUBONRmZ9OU",
+      "id": "t1y2VSVsCH0",
+      "videoId": "t1y2VSVsCH0",
+      "title": "I Might Not Make It to My Marathon Debut",
+      "url": "https://www.youtube.com/watch?v=t1y2VSVsCH0",
       "discipline": "Distance",
       "creator": {
-        "name": "Matt Fox",
-        "slug": "matt-fox",
-        "handle": "SweatElite",
-        "url": "https://www.youtube.com/@SweatElite",
+        "name": "Allie Ostrander",
+        "slug": "allie-ostrander",
+        "handle": "allie_ostrander",
+        "url": "https://www.youtube.com/@allie_ostrander",
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-10-08T06:59:46.000Z",
-      "durationSeconds": 662,
-      "viewCount": 21287,
+      "publishedAt": "2026-11-14T19:00:35.000Z",
+      "durationSeconds": 894,
+      "viewCount": 120672,
       "kind": "video"
     },
     {
-      "id": "o0reC-ARjTI",
-      "videoId": "o0reC-ARjTI",
-      "title": "Road To Valencia - EP II “Checking the Ego”",
-      "url": "https://www.youtube.com/watch?v=o0reC-ARjTI",
+      "id": "ORJPtGxP-xg",
+      "videoId": "ORJPtGxP-xg",
+      "title": "Road To Valencia - EP I “The Midway Point”",
+      "url": "https://www.youtube.com/watch?v=ORJPtGxP-xg",
       "discipline": "Distance",
       "creator": {
         "name": "Rory Linkletter",
@@ -1628,9 +1609,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-15T14:00:29.000Z",
-      "durationSeconds": 952,
-      "viewCount": 51993,
+      "publishedAt": "2026-11-02T01:00:06.000Z",
+      "durationSeconds": 1644,
+      "viewCount": 38918,
       "kind": "video"
     },
     {
@@ -1649,7 +1630,7 @@
       "athlete": null,
       "publishedAt": "2026-09-10T18:45:06.000Z",
       "durationSeconds": 633,
-      "viewCount": 46488,
+      "viewCount": 46512,
       "kind": "video"
     },
     {
@@ -1668,7 +1649,7 @@
       "athlete": null,
       "publishedAt": "2026-10-10T07:44:26.000Z",
       "durationSeconds": 2054,
-      "viewCount": 38297,
+      "viewCount": 38351,
       "kind": "video"
     },
     {
@@ -1687,7 +1668,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T16:36:15.000Z",
       "durationSeconds": 1521,
-      "viewCount": 339370,
+      "viewCount": 340858,
       "kind": "video"
     },
     {
@@ -1706,7 +1687,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T02:46:42.000Z",
       "durationSeconds": 1622,
-      "viewCount": 274042,
+      "viewCount": 275447,
       "kind": "video"
     },
     {
@@ -1725,7 +1706,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T16:26:49.000Z",
       "durationSeconds": 1590,
-      "viewCount": 68510,
+      "viewCount": 68670,
       "kind": "video"
     },
     {
@@ -1744,7 +1725,7 @@
       "athlete": null,
       "publishedAt": "2026-09-14T17:01:16.000Z",
       "durationSeconds": 894,
-      "viewCount": 24066,
+      "viewCount": 24080,
       "kind": "video"
     },
     {
@@ -1763,7 +1744,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T02:05:20.000Z",
       "durationSeconds": 670,
-      "viewCount": 11857,
+      "viewCount": 11869,
       "kind": "video"
     },
     {
@@ -1782,7 +1763,7 @@
       "athlete": null,
       "publishedAt": "2026-09-26T18:27:47.000Z",
       "durationSeconds": 633,
-      "viewCount": 59401,
+      "viewCount": 59428,
       "kind": "video"
     },
     {
@@ -1801,7 +1782,7 @@
       "athlete": null,
       "publishedAt": "2026-01-23T19:01:28.000Z",
       "durationSeconds": 735,
-      "viewCount": 60800,
+      "viewCount": 60840,
       "kind": "video"
     },
     {
@@ -1858,7 +1839,7 @@
       "athlete": null,
       "publishedAt": "2025-06-28T00:42:42.000Z",
       "durationSeconds": 426,
-      "viewCount": 29085,
+      "viewCount": 29090,
       "kind": "video"
     },
     {
@@ -1877,26 +1858,45 @@
       "athlete": null,
       "publishedAt": "2025-09-03T17:13:31.000Z",
       "durationSeconds": 934,
-      "viewCount": 264847,
+      "viewCount": 265138,
       "kind": "video"
     },
     {
-      "id": "IrcOzd8Cc5E",
-      "videoId": "IrcOzd8Cc5E",
-      "title": "25x400 DOWN TO SUB 60\" | Getting Close to Marathon Shape!",
-      "url": "https://www.youtube.com/watch?v=IrcOzd8Cc5E",
+      "id": "HH7j1xNSGjI",
+      "videoId": "HH7j1xNSGjI",
+      "title": "adidas Hyperboost Run",
+      "url": "https://www.youtube.com/watch?v=HH7j1xNSGjI",
       "discipline": "Distance",
       "creator": {
-        "name": "Paul Chelimo",
-        "slug": "paul-chelimo",
-        "handle": "paul_chelimo",
-        "url": "https://www.youtube.com/@paul_chelimo",
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-25T12:56:55.000Z",
+      "durationSeconds": 890,
+      "viewCount": 54639,
+      "kind": "video"
+    },
+    {
+      "id": "rUBONRmZ9OU",
+      "videoId": "rUBONRmZ9OU",
+      "title": "Can I Run 2:15 at Melbourne Marathon?",
+      "url": "https://www.youtube.com/watch?v=rUBONRmZ9OU",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Matt Fox",
+        "slug": "matt-fox",
+        "handle": "SweatElite",
+        "url": "https://www.youtube.com/@SweatElite",
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2025-08-08T21:00:29.000Z",
-      "durationSeconds": 1244,
-      "viewCount": 334646,
+      "publishedAt": "2026-10-08T06:59:46.000Z",
+      "durationSeconds": 662,
+      "viewCount": 21293,
       "kind": "video"
     },
     {
@@ -1915,53 +1915,15 @@
       "athlete": null,
       "publishedAt": "2026-11-19T17:00:26.000Z",
       "durationSeconds": 724,
-      "viewCount": 133524,
+      "viewCount": 136788,
       "kind": "video"
     },
     {
-      "id": "oJGAMqhy4Y8",
-      "videoId": "oJGAMqhy4Y8",
-      "title": "leveling up - norwegian singles method week 4",
-      "url": "https://www.youtube.com/watch?v=oJGAMqhy4Y8",
+      "id": "ccK4jJaMjUk",
+      "videoId": "ccK4jJaMjUk",
+      "title": "A Full Hybrid Training Workout | 4 Weeks Out From Hyrox Dallas",
+      "url": "https://www.youtube.com/watch?v=ccK4jJaMjUk",
       "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-23T12:00:34.000Z",
-      "durationSeconds": 1357,
-      "viewCount": 27395,
-      "kind": "video"
-    },
-    {
-      "id": "t1y2VSVsCH0",
-      "videoId": "t1y2VSVsCH0",
-      "title": "I Might Not Make It to My Marathon Debut",
-      "url": "https://www.youtube.com/watch?v=t1y2VSVsCH0",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Allie Ostrander",
-        "slug": "allie-ostrander",
-        "handle": "allie_ostrander",
-        "url": "https://www.youtube.com/@allie_ostrander",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-14T19:00:35.000Z",
-      "durationSeconds": 894,
-      "viewCount": 120450,
-      "kind": "video"
-    },
-    {
-      "id": "A-SwQe38nng",
-      "videoId": "A-SwQe38nng",
-      "title": "I Invited 200 People To Run My Ultra Course At Bare Ranch",
-      "url": "https://www.youtube.com/watch?v=A-SwQe38nng",
-      "discipline": "Trail",
       "creator": {
         "name": "Nick Bare",
         "slug": "nick-bare",
@@ -1970,9 +1932,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-10-30T13:00:33.000Z",
-      "durationSeconds": 1313,
-      "viewCount": 102639,
+      "publishedAt": "2026-10-23T13:00:06.000Z",
+      "durationSeconds": 1579,
+      "viewCount": 196981,
       "kind": "video"
     },
     {
@@ -1991,14 +1953,14 @@
       "athlete": null,
       "publishedAt": "2026-10-04T20:14:18.000Z",
       "durationSeconds": 605,
-      "viewCount": 6242,
+      "viewCount": 6243,
       "kind": "video"
     },
     {
-      "id": "CIpQW4afyR8",
-      "videoId": "CIpQW4afyR8",
-      "title": "For Ciara",
-      "url": "https://www.youtube.com/watch?v=CIpQW4afyR8",
+      "id": "RKYcssfPOEY",
+      "videoId": "RKYcssfPOEY",
+      "title": "My New York City Marathon Goals",
+      "url": "https://www.youtube.com/watch?v=RKYcssfPOEY",
       "discipline": "Distance",
       "creator": {
         "name": "Phily Bowden",
@@ -2008,9 +1970,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-11T19:21:14.000Z",
-      "durationSeconds": 115,
-      "viewCount": 269860,
+      "publishedAt": "2026-10-31T17:00:13.000Z",
+      "durationSeconds": 659,
+      "viewCount": 186006,
       "kind": "video"
     },
     {
@@ -2029,7 +1991,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T00:54:43.000Z",
       "durationSeconds": 1886,
-      "viewCount": 256595,
+      "viewCount": 256775,
       "kind": "video"
     },
     {
@@ -2048,14 +2010,14 @@
       "athlete": null,
       "publishedAt": "2026-11-08T16:00:04.000Z",
       "durationSeconds": 1196,
-      "viewCount": 70551,
+      "viewCount": 70647,
       "kind": "video"
     },
     {
-      "id": "9sPQqcvAH6I",
-      "videoId": "9sPQqcvAH6I",
-      "title": "New Suunto Race 3S GPS Sports Watch! Lightweight w/navigation. Sponsored Product Feature",
-      "url": "https://www.youtube.com/watch?v=9sPQqcvAH6I",
+      "id": "-L00OEDww4A",
+      "videoId": "-L00OEDww4A",
+      "title": "My First Backyard Ultra! The Barnyard Backyard at Luvin' Arms #backyardultra",
+      "url": "https://www.youtube.com/watch?v=-L00OEDww4A",
       "discipline": "Trail",
       "creator": {
         "name": "Sage Canaday",
@@ -2065,9 +2027,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-06T06:24:56.000Z",
-      "durationSeconds": 397,
-      "viewCount": 3281,
+      "publishedAt": "2026-11-03T21:34:03.000Z",
+      "durationSeconds": 694,
+      "viewCount": 15717,
       "kind": "video"
     },
     {
@@ -2086,33 +2048,14 @@
       "athlete": null,
       "publishedAt": "2026-10-11T20:45:11.000Z",
       "durationSeconds": 747,
-      "viewCount": 87440,
+      "viewCount": 87602,
       "kind": "video"
     },
     {
-      "id": "sx7b5e5rz1w",
-      "videoId": "sx7b5e5rz1w",
-      "title": "Which Is the Fastest Super Shoe in the World? I Tested 17 of the Best",
-      "url": "https://www.youtube.com/watch?v=sx7b5e5rz1w",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Matt Fox",
-        "slug": "matt-fox",
-        "handle": "SweatElite",
-        "url": "https://www.youtube.com/@SweatElite",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-27T02:11:28.000Z",
-      "durationSeconds": 1191,
-      "viewCount": 46691,
-      "kind": "video"
-    },
-    {
-      "id": "ORJPtGxP-xg",
-      "videoId": "ORJPtGxP-xg",
-      "title": "Road To Valencia - EP I “The Midway Point”",
-      "url": "https://www.youtube.com/watch?v=ORJPtGxP-xg",
+      "id": "LfGaWXdaj90",
+      "videoId": "LfGaWXdaj90",
+      "title": "I’m Officially in Marathon Mode",
+      "url": "https://www.youtube.com/watch?v=LfGaWXdaj90",
       "discipline": "Distance",
       "creator": {
         "name": "Rory Linkletter",
@@ -2122,9 +2065,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-02T01:00:06.000Z",
-      "durationSeconds": 1644,
-      "viewCount": 38787,
+      "publishedAt": "2026-10-08T16:00:10.000Z",
+      "durationSeconds": 1810,
+      "viewCount": 33636,
       "kind": "video"
     },
     {
@@ -2143,7 +2086,7 @@
       "athlete": null,
       "publishedAt": "2026-09-02T19:45:06.000Z",
       "durationSeconds": 756,
-      "viewCount": 41801,
+      "viewCount": 41861,
       "kind": "video"
     },
     {
@@ -2162,7 +2105,7 @@
       "athlete": null,
       "publishedAt": "2026-10-07T05:36:13.000Z",
       "durationSeconds": 1454,
-      "viewCount": 36686,
+      "viewCount": 36786,
       "kind": "video"
     },
     {
@@ -2181,7 +2124,7 @@
       "athlete": null,
       "publishedAt": "2026-10-06T12:00:47.000Z",
       "durationSeconds": 1954,
-      "viewCount": 73174,
+      "viewCount": 73275,
       "kind": "video"
     },
     {
@@ -2200,7 +2143,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T19:14:55.000Z",
       "durationSeconds": 3717,
-      "viewCount": 152952,
+      "viewCount": 153288,
       "kind": "video"
     },
     {
@@ -2219,7 +2162,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:41:18.000Z",
       "durationSeconds": 1702,
-      "viewCount": 44747,
+      "viewCount": 44811,
       "kind": "video"
     },
     {
@@ -2238,7 +2181,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T21:06:57.000Z",
       "durationSeconds": 950,
-      "viewCount": 10819,
+      "viewCount": 10825,
       "kind": "video"
     },
     {
@@ -2257,7 +2200,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T03:03:04.000Z",
       "durationSeconds": 1100,
-      "viewCount": 15525,
+      "viewCount": 15531,
       "kind": "video"
     },
     {
@@ -2276,7 +2219,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T17:28:18.000Z",
       "durationSeconds": 1124,
-      "viewCount": 91716,
+      "viewCount": 91766,
       "kind": "video"
     },
     {
@@ -2295,7 +2238,7 @@
       "athlete": null,
       "publishedAt": "2025-10-07T23:55:07.000Z",
       "durationSeconds": 773,
-      "viewCount": 14823,
+      "viewCount": 14828,
       "kind": "video"
     },
     {
@@ -2371,7 +2314,45 @@
       "athlete": null,
       "publishedAt": "2025-06-13T16:41:11.000Z",
       "durationSeconds": 860,
-      "viewCount": 120629,
+      "viewCount": 120695,
+      "kind": "video"
+    },
+    {
+      "id": "oJGAMqhy4Y8",
+      "videoId": "oJGAMqhy4Y8",
+      "title": "leveling up - norwegian singles method week 4",
+      "url": "https://www.youtube.com/watch?v=oJGAMqhy4Y8",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-23T12:00:34.000Z",
+      "durationSeconds": 1357,
+      "viewCount": 27796,
+      "kind": "video"
+    },
+    {
+      "id": "sx7b5e5rz1w",
+      "videoId": "sx7b5e5rz1w",
+      "title": "Which Is the Fastest Super Shoe in the World? I Tested 17 of the Best",
+      "url": "https://www.youtube.com/watch?v=sx7b5e5rz1w",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Matt Fox",
+        "slug": "matt-fox",
+        "handle": "SweatElite",
+        "url": "https://www.youtube.com/@SweatElite",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-08-27T02:11:28.000Z",
+      "durationSeconds": 1191,
+      "viewCount": 46731,
       "kind": "video"
     },
     {
@@ -2390,45 +2371,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T17:00:04.000Z",
       "durationSeconds": 924,
-      "viewCount": 177123,
-      "kind": "video"
-    },
-    {
-      "id": "gmTCHeDnsKk",
-      "videoId": "gmTCHeDnsKk",
-      "title": "ASICS Metasleek",
-      "url": "https://www.youtube.com/watch?v=gmTCHeDnsKk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-20T16:04:26.000Z",
-      "durationSeconds": 802,
-      "viewCount": 105724,
-      "kind": "video"
-    },
-    {
-      "id": "ccK4jJaMjUk",
-      "videoId": "ccK4jJaMjUk",
-      "title": "A Full Hybrid Training Workout | 4 Weeks Out From Hyrox Dallas",
-      "url": "https://www.youtube.com/watch?v=ccK4jJaMjUk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Nick Bare",
-        "slug": "nick-bare",
-        "handle": "NickBareFitness",
-        "url": "https://www.youtube.com/@NickBareFitness",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-23T13:00:06.000Z",
-      "durationSeconds": 1579,
-      "viewCount": 196374,
+      "viewCount": 179827,
       "kind": "video"
     },
     {
@@ -2451,10 +2394,10 @@
       "kind": "video"
     },
     {
-      "id": "RKYcssfPOEY",
-      "videoId": "RKYcssfPOEY",
-      "title": "My New York City Marathon Goals",
-      "url": "https://www.youtube.com/watch?v=RKYcssfPOEY",
+      "id": "9VWI46vWMSg",
+      "videoId": "9VWI46vWMSg",
+      "title": "This Week Decides My New York Marathon",
+      "url": "https://www.youtube.com/watch?v=9VWI46vWMSg",
       "discipline": "Distance",
       "creator": {
         "name": "Phily Bowden",
@@ -2464,9 +2407,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-10-31T17:00:13.000Z",
-      "durationSeconds": 659,
-      "viewCount": 185945,
+      "publishedAt": "2026-10-25T19:00:20.000Z",
+      "durationSeconds": 1930,
+      "viewCount": 153154,
       "kind": "video"
     },
     {
@@ -2485,7 +2428,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T00:30:08.000Z",
       "durationSeconds": 2204,
-      "viewCount": 117651,
+      "viewCount": 117708,
       "kind": "video"
     },
     {
@@ -2504,14 +2447,14 @@
       "athlete": null,
       "publishedAt": "2026-11-01T16:00:04.000Z",
       "durationSeconds": 909,
-      "viewCount": 71937,
+      "viewCount": 72100,
       "kind": "video"
     },
     {
-      "id": "-L00OEDww4A",
-      "videoId": "-L00OEDww4A",
-      "title": "My First Backyard Ultra! The Barnyard Backyard at Luvin' Arms #backyardultra",
-      "url": "https://www.youtube.com/watch?v=-L00OEDww4A",
+      "id": "7c0W1yDkfVA",
+      "videoId": "7c0W1yDkfVA",
+      "title": "Getting Ready For My First Backyard Ultra!",
+      "url": "https://www.youtube.com/watch?v=7c0W1yDkfVA",
       "discipline": "Trail",
       "creator": {
         "name": "Sage Canaday",
@@ -2521,9 +2464,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-03T21:34:03.000Z",
-      "durationSeconds": 694,
-      "viewCount": 15706,
+      "publishedAt": "2026-10-23T08:29:07.000Z",
+      "durationSeconds": 744,
+      "viewCount": 10050,
       "kind": "video"
     },
     {
@@ -2542,33 +2485,14 @@
       "athlete": null,
       "publishedAt": "2026-09-25T22:30:06.000Z",
       "durationSeconds": 309,
-      "viewCount": 848471,
+      "viewCount": 857703,
       "kind": "video"
     },
     {
-      "id": "86Xcnqti0G4",
-      "videoId": "86Xcnqti0G4",
-      "title": "The FASTEST Chinese Racing Shoe",
-      "url": "https://www.youtube.com/watch?v=86Xcnqti0G4",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Matt Fox",
-        "slug": "matt-fox",
-        "handle": "SweatElite",
-        "url": "https://www.youtube.com/@SweatElite",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-20T03:19:14.000Z",
-      "durationSeconds": 1245,
-      "viewCount": 26908,
-      "kind": "video"
-    },
-    {
-      "id": "LfGaWXdaj90",
-      "videoId": "LfGaWXdaj90",
-      "title": "I’m Officially in Marathon Mode",
-      "url": "https://www.youtube.com/watch?v=LfGaWXdaj90",
+      "id": "SUQdgAYhTbQ",
+      "videoId": "SUQdgAYhTbQ",
+      "title": "Racing the World Half Marathon Champs | Copenhagen World Road Running Championships 2026",
+      "url": "https://www.youtube.com/watch?v=SUQdgAYhTbQ",
       "discipline": "Distance",
       "creator": {
         "name": "Rory Linkletter",
@@ -2578,9 +2502,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-10-08T16:00:10.000Z",
-      "durationSeconds": 1810,
-      "viewCount": 33567,
+      "publishedAt": "2026-09-27T18:00:28.000Z",
+      "durationSeconds": 1876,
+      "viewCount": 44547,
       "kind": "video"
     },
     {
@@ -2599,7 +2523,7 @@
       "athlete": null,
       "publishedAt": "2026-08-26T17:00:06.000Z",
       "durationSeconds": 1055,
-      "viewCount": 44433,
+      "viewCount": 44471,
       "kind": "video"
     },
     {
@@ -2618,7 +2542,7 @@
       "athlete": null,
       "publishedAt": "2026-09-30T07:08:32.000Z",
       "durationSeconds": 979,
-      "viewCount": 32426,
+      "viewCount": 32490,
       "kind": "video"
     },
     {
@@ -2637,14 +2561,14 @@
       "athlete": null,
       "publishedAt": "2026-09-16T16:53:34.000Z",
       "durationSeconds": 1396,
-      "viewCount": 46209,
+      "viewCount": 46232,
       "kind": "video"
     },
     {
-      "id": "aWLO-LbQTT4",
-      "videoId": "aWLO-LbQTT4",
-      "title": "Climbing the Vertical KM in Chamonix",
-      "url": "https://www.youtube.com/watch?v=aWLO-LbQTT4",
+      "id": "-AZ1eEl0c90",
+      "videoId": "-AZ1eEl0c90",
+      "title": "The Truth About Headlamps",
+      "url": "https://www.youtube.com/watch?v=-AZ1eEl0c90",
       "discipline": "Trail",
       "creator": {
         "name": "Jeff Pelletier",
@@ -2654,9 +2578,9 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-08-23T20:58:42.000Z",
-      "durationSeconds": 80,
-      "viewCount": 27938,
+      "publishedAt": "2026-07-28T16:01:07.000Z",
+      "durationSeconds": 364,
+      "viewCount": 22516,
       "kind": "video"
     },
     {
@@ -2675,7 +2599,7 @@
       "athlete": null,
       "publishedAt": "2026-09-01T12:54:41.000Z",
       "durationSeconds": 940,
-      "viewCount": 79215,
+      "viewCount": 79307,
       "kind": "video"
     },
     {
@@ -2694,7 +2618,7 @@
       "athlete": null,
       "publishedAt": "2026-07-25T19:57:10.000Z",
       "durationSeconds": 957,
-      "viewCount": 12381,
+      "viewCount": 12389,
       "kind": "video"
     },
     {
@@ -2713,7 +2637,7 @@
       "athlete": null,
       "publishedAt": "2026-08-21T21:59:57.000Z",
       "durationSeconds": 583,
-      "viewCount": 8857,
+      "viewCount": 8865,
       "kind": "video"
     },
     {
@@ -2732,7 +2656,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T16:44:30.000Z",
       "durationSeconds": 1110,
-      "viewCount": 66483,
+      "viewCount": 66527,
       "kind": "video"
     },
     {
@@ -2751,7 +2675,7 @@
       "athlete": null,
       "publishedAt": "2025-09-05T21:51:40.000Z",
       "durationSeconds": 519,
-      "viewCount": 27796,
+      "viewCount": 27813,
       "kind": "video"
     },
     {
@@ -2770,7 +2694,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:35:39.000Z",
       "durationSeconds": 348,
-      "viewCount": 1464,
+      "viewCount": 1473,
       "kind": "video"
     },
     {
@@ -2808,7 +2732,45 @@
       "athlete": null,
       "publishedAt": "2025-04-21T16:39:16.000Z",
       "durationSeconds": 947,
-      "viewCount": 308831,
+      "viewCount": 309258,
+      "kind": "video"
+    },
+    {
+      "id": "gmTCHeDnsKk",
+      "videoId": "gmTCHeDnsKk",
+      "title": "ASICS Metasleek",
+      "url": "https://www.youtube.com/watch?v=gmTCHeDnsKk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-20T16:04:26.000Z",
+      "durationSeconds": 802,
+      "viewCount": 106615,
+      "kind": "video"
+    },
+    {
+      "id": "86Xcnqti0G4",
+      "videoId": "86Xcnqti0G4",
+      "title": "The FASTEST Chinese Racing Shoe",
+      "url": "https://www.youtube.com/watch?v=86Xcnqti0G4",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Matt Fox",
+        "slug": "matt-fox",
+        "handle": "SweatElite",
+        "url": "https://www.youtube.com/@SweatElite",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-08-20T03:19:14.000Z",
+      "durationSeconds": 1245,
+      "viewCount": 26949,
       "kind": "video"
     },
     {
@@ -2827,26 +2789,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T17:00:07.000Z",
       "durationSeconds": 605,
-      "viewCount": 861962,
-      "kind": "video"
-    },
-    {
-      "id": "qliKlXe7wE4",
-      "videoId": "qliKlXe7wE4",
-      "title": "my first race on norwegian singles method - NSM W3",
-      "url": "https://www.youtube.com/watch?v=qliKlXe7wE4",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-18T15:49:47.000Z",
-      "durationSeconds": 1388,
-      "viewCount": 31836,
+      "viewCount": 877148,
       "kind": "video"
     },
     {
@@ -2865,14 +2808,14 @@
       "athlete": null,
       "publishedAt": "2026-09-20T18:21:24.000Z",
       "durationSeconds": 948,
-      "viewCount": 6961,
+      "viewCount": 6963,
       "kind": "video"
     },
     {
-      "id": "jSLGKdGhBaI",
-      "videoId": "jSLGKdGhBaI",
-      "title": "We are IN NEW YORK",
-      "url": "https://www.youtube.com/watch?v=jSLGKdGhBaI",
+      "id": "J7XNOB2lQb4",
+      "videoId": "J7XNOB2lQb4",
+      "title": "TWO weeks before New York Marathon...",
+      "url": "https://www.youtube.com/watch?v=J7XNOB2lQb4",
       "discipline": "Distance",
       "creator": {
         "name": "Phily Bowden",
@@ -2882,9 +2825,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-10-30T22:11:28.000Z",
-      "durationSeconds": 142,
-      "viewCount": 136483,
+      "publishedAt": "2026-10-18T18:00:21.000Z",
+      "durationSeconds": 532,
+      "viewCount": 200596,
       "kind": "video"
     },
     {
@@ -2903,7 +2846,7 @@
       "athlete": null,
       "publishedAt": "2026-09-17T01:30:25.000Z",
       "durationSeconds": 2018,
-      "viewCount": 103320,
+      "viewCount": 103368,
       "kind": "video"
     },
     {
@@ -2922,14 +2865,14 @@
       "athlete": null,
       "publishedAt": "2026-10-24T15:00:06.000Z",
       "durationSeconds": 1127,
-      "viewCount": 96650,
+      "viewCount": 96692,
       "kind": "video"
     },
     {
-      "id": "7c0W1yDkfVA",
-      "videoId": "7c0W1yDkfVA",
-      "title": "Getting Ready For My First Backyard Ultra!",
-      "url": "https://www.youtube.com/watch?v=7c0W1yDkfVA",
+      "id": "6DJjvcYrg9c",
+      "videoId": "6DJjvcYrg9c",
+      "title": "I barely survived The Taco Bell 50km in Denver 2026!",
+      "url": "https://www.youtube.com/watch?v=6DJjvcYrg9c",
       "discipline": "Trail",
       "creator": {
         "name": "Sage Canaday",
@@ -2939,9 +2882,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-10-23T08:29:07.000Z",
-      "durationSeconds": 744,
-      "viewCount": 10049,
+      "publishedAt": "2026-10-12T08:23:14.000Z",
+      "durationSeconds": 454,
+      "viewCount": 15554,
       "kind": "video"
     },
     {
@@ -2960,33 +2903,14 @@
       "athlete": null,
       "publishedAt": "2026-08-30T21:45:06.000Z",
       "durationSeconds": 739,
-      "viewCount": 115184,
+      "viewCount": 115364,
       "kind": "video"
     },
     {
-      "id": "L8xOm3sxn7c",
-      "videoId": "L8xOm3sxn7c",
-      "title": "I tested the best 12 super shoes  coming out of China this week. The results are in.",
-      "url": "https://www.youtube.com/watch?v=L8xOm3sxn7c",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Matt Fox",
-        "slug": "matt-fox",
-        "handle": "SweatElite",
-        "url": "https://www.youtube.com/@SweatElite",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-14T03:33:37.000Z",
-      "durationSeconds": 127,
-      "viewCount": 3941,
-      "kind": "video"
-    },
-    {
-      "id": "SUQdgAYhTbQ",
-      "videoId": "SUQdgAYhTbQ",
-      "title": "Racing the World Half Marathon Champs | Copenhagen World Road Running Championships 2026",
-      "url": "https://www.youtube.com/watch?v=SUQdgAYhTbQ",
+      "id": "QI-Hh1q05gk",
+      "videoId": "QI-Hh1q05gk",
+      "title": "Week of Training for Copenhagen26",
+      "url": "https://www.youtube.com/watch?v=QI-Hh1q05gk",
       "discipline": "Distance",
       "creator": {
         "name": "Rory Linkletter",
@@ -2996,9 +2920,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-09-27T18:00:28.000Z",
-      "durationSeconds": 1876,
-      "viewCount": 44494,
+      "publishedAt": "2026-09-06T16:30:29.000Z",
+      "durationSeconds": 1150,
+      "viewCount": 29155,
       "kind": "video"
     },
     {
@@ -3017,7 +2941,7 @@
       "athlete": null,
       "publishedAt": "2026-08-18T17:00:06.000Z",
       "durationSeconds": 498,
-      "viewCount": 35002,
+      "viewCount": 35028,
       "kind": "video"
     },
     {
@@ -3036,7 +2960,7 @@
       "athlete": null,
       "publishedAt": "2026-09-22T16:29:33.000Z",
       "durationSeconds": 706,
-      "viewCount": 30687,
+      "viewCount": 30743,
       "kind": "video"
     },
     {
@@ -3055,14 +2979,14 @@
       "athlete": null,
       "publishedAt": "2026-09-11T13:00:09.000Z",
       "durationSeconds": 1191,
-      "viewCount": 34973,
+      "viewCount": 34985,
       "kind": "video"
     },
     {
-      "id": "-AZ1eEl0c90",
-      "videoId": "-AZ1eEl0c90",
-      "title": "The Truth About Headlamps",
-      "url": "https://www.youtube.com/watch?v=-AZ1eEl0c90",
+      "id": "nis9yS6oxJk",
+      "videoId": "nis9yS6oxJk",
+      "title": "Inside the Fastest Western States 100 Ever",
+      "url": "https://www.youtube.com/watch?v=nis9yS6oxJk",
       "discipline": "Trail",
       "creator": {
         "name": "Jeff Pelletier",
@@ -3072,9 +2996,9 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-07-28T16:01:07.000Z",
-      "durationSeconds": 364,
-      "viewCount": 22373,
+      "publishedAt": "2026-07-18T15:45:00.000Z",
+      "durationSeconds": 3212,
+      "viewCount": 93495,
       "kind": "video"
     },
     {
@@ -3093,7 +3017,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T17:39:16.000Z",
       "durationSeconds": 1222,
-      "viewCount": 50028,
+      "viewCount": 50107,
       "kind": "video"
     },
     {
@@ -3112,7 +3036,7 @@
       "athlete": null,
       "publishedAt": "2026-08-12T19:14:44.000Z",
       "durationSeconds": 509,
-      "viewCount": 6494,
+      "viewCount": 6496,
       "kind": "video"
     },
     {
@@ -3131,7 +3055,7 @@
       "athlete": null,
       "publishedAt": "2026-08-08T19:23:08.000Z",
       "durationSeconds": 1092,
-      "viewCount": 74206,
+      "viewCount": 74251,
       "kind": "video"
     },
     {
@@ -3150,7 +3074,7 @@
       "athlete": null,
       "publishedAt": "2025-08-23T01:01:58.000Z",
       "durationSeconds": 496,
-      "viewCount": 22739,
+      "viewCount": 22750,
       "kind": "video"
     },
     {
@@ -3169,7 +3093,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:26:44.000Z",
       "durationSeconds": 316,
-      "viewCount": 2468,
+      "viewCount": 2470,
       "kind": "video"
     },
     {
@@ -3207,33 +3131,14 @@
       "athlete": null,
       "publishedAt": "2025-03-21T16:00:06.000Z",
       "durationSeconds": 3149,
-      "viewCount": 2215814,
+      "viewCount": 2219518,
       "kind": "video"
     },
     {
-      "id": "5XhiIkEnrzk",
-      "videoId": "5XhiIkEnrzk",
-      "title": "Honest Review of Every Nike Running Shoe! (2026 line up)",
-      "url": "https://www.youtube.com/watch?v=5XhiIkEnrzk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-08T17:00:31.000Z",
-      "durationSeconds": 1231,
-      "viewCount": 185615,
-      "kind": "video"
-    },
-    {
-      "id": "6Z5Jo1D-pGI",
-      "videoId": "6Z5Jo1D-pGI",
-      "title": "adidas adios pro evo 3",
-      "url": "https://www.youtube.com/watch?v=6Z5Jo1D-pGI",
+      "id": "qliKlXe7wE4",
+      "videoId": "qliKlXe7wE4",
+      "title": "my first race on norwegian singles method - NSM W3",
+      "url": "https://www.youtube.com/watch?v=qliKlXe7wE4",
       "discipline": "Distance",
       "creator": {
         "name": "kofuzi",
@@ -3243,123 +3148,9 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-11-16T16:53:37.000Z",
-      "durationSeconds": 1113,
-      "viewCount": 71824,
-      "kind": "video"
-    },
-    {
-      "id": "5Mx2lhSFFsc",
-      "videoId": "5Mx2lhSFFsc",
-      "title": "marathon training DOWN WEEK - a minor setback",
-      "url": "https://www.youtube.com/watch?v=5Mx2lhSFFsc",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Hellah Good",
-        "slug": "hellah-good",
-        "handle": "HellahGood",
-        "url": "https://www.youtube.com/@HellahGood",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-13T17:51:38.000Z",
-      "durationSeconds": 526,
-      "viewCount": 6006,
-      "kind": "video"
-    },
-    {
-      "id": "9VWI46vWMSg",
-      "videoId": "9VWI46vWMSg",
-      "title": "This Week Decides My New York Marathon",
-      "url": "https://www.youtube.com/watch?v=9VWI46vWMSg",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-25T19:00:20.000Z",
-      "durationSeconds": 1930,
-      "viewCount": 153012,
-      "kind": "video"
-    },
-    {
-      "id": "d3zgXyA4yMo",
-      "videoId": "d3zgXyA4yMo",
-      "title": "EPISODE 28 - BELIEVE or die trying",
-      "url": "https://www.youtube.com/watch?v=d3zgXyA4yMo",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-03T01:00:30.000Z",
-      "durationSeconds": 1759,
-      "viewCount": 163677,
-      "kind": "video"
-    },
-    {
-      "id": "vkCDbseU6Xs",
-      "videoId": "vkCDbseU6Xs",
-      "title": "I Wish I Knew THIS Before My FIRST Half Marathon- 7 BEGINNER TIPS!",
-      "url": "https://www.youtube.com/watch?v=vkCDbseU6Xs",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-18T16:01:46.000Z",
-      "durationSeconds": 1057,
-      "viewCount": 78732,
-      "kind": "video"
-    },
-    {
-      "id": "6DJjvcYrg9c",
-      "videoId": "6DJjvcYrg9c",
-      "title": "I barely survived The Taco Bell 50km in Denver 2026!",
-      "url": "https://www.youtube.com/watch?v=6DJjvcYrg9c",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Sage Canaday",
-        "slug": "sage-canaday",
-        "handle": "Vo2maxProductions",
-        "url": "https://www.youtube.com/@Vo2maxProductions",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-12T08:23:14.000Z",
-      "durationSeconds": 454,
-      "viewCount": 15552,
-      "kind": "video"
-    },
-    {
-      "id": "3zuEfhK7Y1I",
-      "videoId": "3zuEfhK7Y1I",
-      "title": "PROJECT 222: I Broke the Mile World Record | Josh Kerr",
-      "url": "https://www.youtube.com/watch?v=3zuEfhK7Y1I",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Josh Kerr",
-        "slug": "josh-kerr",
-        "handle": null,
-        "url": "https://www.youtube.com/channel/UCm3ERqka5Tzpzdki3RAmKiQ",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-14T15:00:06.000Z",
-      "durationSeconds": 1175,
-      "viewCount": 546060,
+      "publishedAt": "2026-11-18T15:49:47.000Z",
+      "durationSeconds": 1388,
+      "viewCount": 32033,
       "kind": "video"
     },
     {
@@ -3378,14 +3169,128 @@
       "athlete": null,
       "publishedAt": "2026-07-05T10:16:48.000Z",
       "durationSeconds": 1450,
-      "viewCount": 7940,
+      "viewCount": 7951,
       "kind": "video"
     },
     {
-      "id": "QI-Hh1q05gk",
-      "videoId": "QI-Hh1q05gk",
-      "title": "Week of Training for Copenhagen26",
-      "url": "https://www.youtube.com/watch?v=QI-Hh1q05gk",
+      "id": "5XhiIkEnrzk",
+      "videoId": "5XhiIkEnrzk",
+      "title": "Honest Review of Every Nike Running Shoe! (2026 line up)",
+      "url": "https://www.youtube.com/watch?v=5XhiIkEnrzk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-08T17:00:31.000Z",
+      "durationSeconds": 1231,
+      "viewCount": 187499,
+      "kind": "video"
+    },
+    {
+      "id": "5Mx2lhSFFsc",
+      "videoId": "5Mx2lhSFFsc",
+      "title": "marathon training DOWN WEEK - a minor setback",
+      "url": "https://www.youtube.com/watch?v=5Mx2lhSFFsc",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Hellah Good",
+        "slug": "hellah-good",
+        "handle": "HellahGood",
+        "url": "https://www.youtube.com/@HellahGood",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-13T17:51:38.000Z",
+      "durationSeconds": 526,
+      "viewCount": 6007,
+      "kind": "video"
+    },
+    {
+      "id": "OFRU9JR4_bQ",
+      "videoId": "OFRU9JR4_bQ",
+      "title": "How a 2:25 Marathoner Fuels a 24 Mile Long Run",
+      "url": "https://www.youtube.com/watch?v=OFRU9JR4_bQ",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Phily Bowden",
+        "slug": "phily-bowden",
+        "handle": "philybowden",
+        "url": "https://www.youtube.com/@philybowden",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-11T18:00:26.000Z",
+      "durationSeconds": 1576,
+      "viewCount": 136933,
+      "kind": "video"
+    },
+    {
+      "id": "d3zgXyA4yMo",
+      "videoId": "d3zgXyA4yMo",
+      "title": "EPISODE 28 - BELIEVE or die trying",
+      "url": "https://www.youtube.com/watch?v=d3zgXyA4yMo",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-03T01:00:30.000Z",
+      "durationSeconds": 1759,
+      "viewCount": 163715,
+      "kind": "video"
+    },
+    {
+      "id": "vkCDbseU6Xs",
+      "videoId": "vkCDbseU6Xs",
+      "title": "I Wish I Knew THIS Before My FIRST Half Marathon- 7 BEGINNER TIPS!",
+      "url": "https://www.youtube.com/watch?v=vkCDbseU6Xs",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-18T16:01:46.000Z",
+      "durationSeconds": 1057,
+      "viewCount": 79179,
+      "kind": "video"
+    },
+    {
+      "id": "3zuEfhK7Y1I",
+      "videoId": "3zuEfhK7Y1I",
+      "title": "PROJECT 222: I Broke the Mile World Record | Josh Kerr",
+      "url": "https://www.youtube.com/watch?v=3zuEfhK7Y1I",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Josh Kerr",
+        "slug": "josh-kerr",
+        "handle": null,
+        "url": "https://www.youtube.com/channel/UCm3ERqka5Tzpzdki3RAmKiQ",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-08-14T15:00:06.000Z",
+      "durationSeconds": 1175,
+      "viewCount": 548544,
+      "kind": "video"
+    },
+    {
+      "id": "oOk3JQ4JsRQ",
+      "videoId": "oOk3JQ4JsRQ",
+      "title": "Calling My Shot in Edmonton - 2026 Canadian Half Marathon Championships",
+      "url": "https://www.youtube.com/watch?v=oOk3JQ4JsRQ",
       "discipline": "Distance",
       "creator": {
         "name": "Rory Linkletter",
@@ -3395,9 +3300,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-09-06T16:30:29.000Z",
-      "durationSeconds": 1150,
-      "viewCount": 29134,
+      "publishedAt": "2026-08-23T16:30:30.000Z",
+      "durationSeconds": 1456,
+      "viewCount": 24473,
       "kind": "video"
     },
     {
@@ -3416,7 +3321,7 @@
       "athlete": null,
       "publishedAt": "2026-03-20T16:00:06.000Z",
       "durationSeconds": 677,
-      "viewCount": 23993,
+      "viewCount": 24000,
       "kind": "video"
     },
     {
@@ -3435,7 +3340,7 @@
       "athlete": null,
       "publishedAt": "2026-09-12T22:23:02.000Z",
       "durationSeconds": 1002,
-      "viewCount": 40309,
+      "viewCount": 40358,
       "kind": "video"
     },
     {
@@ -3454,14 +3359,14 @@
       "athlete": null,
       "publishedAt": "2026-09-05T13:00:40.000Z",
       "durationSeconds": 1327,
-      "viewCount": 44769,
+      "viewCount": 44780,
       "kind": "video"
     },
     {
-      "id": "nis9yS6oxJk",
-      "videoId": "nis9yS6oxJk",
-      "title": "Inside the Fastest Western States 100 Ever",
-      "url": "https://www.youtube.com/watch?v=nis9yS6oxJk",
+      "id": "qxRQxIYAreM",
+      "videoId": "qxRQxIYAreM",
+      "title": "10 Essentials for Trail Running (in 2026)",
+      "url": "https://www.youtube.com/watch?v=qxRQxIYAreM",
       "discipline": "Trail",
       "creator": {
         "name": "Jeff Pelletier",
@@ -3471,9 +3376,9 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-07-18T15:45:00.000Z",
-      "durationSeconds": 3212,
-      "viewCount": 93154,
+      "publishedAt": "2026-07-13T16:00:25.000Z",
+      "durationSeconds": 746,
+      "viewCount": 79254,
       "kind": "video"
     },
     {
@@ -3492,7 +3397,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T07:59:54.000Z",
       "durationSeconds": 1067,
-      "viewCount": 37822,
+      "viewCount": 37889,
       "kind": "video"
     },
     {
@@ -3511,7 +3416,7 @@
       "athlete": null,
       "publishedAt": "2026-07-20T21:48:31.000Z",
       "durationSeconds": 888,
-      "viewCount": 8809,
+      "viewCount": 8823,
       "kind": "video"
     },
     {
@@ -3530,7 +3435,7 @@
       "athlete": null,
       "publishedAt": "2026-04-25T15:39:20.000Z",
       "durationSeconds": 1376,
-      "viewCount": 60543,
+      "viewCount": 60566,
       "kind": "video"
     },
     {
@@ -3549,7 +3454,7 @@
       "athlete": null,
       "publishedAt": "2025-08-08T23:25:12.000Z",
       "durationSeconds": 592,
-      "viewCount": 23283,
+      "viewCount": 23291,
       "kind": "video"
     },
     {
@@ -3591,6 +3496,44 @@
       "kind": "video"
     },
     {
+      "id": "6Z5Jo1D-pGI",
+      "videoId": "6Z5Jo1D-pGI",
+      "title": "adidas adios pro evo 3",
+      "url": "https://www.youtube.com/watch?v=6Z5Jo1D-pGI",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-16T16:53:37.000Z",
+      "durationSeconds": 1113,
+      "viewCount": 72188,
+      "kind": "video"
+    },
+    {
+      "id": "bNL0ik16eVs",
+      "videoId": "bNL0ik16eVs",
+      "title": "15 Weeks Until the Melbourne Marathon - Vlog 004",
+      "url": "https://www.youtube.com/watch?v=bNL0ik16eVs",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Matt Fox",
+        "slug": "matt-fox",
+        "handle": "SweatElite",
+        "url": "https://www.youtube.com/@SweatElite",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-07-03T00:44:43.000Z",
+      "durationSeconds": 1528,
+      "viewCount": 8996,
+      "kind": "video"
+    },
+    {
       "id": "iR63J-KOw3s",
       "videoId": "iR63J-KOw3s",
       "title": "This Could Be The Fastest Shoe of 2026 - Nike Alphafly 4 Review",
@@ -3606,26 +3549,7 @@
       "athlete": null,
       "publishedAt": "2026-11-04T17:00:21.000Z",
       "durationSeconds": 792,
-      "viewCount": 216545,
-      "kind": "video"
-    },
-    {
-      "id": "ELpwRqMOd-M",
-      "videoId": "ELpwRqMOd-M",
-      "title": "Is Norwegian Singles Method Boring - NSM Week 2",
-      "url": "https://www.youtube.com/watch?v=ELpwRqMOd-M",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-14T12:00:09.000Z",
-      "durationSeconds": 1293,
-      "viewCount": 35995,
+      "viewCount": 217355,
       "kind": "video"
     },
     {
@@ -3648,10 +3572,10 @@
       "kind": "video"
     },
     {
-      "id": "fliTBqLs8oc",
-      "videoId": "fliTBqLs8oc",
-      "title": "NYC Marathon peak week",
-      "url": "https://www.youtube.com/watch?v=fliTBqLs8oc",
+      "id": "5jOFwvlIrqQ",
+      "videoId": "5jOFwvlIrqQ",
+      "title": "More Fitness in Less Time.",
+      "url": "https://www.youtube.com/watch?v=5jOFwvlIrqQ",
       "discipline": "Distance",
       "creator": {
         "name": "Phily Bowden",
@@ -3661,9 +3585,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-10-24T19:23:30.000Z",
-      "durationSeconds": 103,
-      "viewCount": 127224,
+      "publishedAt": "2026-10-08T18:00:30.000Z",
+      "durationSeconds": 1184,
+      "viewCount": 133783,
       "kind": "video"
     },
     {
@@ -3682,7 +3606,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T00:45:34.000Z",
       "durationSeconds": 1629,
-      "viewCount": 94039,
+      "viewCount": 94072,
       "kind": "video"
     },
     {
@@ -3701,7 +3625,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T15:00:07.000Z",
       "durationSeconds": 980,
-      "viewCount": 268836,
+      "viewCount": 271130,
       "kind": "video"
     },
     {
@@ -3720,33 +3644,14 @@
       "athlete": null,
       "publishedAt": "2026-07-17T20:00:25.000Z",
       "durationSeconds": 262,
-      "viewCount": 206821,
+      "viewCount": 208595,
       "kind": "video"
     },
     {
-      "id": "bNL0ik16eVs",
-      "videoId": "bNL0ik16eVs",
-      "title": "15 Weeks Until the Melbourne Marathon - Vlog 004",
-      "url": "https://www.youtube.com/watch?v=bNL0ik16eVs",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Matt Fox",
-        "slug": "matt-fox",
-        "handle": "SweatElite",
-        "url": "https://www.youtube.com/@SweatElite",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-07-03T00:44:43.000Z",
-      "durationSeconds": 1528,
-      "viewCount": 8989,
-      "kind": "video"
-    },
-    {
-      "id": "oOk3JQ4JsRQ",
-      "videoId": "oOk3JQ4JsRQ",
-      "title": "Calling My Shot in Edmonton - 2026 Canadian Half Marathon Championships",
-      "url": "https://www.youtube.com/watch?v=oOk3JQ4JsRQ",
+      "id": "jx3WnfxKcNE",
+      "videoId": "jx3WnfxKcNE",
+      "title": "Fall European Tour  - Starting the Journey to LA 2028",
+      "url": "https://www.youtube.com/watch?v=jx3WnfxKcNE",
       "discipline": "Distance",
       "creator": {
         "name": "Rory Linkletter",
@@ -3756,9 +3661,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-08-23T16:30:30.000Z",
-      "durationSeconds": 1456,
-      "viewCount": 24458,
+      "publishedAt": "2026-08-10T15:00:30.000Z",
+      "durationSeconds": 1108,
+      "viewCount": 20020,
       "kind": "video"
     },
     {
@@ -3777,7 +3682,7 @@
       "athlete": null,
       "publishedAt": "2026-02-26T19:00:06.000Z",
       "durationSeconds": 551,
-      "viewCount": 46805,
+      "viewCount": 46992,
       "kind": "video"
     },
     {
@@ -3796,7 +3701,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T08:09:35.000Z",
       "durationSeconds": 1546,
-      "viewCount": 43288,
+      "viewCount": 43396,
       "kind": "video"
     },
     {
@@ -3815,26 +3720,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T12:45:15.000Z",
       "durationSeconds": 2221,
-      "viewCount": 47473,
-      "kind": "video"
-    },
-    {
-      "id": "qxRQxIYAreM",
-      "videoId": "qxRQxIYAreM",
-      "title": "10 Essentials for Trail Running (in 2026)",
-      "url": "https://www.youtube.com/watch?v=qxRQxIYAreM",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Jeff Pelletier",
-        "slug": "jeff-pelletier",
-        "handle": "jeffpelletier",
-        "url": "https://www.youtube.com/@jeffpelletier",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-07-13T16:00:25.000Z",
-      "durationSeconds": 746,
-      "viewCount": 79062,
+      "viewCount": 47480,
       "kind": "video"
     },
     {
@@ -3853,7 +3739,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T15:51:06.000Z",
       "durationSeconds": 1041,
-      "viewCount": 36189,
+      "viewCount": 36250,
       "kind": "video"
     },
     {
@@ -3891,7 +3777,7 @@
       "athlete": null,
       "publishedAt": "2026-04-18T15:42:32.000Z",
       "durationSeconds": 1163,
-      "viewCount": 78734,
+      "viewCount": 78781,
       "kind": "video"
     },
     {
@@ -3910,7 +3796,7 @@
       "athlete": null,
       "publishedAt": "2025-07-25T22:28:28.000Z",
       "durationSeconds": 668,
-      "viewCount": 24898,
+      "viewCount": 24903,
       "kind": "video"
     },
     {
@@ -3929,7 +3815,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:12:22.000Z",
       "durationSeconds": 897,
-      "viewCount": 9284,
+      "viewCount": 9285,
       "kind": "video"
     },
     {
@@ -3952,29 +3838,10 @@
       "kind": "video"
     },
     {
-      "id": "RRN0p7vDb5w",
-      "videoId": "RRN0p7vDb5w",
-      "title": "I Trained So Hard For This Moment (Dublin Marathon was incredible!)",
-      "url": "https://www.youtube.com/watch?v=RRN0p7vDb5w",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-01T17:00:22.000Z",
-      "durationSeconds": 891,
-      "viewCount": 162106,
-      "kind": "video"
-    },
-    {
-      "id": "2tffR_bGyiU",
-      "videoId": "2tffR_bGyiU",
-      "title": "Puma Fast RB2",
-      "url": "https://www.youtube.com/watch?v=2tffR_bGyiU",
+      "id": "ELpwRqMOd-M",
+      "videoId": "ELpwRqMOd-M",
+      "title": "Is Norwegian Singles Method Boring - NSM Week 2",
+      "url": "https://www.youtube.com/watch?v=ELpwRqMOd-M",
       "discipline": "Distance",
       "creator": {
         "name": "kofuzi",
@@ -3984,104 +3851,9 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-11-12T17:54:04.000Z",
-      "durationSeconds": 941,
-      "viewCount": 156700,
-      "kind": "video"
-    },
-    {
-      "id": "fWrPI6sHEs0",
-      "videoId": "fWrPI6sHEs0",
-      "title": "marathon workout - 1k repeats",
-      "url": "https://www.youtube.com/watch?v=fWrPI6sHEs0",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Hellah Good",
-        "slug": "hellah-good",
-        "handle": "HellahGood",
-        "url": "https://www.youtube.com/@HellahGood",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-06T16:38:47.000Z",
-      "durationSeconds": 865,
-      "viewCount": 6959,
-      "kind": "video"
-    },
-    {
-      "id": "D1ryGrxsB08",
-      "videoId": "D1ryGrxsB08",
-      "title": "BIGGEST session of the block",
-      "url": "https://www.youtube.com/watch?v=D1ryGrxsB08",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-20T07:45:49.000Z",
-      "durationSeconds": 161,
-      "viewCount": 105048,
-      "kind": "video"
-    },
-    {
-      "id": "YxLk_CqCSbE",
-      "videoId": "YxLk_CqCSbE",
-      "title": "EPISODE 26 - Flagestan & FORGET.. or die tryin'",
-      "url": "https://www.youtube.com/watch?v=YxLk_CqCSbE",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-07T02:21:01.000Z",
-      "durationSeconds": 1305,
-      "viewCount": 48487,
-      "kind": "video"
-    },
-    {
-      "id": "r6O_URVcrsk",
-      "videoId": "r6O_URVcrsk",
-      "title": "I Ran a 5K in JAKOB'S Hometown | Return to Running After INJURY!",
-      "url": "https://www.youtube.com/watch?v=r6O_URVcrsk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-07T15:00:10.000Z",
-      "durationSeconds": 1563,
-      "viewCount": 68628,
-      "kind": "video"
-    },
-    {
-      "id": "BmbTpynkpnM",
-      "videoId": "BmbTpynkpnM",
-      "title": "PROJECT 222 | World Record Time Trial and Ticket Giveaway",
-      "url": "https://www.youtube.com/watch?v=BmbTpynkpnM",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Josh Kerr",
-        "slug": "josh-kerr",
-        "handle": null,
-        "url": "https://www.youtube.com/channel/UCm3ERqka5Tzpzdki3RAmKiQ",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-07-12T21:30:06.000Z",
-      "durationSeconds": 273,
-      "viewCount": 34812,
+      "publishedAt": "2026-11-14T12:00:09.000Z",
+      "durationSeconds": 1293,
+      "viewCount": 36114,
       "kind": "video"
     },
     {
@@ -4100,26 +3872,102 @@
       "athlete": null,
       "publishedAt": "2026-05-29T05:53:40.000Z",
       "durationSeconds": 929,
-      "viewCount": 11221,
+      "viewCount": 11224,
       "kind": "video"
     },
     {
-      "id": "jx3WnfxKcNE",
-      "videoId": "jx3WnfxKcNE",
-      "title": "Fall European Tour  - Starting the Journey to LA 2028",
-      "url": "https://www.youtube.com/watch?v=jx3WnfxKcNE",
+      "id": "RRN0p7vDb5w",
+      "videoId": "RRN0p7vDb5w",
+      "title": "I Trained So Hard For This Moment (Dublin Marathon was incredible!)",
+      "url": "https://www.youtube.com/watch?v=RRN0p7vDb5w",
       "discipline": "Distance",
       "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-01T17:00:22.000Z",
+      "durationSeconds": 891,
+      "viewCount": 162511,
+      "kind": "video"
+    },
+    {
+      "id": "fWrPI6sHEs0",
+      "videoId": "fWrPI6sHEs0",
+      "title": "marathon workout - 1k repeats",
+      "url": "https://www.youtube.com/watch?v=fWrPI6sHEs0",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Hellah Good",
+        "slug": "hellah-good",
+        "handle": "HellahGood",
+        "url": "https://www.youtube.com/@HellahGood",
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-08-10T15:00:30.000Z",
-      "durationSeconds": 1108,
-      "viewCount": 20009,
+      "publishedAt": "2026-09-06T16:38:47.000Z",
+      "durationSeconds": 865,
+      "viewCount": 6960,
+      "kind": "video"
+    },
+    {
+      "id": "YxLk_CqCSbE",
+      "videoId": "YxLk_CqCSbE",
+      "title": "EPISODE 26 - Flagestan & FORGET.. or die tryin'",
+      "url": "https://www.youtube.com/watch?v=YxLk_CqCSbE",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-08-07T02:21:01.000Z",
+      "durationSeconds": 1305,
+      "viewCount": 48519,
+      "kind": "video"
+    },
+    {
+      "id": "r6O_URVcrsk",
+      "videoId": "r6O_URVcrsk",
+      "title": "I Ran a 5K in JAKOB'S Hometown | Return to Running After INJURY!",
+      "url": "https://www.youtube.com/watch?v=r6O_URVcrsk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-07T15:00:10.000Z",
+      "durationSeconds": 1563,
+      "viewCount": 68656,
+      "kind": "video"
+    },
+    {
+      "id": "BmbTpynkpnM",
+      "videoId": "BmbTpynkpnM",
+      "title": "PROJECT 222 | World Record Time Trial and Ticket Giveaway",
+      "url": "https://www.youtube.com/watch?v=BmbTpynkpnM",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Josh Kerr",
+        "slug": "josh-kerr",
+        "handle": null,
+        "url": "https://www.youtube.com/channel/UCm3ERqka5Tzpzdki3RAmKiQ",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-07-12T21:30:06.000Z",
+      "durationSeconds": 273,
+      "viewCount": 34862,
       "kind": "video"
     },
     {
@@ -4138,7 +3986,7 @@
       "athlete": null,
       "publishedAt": "2026-02-22T01:00:06.000Z",
       "durationSeconds": 605,
-      "viewCount": 33387,
+      "viewCount": 33465,
       "kind": "video"
     },
     {
@@ -4157,7 +4005,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T15:21:01.000Z",
       "durationSeconds": 1980,
-      "viewCount": 28160,
+      "viewCount": 28242,
       "kind": "video"
     },
     {
@@ -4176,7 +4024,7 @@
       "athlete": null,
       "publishedAt": "2026-08-17T16:15:39.000Z",
       "durationSeconds": 146,
-      "viewCount": 51836,
+      "viewCount": 51865,
       "kind": "video"
     },
     {
@@ -4195,7 +4043,7 @@
       "athlete": null,
       "publishedAt": "2026-06-03T15:16:23.000Z",
       "durationSeconds": 1018,
-      "viewCount": 29251,
+      "viewCount": 29327,
       "kind": "video"
     },
     {
@@ -4214,7 +4062,7 @@
       "athlete": null,
       "publishedAt": "2026-04-15T15:54:48.000Z",
       "durationSeconds": 507,
-      "viewCount": 11622,
+      "viewCount": 11626,
       "kind": "video"
     },
     {
@@ -4233,7 +4081,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T18:10:11.000Z",
       "durationSeconds": 1215,
-      "viewCount": 93932,
+      "viewCount": 93976,
       "kind": "video"
     },
     {
@@ -4252,7 +4100,7 @@
       "athlete": null,
       "publishedAt": "2025-07-11T21:14:58.000Z",
       "durationSeconds": 641,
-      "viewCount": 21927,
+      "viewCount": 21934,
       "kind": "video"
     },
     {
@@ -4271,7 +4119,26 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:04:55.000Z",
       "durationSeconds": 185,
-      "viewCount": 2101,
+      "viewCount": 2103,
+      "kind": "video"
+    },
+    {
+      "id": "2tffR_bGyiU",
+      "videoId": "2tffR_bGyiU",
+      "title": "Puma Fast RB2",
+      "url": "https://www.youtube.com/watch?v=2tffR_bGyiU",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-12T17:54:04.000Z",
+      "durationSeconds": 941,
+      "viewCount": 156930,
       "kind": "video"
     },
     {
@@ -4290,26 +4157,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T17:00:10.000Z",
       "durationSeconds": 892,
-      "viewCount": 170227,
-      "kind": "video"
-    },
-    {
-      "id": "JZA0_uPxYYU",
-      "videoId": "JZA0_uPxYYU",
-      "title": "Norwegian Singles Method, Week 1",
-      "url": "https://www.youtube.com/watch?v=JZA0_uPxYYU",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-10T13:08:11.000Z",
-      "durationSeconds": 1760,
-      "viewCount": 53477,
+      "viewCount": 171515,
       "kind": "video"
     },
     {
@@ -4328,26 +4176,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T15:04:10.000Z",
       "durationSeconds": 377,
-      "viewCount": 12341,
-      "kind": "video"
-    },
-    {
-      "id": "J7XNOB2lQb4",
-      "videoId": "J7XNOB2lQb4",
-      "title": "TWO weeks before New York Marathon...",
-      "url": "https://www.youtube.com/watch?v=J7XNOB2lQb4",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-18T18:00:21.000Z",
-      "durationSeconds": 532,
-      "viewCount": 200567,
+      "viewCount": 12342,
       "kind": "video"
     },
     {
@@ -4366,14 +4195,14 @@
       "athlete": null,
       "publishedAt": "2026-07-31T18:00:17.000Z",
       "durationSeconds": 1458,
-      "viewCount": 52887,
+      "viewCount": 52907,
       "kind": "video"
     },
     {
-      "id": "yUbSi_c23kI",
-      "videoId": "yUbSi_c23kI",
-      "title": "The return to running begins! Can you tell I was excited 😂",
-      "url": "https://www.youtube.com/watch?v=yUbSi_c23kI",
+      "id": "hqwXx_I8bmw",
+      "videoId": "hqwXx_I8bmw",
+      "title": "A 2:23 Marathon Runner Takes On Mallorca's Hardest Climb!",
+      "url": "https://www.youtube.com/watch?v=hqwXx_I8bmw",
       "discipline": "Distance",
       "creator": {
         "name": "Ben Is Running",
@@ -4383,9 +4212,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-09-30T10:51:07.000Z",
-      "durationSeconds": 75,
-      "viewCount": 28588,
+      "publishedAt": "2026-09-27T15:00:16.000Z",
+      "durationSeconds": 2024,
+      "viewCount": 37582,
       "kind": "video"
     },
     {
@@ -4404,26 +4233,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T18:15:06.000Z",
       "durationSeconds": 422,
-      "viewCount": 76582,
-      "kind": "video"
-    },
-    {
-      "id": "N-TSDM4QmaA",
-      "videoId": "N-TSDM4QmaA",
-      "title": "Is this the fastest (legal / illegal) shoe in the world?",
-      "url": "https://www.youtube.com/watch?v=N-TSDM4QmaA",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Matt Fox",
-        "slug": "matt-fox",
-        "handle": "SweatElite",
-        "url": "https://www.youtube.com/@SweatElite",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-04-29T15:30:58.000Z",
-      "durationSeconds": 83,
-      "viewCount": 10490,
+      "viewCount": 76799,
       "kind": "video"
     },
     {
@@ -4442,7 +4252,7 @@
       "athlete": null,
       "publishedAt": "2026-02-05T21:15:06.000Z",
       "durationSeconds": 576,
-      "viewCount": 55570,
+      "viewCount": 55853,
       "kind": "video"
     },
     {
@@ -4461,7 +4271,7 @@
       "athlete": null,
       "publishedAt": "2026-06-06T09:00:17.000Z",
       "durationSeconds": 1144,
-      "viewCount": 16840,
+      "viewCount": 16860,
       "kind": "video"
     },
     {
@@ -4480,7 +4290,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T13:28:02.000Z",
       "durationSeconds": 1442,
-      "viewCount": 26863,
+      "viewCount": 26883,
       "kind": "video"
     },
     {
@@ -4499,7 +4309,7 @@
       "athlete": null,
       "publishedAt": "2026-04-11T14:04:37.000Z",
       "durationSeconds": 791,
-      "viewCount": 4804,
+      "viewCount": 4808,
       "kind": "video"
     },
     {
@@ -4518,7 +4328,7 @@
       "athlete": null,
       "publishedAt": "2026-03-21T17:11:32.000Z",
       "durationSeconds": 934,
-      "viewCount": 109699,
+      "viewCount": 109743,
       "kind": "video"
     },
     {
@@ -4537,7 +4347,7 @@
       "athlete": null,
       "publishedAt": "2025-06-27T21:29:23.000Z",
       "durationSeconds": 683,
-      "viewCount": 45683,
+      "viewCount": 45701,
       "kind": "video"
     },
     {
@@ -4560,6 +4370,25 @@
       "kind": "video"
     },
     {
+      "id": "JZA0_uPxYYU",
+      "videoId": "JZA0_uPxYYU",
+      "title": "Norwegian Singles Method, Week 1",
+      "url": "https://www.youtube.com/watch?v=JZA0_uPxYYU",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-10T13:08:11.000Z",
+      "durationSeconds": 1760,
+      "viewCount": 53627,
+      "kind": "video"
+    },
+    {
       "id": "QXnBLYVJxSs",
       "videoId": "QXnBLYVJxSs",
       "title": "How To Run The Perfect Marathon!",
@@ -4575,26 +4404,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T18:10:30.000Z",
       "durationSeconds": 1134,
-      "viewCount": 115832,
-      "kind": "video"
-    },
-    {
-      "id": "j6QjJogSyrw",
-      "videoId": "j6QjJogSyrw",
-      "title": "Diadora Corsa",
-      "url": "https://www.youtube.com/watch?v=j6QjJogSyrw",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-06T12:30:34.000Z",
-      "durationSeconds": 848,
-      "viewCount": 21422,
+      "viewCount": 116206,
       "kind": "video"
     },
     {
@@ -4613,26 +4423,7 @@
       "athlete": null,
       "publishedAt": "2026-08-23T21:53:29.000Z",
       "durationSeconds": 1762,
-      "viewCount": 3022,
-      "kind": "video"
-    },
-    {
-      "id": "OFRU9JR4_bQ",
-      "videoId": "OFRU9JR4_bQ",
-      "title": "How a 2:25 Marathoner Fuels a 24 Mile Long Run",
-      "url": "https://www.youtube.com/watch?v=OFRU9JR4_bQ",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-11T18:00:26.000Z",
-      "durationSeconds": 1576,
-      "viewCount": 136823,
+      "viewCount": 3025,
       "kind": "video"
     },
     {
@@ -4651,14 +4442,14 @@
       "athlete": null,
       "publishedAt": "2026-07-24T01:30:21.000Z",
       "durationSeconds": 1090,
-      "viewCount": 48897,
+      "viewCount": 48923,
       "kind": "video"
     },
     {
-      "id": "hqwXx_I8bmw",
-      "videoId": "hqwXx_I8bmw",
-      "title": "A 2:23 Marathon Runner Takes On Mallorca's Hardest Climb!",
-      "url": "https://www.youtube.com/watch?v=hqwXx_I8bmw",
+      "id": "okrchBaJXLk",
+      "videoId": "okrchBaJXLk",
+      "title": "I Took On My First Ever Cycling Race | Can A Runner Compete For The WIN?!",
+      "url": "https://www.youtube.com/watch?v=okrchBaJXLk",
       "discipline": "Distance",
       "creator": {
         "name": "Ben Is Running",
@@ -4668,9 +4459,9 @@
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-09-27T15:00:16.000Z",
-      "durationSeconds": 2024,
-      "viewCount": 37568,
+      "publishedAt": "2026-09-20T15:00:27.000Z",
+      "durationSeconds": 1146,
+      "viewCount": 62398,
       "kind": "video"
     },
     {
@@ -4689,7 +4480,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T18:00:06.000Z",
       "durationSeconds": 812,
-      "viewCount": 78249,
+      "viewCount": 78420,
       "kind": "video"
     },
     {
@@ -4708,7 +4499,7 @@
       "athlete": null,
       "publishedAt": "2026-01-12T17:15:06.000Z",
       "durationSeconds": 618,
-      "viewCount": 23970,
+      "viewCount": 23990,
       "kind": "video"
     },
     {
@@ -4727,7 +4518,7 @@
       "athlete": null,
       "publishedAt": "2026-03-15T13:57:48.000Z",
       "durationSeconds": 715,
-      "viewCount": 46009,
+      "viewCount": 46139,
       "kind": "video"
     },
     {
@@ -4746,7 +4537,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T16:46:39.000Z",
       "durationSeconds": 1112,
-      "viewCount": 33273,
+      "viewCount": 33308,
       "kind": "video"
     },
     {
@@ -4765,7 +4556,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T15:38:34.000Z",
       "durationSeconds": 882,
-      "viewCount": 6855,
+      "viewCount": 6858,
       "kind": "video"
     },
     {
@@ -4784,7 +4575,7 @@
       "athlete": null,
       "publishedAt": "2025-11-15T18:46:02.000Z",
       "durationSeconds": 1060,
-      "viewCount": 60832,
+      "viewCount": 60840,
       "kind": "video"
     },
     {
@@ -4803,7 +4594,7 @@
       "athlete": null,
       "publishedAt": "2025-06-13T19:51:09.000Z",
       "durationSeconds": 642,
-      "viewCount": 28049,
+      "viewCount": 28050,
       "kind": "video"
     },
     {
@@ -4826,6 +4617,25 @@
       "kind": "video"
     },
     {
+      "id": "j6QjJogSyrw",
+      "videoId": "j6QjJogSyrw",
+      "title": "Diadora Corsa",
+      "url": "https://www.youtube.com/watch?v=j6QjJogSyrw",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-06T12:30:34.000Z",
+      "durationSeconds": 848,
+      "viewCount": 21472,
+      "kind": "video"
+    },
+    {
       "id": "rxPhCVg6dlo",
       "videoId": "rxPhCVg6dlo",
       "title": "The Most Comfortable Shoe I’ve Ever Bought - ASICS Gel Slowcush Review!",
@@ -4841,64 +4651,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T16:30:31.000Z",
       "durationSeconds": 587,
-      "viewCount": 177268,
-      "kind": "video"
-    },
-    {
-      "id": "YhvbEiM6MS0",
-      "videoId": "YhvbEiM6MS0",
-      "title": "a week of recovery runs",
-      "url": "https://www.youtube.com/watch?v=YhvbEiM6MS0",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-04T12:30:33.000Z",
-      "durationSeconds": 743,
-      "viewCount": 22692,
-      "kind": "video"
-    },
-    {
-      "id": "5jOFwvlIrqQ",
-      "videoId": "5jOFwvlIrqQ",
-      "title": "More Fitness in Less Time.",
-      "url": "https://www.youtube.com/watch?v=5jOFwvlIrqQ",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-08T18:00:30.000Z",
-      "durationSeconds": 1184,
-      "viewCount": 133686,
-      "kind": "video"
-    },
-    {
-      "id": "okrchBaJXLk",
-      "videoId": "okrchBaJXLk",
-      "title": "I Took On My First Ever Cycling Race | Can A Runner Compete For The WIN?!",
-      "url": "https://www.youtube.com/watch?v=okrchBaJXLk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-20T15:00:27.000Z",
-      "durationSeconds": 1146,
-      "viewCount": 62386,
+      "viewCount": 177735,
       "kind": "video"
     },
     {
@@ -4917,7 +4670,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T18:00:06.000Z",
       "durationSeconds": 567,
-      "viewCount": 43038,
+      "viewCount": 43088,
       "kind": "video"
     },
     {
@@ -4936,7 +4689,7 @@
       "athlete": null,
       "publishedAt": "2026-03-07T13:19:45.000Z",
       "durationSeconds": 834,
-      "viewCount": 14724,
+      "viewCount": 14760,
       "kind": "video"
     },
     {
@@ -4955,7 +4708,7 @@
       "athlete": null,
       "publishedAt": "2026-07-29T19:45:27.000Z",
       "durationSeconds": 2131,
-      "viewCount": 32642,
+      "viewCount": 32659,
       "kind": "video"
     },
     {
@@ -4974,7 +4727,7 @@
       "athlete": null,
       "publishedAt": "2025-09-20T16:46:24.000Z",
       "durationSeconds": 1074,
-      "viewCount": 67101,
+      "viewCount": 67106,
       "kind": "video"
     },
     {
@@ -4993,7 +4746,7 @@
       "athlete": null,
       "publishedAt": "2025-05-30T21:15:01.000Z",
       "durationSeconds": 528,
-      "viewCount": 19300,
+      "viewCount": 19302,
       "kind": "video"
     },
     {
@@ -5012,7 +4765,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T21:34:44.000Z",
       "durationSeconds": 289,
-      "viewCount": 10552,
+      "viewCount": 10553,
       "kind": "video"
     }
   ]
