@@ -40,7 +40,7 @@ test-mode connected account id (Stripe Dashboard, test data on, Connect).
 
 ## Discount codes
 
-`discount_codes` (migration `0005_discount_codes`) is the source of truth, not Stripe
+`discount_codes` (PR #35, migration `0005_discount_codes`) is the source of truth, not Stripe
 Coupons or Promotion Codes. Checkout computes the discount on the server and sends
 Stripe the discounted merchandise amount. A Stripe coupon would have to be kept in
 sync with every admin edit, and the order total would only be known after the
@@ -97,16 +97,46 @@ Every signup form, the paid-order page and the main CTAs also report conversions
 
 ## After payment
 
-Best-effort, after the response; a failure is logged and never fails the webhook:
+Best-effort, after the response. The webhook calls `notifyPaidOrder`
+(`src/lib/shop/notify.ts`). A failure is logged and never fails the webhook. With no
+`TEGO_API_KEY`, nothing is sent and the log says so.
 
-1. Receipt to the buyer, via TEGO `POST /api/v1/email/send` (with the drop's ships-by date, if set).
-2. Order alert to every address in /admin → Settings (fallback `ORDER_ALERT_EMAILS`) (Pyramid ships it; House of
-   Track sees it), reply-to the buyer.
-3. The sale on the buyer's TEGO contact, via `POST /api/v1/purchases`
-   (externalId `house-of-track-shop:<order number>`).
+1. Receipt to the buyer. `sendEmail` posts TEGO `POST /api/v1/email/send` and does not
+   set From. TEGO sends from the account's identity, `hello@houseoftrack.media`. The
+   receipt includes the drop's ships-by date when one is set.
+2. A "New order" email from this app, one send per address in /admin → Settings
+   (fallback `ORDER_ALERT_EMAILS`), reply-to the buyer. That is the loop in
+   `notifyPaidOrder`.
+3. The sale on the buyer's TEGO contact. `recordPurchase` (`src/lib/shop/tego.ts`)
+   posts `POST /api/v1/purchases` with externalId `house-of-track-shop:<order number>`,
+   source `api`, status `paid`. TEGO then emails the client's order-alert list ("Who
+   hears about a new order" on Email → Brands & addresses, and the same card on the
+   operator billing page). An empty list goes to the account owner. That list is not
+   the shop's Settings table.
 
-Emails send with an `Idempotency-Key` per order + recipient, so a re-sent webhook
-never mails twice. With no `TEGO_API_KEY`, nothing is sent and the log says so.
+Shop sends use an `Idempotency-Key` per order and recipient, so a re-sent webhook
+never mails twice. `recordPurchase` does not send `fulfillment` yet, so TEGO's alert
+has the order number, amount, summary and buyer email, and no ship-to.
+
+**Follow-up.** Pass a `fulfillment` object (`shipTo`, `items`, `orderUrl`) to
+`recordPurchase`, then remove the local alert loop in `notifyPaidOrder`. TEGO already
+sends the alert. `orderUrl` has to be `https` on `houseoftrack.media` or
+`www.houseoftrack.media`. While both paths run, an address on both lists gets the
+same order twice. Leave /admin → Settings empty until the loop is gone. Receipts and
+the shipped email stay on the shop.
+
+## Brand
+
+From `src/app/globals.css`: cream `#EDE9D8`, ink `#2B2928`, indigo `#4540BF`, navy
+`#0D112D` (`--navy-900`). Display is Galantic (`src/fonts/Galantic-Regular.otf`) with
+an Arial Narrow fallback (`--font-display`). Body is Open Sans (`--font-body`).
+`src/app/layout.tsx` loads Open Sans with `next/font`.
+
+Shop emails (`src/lib/email/layout.ts`) reuse cream, ink and indigo, in
+Helvetica/Arial. The footer is the tagline and houseoftrack.media. It does not print
+a street address. Marketing mail prints `{{account.address}}`. That address is the
+House of Track PO box, never a personal home address, and it does not belong in this
+repo.
 
 ## Environment variables
 
@@ -120,7 +150,7 @@ never mails twice. With no `TEGO_API_KEY`, nothing is sent and the log says so.
 | `TEGO_API_KEY` | House of Track's TEGO API key, scopes `email:send` + `purchases:write` + `contacts:write`. |
 | `TEGO_ACCOUNT_ID` | Only if the key is an admin key; an account-bound key doesn't need it. |
 | `TEGO_API_URL` | Optional, defaults to `https://www.tegomarketing.com`. |
-| `ORDER_ALERT_EMAILS` | Optional fallback. Who gets "New order" emails is set in /admin → Settings; this comma-separated list is used only while that list is empty (the first add there copies it in). |
+| `ORDER_ALERT_EMAILS` | Optional fallback for this app's own alert loop, used only while /admin → Settings is empty (the first add there copies it in). TEGO's order-alert list is separate. |
 | `SITE_URL` | Optional; Stripe return URLs. Defaults to the request's origin. |
 
 Values live in Vercel only. **This repo is public: never put a key, account id or
@@ -141,19 +171,22 @@ Status 2026-11-26: the coming-soon gate is down and the whole site is public. St
 (email), 2 (TEGO API key), 4 (database) and 5 (Stripe webhook) are done; the shop pages are
 live with checkout off. A test drop ("TEST Drop 01 — Hat") sits in Draft: delete or replace it when
 the real drop is set up.
-The admin is live too (docs/ADMIN.md), including Settings for order alerts and Discounts.
+The admin is live too (docs/ADMIN.md), including Discounts and Settings. Settings is the
+shop's own alert list; leave it empty (see After payment).
 As of 2026-12-05 the connected account is on Production, migration `0005` is applied, and
 Drop 01 (Hot Hat, $40, shipping $7) is `live` with an open time of 3:00pm Pacific that day.
-The next production deploy is what turns checkout on. Order-alert recipients (step 6) are
-still worth confirming before that window.
+The next production deploy is what turns checkout on. Confirm TEGO's order-alert list
+before that window (step 6). Leave the shop's Settings list empty until the local
+alert loop is removed.
 
 Production env vars set as of 2026-11-11: `DATABASE_URL`, `POSTGRES_URL_NON_POOLING`,
 `TEGO_API_KEY`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`,
 `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_TEGO_WIDGET_KEY`, `STRIPE_SECRET_KEY`,
 `STRIPE_WEBHOOK_SECRET`. `STRIPE_CONNECTED_ACCOUNT_ID` is set on Production and on
 Preview (2026-12-05), to House of Track's connected account. The next production
-deploy charges live cards. Preview still charges only with a test key. Order alerts
-are set in /admin → Settings, not an env var.
+deploy charges live cards. Preview still charges only with a test key. TEGO emails
+new orders to the client's order-alert list, not from an env var. The shop's
+Settings list is the older loop and stays empty until that loop is removed.
 
 ## Test purchase on a preview
 
@@ -196,8 +229,10 @@ house-of-track Space, with its email account set up):
    houseoftrack@inbox.tegomarketing.com 2026-11-13 → 11-26 while the domain was
    unverified; that address still receives). The two MX records on the `email.`
    subdomain are GoHighLevel/Mailgun leftovers and don't affect the root domain.
-   **Before the first marketing send:** the brand's mailing address is still blank, and
-   the footer's `{{account.address}}` prints it (required by law). Templates "Welcome —
+   **Before the first marketing send:** the footer's `{{account.address}}` is the
+   mailing address (required by law). Use the House of Track PO box, never a personal
+   home address, and do not put that address in this repo. As of 2026-12-05 the field
+   was still blank. Templates "Welcome —
    new subscriber" and "Drop launch — notify list" are in TEGO (Email → Templates) with
    `[EDIT: …]` placeholders waiting on House of Track's copy.
    **Email billing:** campaigns (welcome, drop launch, newsletters) draw from House of
@@ -238,8 +273,9 @@ house-of-track Space, with its email account set up):
    `getStripe()`, so the endpoint needs `STRIPE_SECRET_KEY` as well as the signing
    secret, or every event gets a 400. Live mode has no "send test event": the first real
    delivery shows up under the destination's Event deliveries.
-6. **Alerts:** add who gets "New order" emails in /admin → Settings (Kirk at Pyramid +
-   House of Track), then **Send test** on each and check it isn't in spam.
+6. **Alerts:** TEGO emails the client's order-alert list (empty means the account
+   owner). Do not also fill /admin → Settings until the shop's alert loop is removed,
+   or the same order is mailed twice. See After payment.
 7. **Catalog:** set up the real drop, products, photos and stock in `/admin` (docs/ADMIN.md).
    Keep the drop `draft` until it's ready, then `live` with an open time for a countdown.
 8. **Redeploy after adding env vars** (`vercel --prod`): a deploy made before a var

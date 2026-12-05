@@ -13,7 +13,7 @@ the coming-soon gate, behind a login.
 | Drop | Products in the drop; settings: title, blurb, draft / live / closed, open and close times (Pacific), flat shipping. |
 | Product | Photos (upload, reorder, cover = first), sizes with SKU and stock (sold and held shown), details, delete if never ordered. |
 | Team | Admins. Add by email (they get a set-password link from TEGO), resend a link, remove. |
-| Settings | Order alerts: who gets the "New order" email (no admin login needed). Add, remove, **Send test**. Table `order_alert_recipients` (migration 0002). |
+| Settings | This app's own "New order" list (`order_alert_recipients`, migration 0002). Add, remove, **Send test**. Leave it empty: TEGO emails the client's list, and filling both mails the order twice (docs/SHOP.md). |
 | Discounts | Create, edit, and disable codes (percent or fixed amount, expiry, usage limit, minimum). Table `discount_codes` (migration 0005). The code and amount are copied onto the order at checkout. |
 | Account | Change your password. |
 
@@ -48,8 +48,12 @@ auth schema ("permission denied for schema auth").
 - **Catalog feed:** `GET /api/products` (contract v1, TEGO `docs/catalog-feed.md`). Every visible
   product of every live or closed drop, one "store" per drop. Set House of Track's brand line
   "Catalog for email" to `https://www.houseoftrack.media/api/products`.
-- **Emails:** receipt, order alert, shipped, admin invite and reset, all via `TEGO_API_KEY`.
-- **Purchases:** each paid order lands on the buyer's TEGO contact (unchanged from the shop PR).
+- **Emails:** receipt, shipped, admin invite and reset go through `POST /api/v1/email/send`
+  (`TEGO_API_KEY`). From is the account identity, `hello@houseoftrack.media`. The shop
+  still has its own "New order" loop; TEGO sends a separate alert to the client's list
+  (docs/SHOP.md).
+- **Purchases:** `recordPurchase` posts each paid order (`house-of-track-shop:<order number>`).
+  It does not yet send `fulfillment`.
 - **Request widget:** `NEXT_PUBLIC_TEGO_WIDGET_KEY` = the client user's widget secret in TEGO
   (`/portal/admin/c/<clientId>`). Unset = no widget.
 
