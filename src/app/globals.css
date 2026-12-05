@@ -917,6 +917,6 @@ body:has(.gate-page) { background: var(--navy-900); }
   input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
   select,
   textarea {
-    font-size: max(16px, 1em);
+    font-size: max(16px, 1em) !important; /* beats class rules like .notify-size */
   }
 }
