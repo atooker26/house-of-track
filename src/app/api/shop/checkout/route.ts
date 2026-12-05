@@ -6,6 +6,7 @@ import { chargeLine } from "@/lib/shop/discounts";
 import {
   applicationFeeCents,
   CHECKOUT_HOLD_MINUTES,
+  canSellOnBehalfOf,
   checkoutOpenForRequest,
   connectedAccountId,
   getStripe,
@@ -72,6 +73,8 @@ export async function POST(req: NextRequest) {
   const name = collapsed
     ? `${order.productName} — ${order.variantLabel} × ${order.qty}`
     : `${order.productName} — ${order.variantLabel}`;
+  // House of Track as the named seller when its account can take cards; otherwise TEGO (see canSellOnBehalfOf).
+  const onBehalf = order.totalCents > 0 && (await canSellOnBehalfOf(destination));
   try {
     const session = await getStripe().checkout.sessions.create({
       mode: "payment",
@@ -114,7 +117,8 @@ export async function POST(req: NextRequest) {
       ...(order.totalCents > 0
         ? {
             payment_intent_data: {
-              statement_descriptor_suffix: STATEMENT_DESCRIPTOR_SUFFIX,
+              // As the seller, House of Track's own statement descriptor is used as is.
+              ...(onBehalf ? { on_behalf_of: destination } : { statement_descriptor_suffix: STATEMENT_DESCRIPTOR_SUFFIX }),
               // Fee on the full charge (items + shipping − discount); no tax is collected yet.
               application_fee_amount: applicationFeeCents(order.totalCents),
               transfer_data: { destination },
