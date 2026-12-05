@@ -76,7 +76,12 @@ export default async function ProductPage({ params }: Props) {
               closedLabel={closedLabel(drop)}
               testMode={testModeCheckout()}
             />
-            {!canBuy || product.soldOut ? <NotifyForm dropSlug={drop.slug} soldOut={product.soldOut} /> : null}
+            {!canBuy || product.soldOut ? <NotifyForm
+                dropSlug={drop.slug}
+                productSlug={product.slug}
+                soldOut={product.soldOut}
+                sizes={product.variants.length > 1 ? product.variants.map((v) => v.label) : []}
+              /> : null}
             <p className="shop-product-ship">
               Ships in the US{drop.shippingCents ? `, ${formatCents(drop.shippingCents)} flat` : ", free"}
               {drop.shipsBy ? `, by ${formatShipsBy(drop.shipsBy)}` : ""}. Secure checkout with Stripe.

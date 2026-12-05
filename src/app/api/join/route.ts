@@ -31,17 +31,33 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
  * contact. The join forms (creative/athlete) don't: signing up for the roster isn't
  * asking for marketing email.
  */
+/** "XS/S" → "xs-s": a size label as a tag-safe slug. */
+const tagSlug = (v: string) => v.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
+
+/** Sold-out signups: which product (and size) they're waiting on. Counted by tag in TEGO. */
+function waitlistTags(body: Record<string, unknown>): string[] {
+  if (body.waitlist !== true) return [];
+  const product = typeof body.productSlug === "string" && SLUG.test(body.productSlug) ? body.productSlug : null;
+  if (!product) return [];
+  const size = typeof body.size === "string" ? tagSlug(body.size) : "";
+  return ["waitlist", `waitlist:${product}`, ...(size ? [`waitlist-size:${product}:${size}`] : [])];
+}
+
 function contactFor(
   formType: string,
   dropSlug: string | null,
   roles: string[],
+  waitlist: string[] = [],
 ): { tags: string[]; consentSource: string } | null {
   if (formType === "network-join" && roles.length > 0) {
     return { tags: ["network", ...roles], consentSource: `houseoftrack.media join the network: ${roles.join(", ")}` };
   }
   if (formType === "newsletter") return { tags: ["newsletter"], consentSource: "houseoftrack.media newsletter signup" };
   if (formType === "drop-notify" && dropSlug) {
-    return { tags: ["shop-notify", `drop:${dropSlug}`], consentSource: `houseoftrack.media notify me: ${dropSlug}` };
+    return {
+      tags: ["shop-notify", `drop:${dropSlug}`, ...waitlist],
+      consentSource: `houseoftrack.media ${waitlist.length ? "sold-out waitlist" : "notify me"}: ${dropSlug}`,
+    };
   }
   return null;
 }
@@ -110,6 +126,9 @@ export async function POST(req: NextRequest) {
       profileName: body.profileName,
       message: body.message,
       dropSlug,
+      ...(formType === "drop-notify" && body.waitlist === true
+        ? { waitlist: "sold out", productSlug: body.productSlug, size: body.size }
+        : {}),
       ...(formType === "network-join" ? { roles: roles.join(", ") } : {}),
       // coach survey: the answers and who gave them, flat so the Space submission reads cleanly
       ...(survey ? { survey: SURVEY_SLUG, ...survey.fields } : {}),
@@ -134,7 +153,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true });
   }
 
-  const contact = contactFor(formType, dropSlug, roles);
+  const contact = contactFor(formType, dropSlug, roles, formType === "drop-notify" ? waitlistTags(body) : []);
   if (contact && EMAIL.test(email)) {
     const [firstName, ...rest] = (typeof body.name === "string" ? body.name.trim().slice(0, 120) : "").split(/\s+/);
     await upsertContact({ email, ...contact, firstName: firstName || undefined, lastName: rest.join(" ") || undefined }).catch((err) => console.error("[join] TEGO contact failed:", err));
