@@ -96,3 +96,33 @@ export function applicationFeeCents(totalChargeCents: number): number {
 
 /** Checkout sessions hold stock for this long, then Stripe expires them. Stripe's minimum is 30 minutes. */
 export const CHECKOUT_HOLD_MINUTES = 30;
+
+/**
+ * Who Stripe Checkout names as the seller ("Pay House of Track" vs "Pay Tego LLC").
+ *
+ * Passing `on_behalf_of` makes House of Track's connected account the merchant of
+ * record: its name and branding on Checkout and its name on card statements. TEGO
+ * still takes the application fee. Same pattern as TEGO's invoice payments
+ * (lib/documents/payments/pay.ts in the TEGO repo).
+ *
+ * It only works when that account's `card_payments` capability is active; otherwise
+ * Stripe refuses the session and every checkout breaks. So we look it up first and
+ * fall back to the plain destination charge (Checkout says Tego LLC, still works) on
+ * anything but "active", including a failed lookup. Cached for 5 minutes.
+ */
+const SELLER_CACHE_MS = 5 * 60 * 1000;
+let _seller: { account: string; ok: boolean; at: number } | undefined;
+
+export async function canSellOnBehalfOf(account: string): Promise<boolean> {
+  if (_seller && _seller.account === account && Date.now() - _seller.at < SELLER_CACHE_MS) return _seller.ok;
+  let ok = false;
+  try {
+    const acct = await getStripe().accounts.retrieve(account);
+    ok = acct.capabilities?.card_payments === "active";
+    if (!ok) console.warn("[shop] seller name falls back to TEGO: card_payments is", acct.capabilities?.card_payments ?? "unset");
+  } catch (err) {
+    console.warn("[shop] seller lookup failed, falling back to TEGO", err instanceof Error ? err.message : err);
+  }
+  _seller = { account, ok, at: Date.now() };
+  return ok;
+}
