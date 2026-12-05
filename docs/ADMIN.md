@@ -14,6 +14,7 @@ the coming-soon gate, behind a login.
 | Product | Photos (upload, reorder, cover = first), sizes with SKU and stock (sold and held shown), details, delete if never ordered. |
 | Team | Admins. Add by email (they get a set-password link from TEGO), resend a link, remove. |
 | Settings | Order alerts: who gets the "New order" email (no admin login needed). Add, remove, **Send test**. Table `order_alert_recipients` (migration 0002). |
+| Discounts | Create, edit, and disable codes (percent or fixed amount, expiry, usage limit, minimum). Table `discount_codes` (migration 0005). The code and amount are copied onto the order at checkout. |
 | Account | Change your password. |
 
 The TEGO **request widget** ("Need a change?") sits bottom-right on every console page,

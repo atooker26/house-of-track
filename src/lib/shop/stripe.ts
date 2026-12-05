@@ -7,7 +7,35 @@ import Stripe from "stripe";
  *
  * No connected account = no checkout. Money is never left sitting on TEGO's
  * platform account; the shop shows "Opening soon" instead (see checkoutOpen()).
+ *
+ * Production (`VERCEL_ENV=production`) charges only with a live key. Preview and
+ * local dev charge only with a test key (`sk_test_…`), still as a destination
+ * charge to the connected account. A live key on a preview does not open checkout,
+ * so copying production's key there cannot take a real card.
  */
+
+const PRODUCTION_HOSTS = new Set(["houseoftrack.media", "www.houseoftrack.media"]);
+
+export type CheckoutEnv = {
+  STRIPE_SECRET_KEY?: string;
+  STRIPE_CONNECTED_ACCOUNT_ID?: string;
+  VERCEL_ENV?: string;
+};
+
+export function stripeSecretMode(env: CheckoutEnv = process.env as CheckoutEnv): "missing" | "test" | "live" {
+  const key = env.STRIPE_SECRET_KEY?.trim() ?? "";
+  if (!key) return "missing";
+  return key.startsWith("sk_test_") ? "test" : "live";
+}
+
+export function isProductionDeployment(env: CheckoutEnv = process.env as CheckoutEnv): boolean {
+  return env.VERCEL_ENV === "production";
+}
+
+export function isProductionHost(host: string | null | undefined): boolean {
+  const name = (host ?? "").split(",")[0]?.trim().split(":")[0]?.toLowerCase() ?? "";
+  return PRODUCTION_HOSTS.has(name);
+}
 
 let _stripe: Stripe | undefined;
 
@@ -20,14 +48,30 @@ export function getStripe(): Stripe {
   return _stripe;
 }
 
-export function connectedAccountId(): string | null {
-  const id = process.env.STRIPE_CONNECTED_ACCOUNT_ID?.trim();
-  return id && id.startsWith("acct_") ? id : null;
+export function connectedAccountId(env: CheckoutEnv = process.env as CheckoutEnv): string | null {
+  const id = env.STRIPE_CONNECTED_ACCOUNT_ID?.trim() ?? "";
+  return id.startsWith("acct_") ? id : null;
 }
 
-/** Checkout needs both the platform key and House of Track's connected account. */
-export function checkoutOpen(): boolean {
-  return Boolean(process.env.STRIPE_SECRET_KEY && connectedAccountId());
+/**
+ * Production: live key + connected account (unchanged).
+ * Anywhere else: test key + connected account. Live keys stay shut off previews.
+ */
+export function checkoutOpen(env: CheckoutEnv = process.env as CheckoutEnv): boolean {
+  const mode = stripeSecretMode(env);
+  if (mode === "missing" || !connectedAccountId(env)) return false;
+  if (isProductionDeployment(env)) return mode === "live";
+  return mode === "test";
+}
+
+/** The public site never checks out on a test key, even if a preview is aliased onto it. */
+export function checkoutOpenForRequest(host: string | null | undefined, env: CheckoutEnv = process.env as CheckoutEnv): boolean {
+  if (isProductionHost(host)) return stripeSecretMode(env) === "live" && connectedAccountId(env) !== null;
+  return checkoutOpen(env);
+}
+
+export function testModeCheckout(env: CheckoutEnv = process.env as CheckoutEnv): boolean {
+  return checkoutOpen(env) && stripeSecretMode(env) === "test";
 }
 
 // Card statements read "TEGO LLC* HOUSEOFTRACK", never a bare "TEGO LLC": LB Mile

@@ -88,6 +88,51 @@ export const variants = pgTable(
   ],
 );
 
+export const DISCOUNT_KINDS = ["percent", "fixed"] as const;
+export type DiscountKind = (typeof DISCOUNT_KINDS)[number];
+
+/**
+ * Shop discount codes. The row is the source of truth: checkout computes the
+ * discount here and sends Stripe the resulting amount. `times_used` counts a
+ * hold while checkout is open and a completed use after payment; expiry releases
+ * the hold. Codes are stored uppercase.
+ */
+export const discountCodes = pgTable(
+  "discount_codes",
+  {
+    id: serial("id").primaryKey(),
+    code: text("code").notNull().unique(),
+    kind: text("kind").$type<DiscountKind>().notNull(),
+    /** 1–100 when kind is percent. Null when kind is fixed. */
+    percentOff: integer("percent_off"),
+    /** Cents off the merchandise subtotal when kind is fixed. Null when kind is percent. */
+    amountOffCents: integer("amount_off_cents"),
+    active: integer("active").notNull().default(1),
+    expiresAt: timestamp("expires_at", { withTimezone: true }),
+    /** Null = no cap. Pending checkouts hold a use until they expire or fail. */
+    usageLimit: integer("usage_limit"),
+    timesUsed: integer("times_used").notNull().default(0),
+    /** Merchandise subtotal must reach this. Null = no minimum. Shipping is not counted. */
+    minSubtotalCents: integer("min_subtotal_cents"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    check(
+      "discount_codes_shape",
+      sql`(
+        (${t.kind} = 'percent' and ${t.percentOff} between 1 and 100 and ${t.amountOffCents} is null)
+        or (${t.kind} = 'fixed' and ${t.amountOffCents} > 0 and ${t.percentOff} is null)
+      )`,
+    ),
+    check("discount_codes_code_format", sql`${t.code} ~ '^[A-Z0-9-]{3,32}$'`),
+    check("discount_codes_active_bit", sql`${t.active} in (0, 1)`),
+    check("discount_codes_used_nonneg", sql`${t.timesUsed} >= 0`),
+    check("discount_codes_limit_pos", sql`${t.usageLimit} is null or ${t.usageLimit} > 0`),
+    check("discount_codes_min_pos", sql`${t.minSubtotalCents} is null or ${t.minSubtotalCents} > 0`),
+  ],
+);
+
 export const ORDER_STATUSES = ["pending", "paid", "fulfilled", "cancelled", "refunded"] as const;
 export type OrderStatus = (typeof ORDER_STATUSES)[number];
 
@@ -116,6 +161,11 @@ export const orders = pgTable(
     shipping: jsonb("shipping").$type<ShippingAddress>(),
     subtotalCents: integer("subtotal_cents").notNull(),
     shippingCents: integer("shipping_cents").notNull(),
+    /** Merchandise discount. Shipping is not discounted. */
+    discountCents: integer("discount_cents").notNull().default(0),
+    /** Snapshot of the code text, so later edits don't rewrite the order. */
+    discountCode: text("discount_code"),
+    discountCodeId: integer("discount_code_id").references(() => discountCodes.id),
     totalCents: integer("total_cents").notNull(),
     stripeSessionId: text("stripe_session_id").unique(),
     paymentIntentId: text("payment_intent_id"),
@@ -129,7 +179,11 @@ export const orders = pgTable(
     adminNote: text("admin_note").notNull().default(""),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
   },
-  (t) => [index("orders_status_idx").on(t.status)],
+  (t) => [
+    index("orders_status_idx").on(t.status),
+    index("orders_discount_code_idx").on(t.discountCodeId),
+    check("orders_discount_cents_nonneg", sql`${t.discountCents} >= 0`),
+  ],
 );
 
 export const orderItems = pgTable(

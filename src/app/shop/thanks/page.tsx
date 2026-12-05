@@ -63,6 +63,12 @@ export default async function ThanksPage({ searchParams }: Props) {
               <td>Shipping</td>
               <td>{order.shippingCents ? formatCents(order.shippingCents) : "Free"}</td>
             </tr>
+            {order.discountCents > 0 ? (
+              <tr>
+                <td>Discount{order.discountCode ? ` (${order.discountCode})` : ""}</td>
+                <td>−{formatCents(order.discountCents)}</td>
+              </tr>
+            ) : null}
             <tr className="shop-thanks-total">
               <td>Total</td>
               <td>{formatCents(order.totalCents)}</td>

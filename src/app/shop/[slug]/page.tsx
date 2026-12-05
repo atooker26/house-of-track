@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import { getDb } from "@/db";
 import { formatCents, formatShipsBy, getProductPage, type ShopDrop } from "@/lib/shop/catalog";
-import { checkoutOpen } from "@/lib/shop/stripe";
+import { checkoutOpen, testModeCheckout } from "@/lib/shop/stripe";
 import { eyebrowFor, getDropTagline } from "@/lib/shop/tagline";
 import BuyBox from "./BuyBox";
 import NotifyForm from "./NotifyForm";
@@ -74,6 +74,7 @@ export default async function ProductPage({ params }: Props) {
               variants={product.variants.map((v) => ({ id: v.id, label: v.label, available: v.available, heldOnly: v.heldOnly }))}
               canBuy={canBuy}
               closedLabel={closedLabel(drop)}
+              testMode={testModeCheckout()}
             />
             {!canBuy || product.soldOut ? <NotifyForm dropSlug={drop.slug} soldOut={product.soldOut} /> : null}
             <p className="shop-product-ship">
