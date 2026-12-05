@@ -13,7 +13,7 @@ the coming-soon gate, behind a login.
 | Drop | Products in the drop; settings: title, blurb, draft / live / closed, open and close times (Pacific), flat shipping. |
 | Product | Photos (upload, reorder, cover = first), sizes with SKU and stock (sold and held shown), details, delete if never ordered. |
 | Team | Admins. Add by email (they get a set-password link from TEGO), resend a link, remove. |
-| Settings | This app's own "New order" list (`order_alert_recipients`, migration 0002). Add, remove, **Send test**. Leave it empty: TEGO emails the client's list, and filling both mails the order twice (docs/SHOP.md). |
+| Settings | This app's own "New order" list (`order_alert_recipients`, migration 0002). Add, remove, **Send test**. TEGO already emails its own list (empty = the account owner, Ribich). Put each person on only one of the two lists, or they get the order twice. Today it holds only David Fuller (docs/SHOP.md → After payment). |
 | Discounts | Create, edit, and disable codes (percent or fixed amount, expiry, usage limit, minimum). Table `discount_codes` (migration 0005). The code and amount are copied onto the order at checkout. |
 | Account | Change your password. |
 

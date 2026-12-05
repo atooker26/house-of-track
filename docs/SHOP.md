@@ -22,8 +22,33 @@ everything under it) through and keeps the rest of the site dark. `/creatives` a
 TEGO's platform Stripe account (`STRIPE_SECRET_KEY`) takes the payment as a
 **destination charge** to House of Track's connected account
 (`STRIPE_CONNECTED_ACCOUNT_ID`). TEGO keeps an application fee of 1% + 2.9% + 30¢
-(LB Mile's formula), so House of Track carries its own card costs. Card statements
-read `TEGO LLC* HOUSEOFTRACK`.
+(LB Mile's formula), so House of Track carries its own card costs.
+
+**Who the seller is (2026-12-05, #36).** The charge adds `on_behalf_of` = the connected
+account, so House of Track is the merchant of record: its name on receipts and card
+statements, and Stripe's page names it. That only works while the account's
+`card_payments` capability is `active`, so `canSellOnBehalfOf` (`src/lib/shop/stripe.ts`)
+checks it first (cached 5 minutes). Any other status, or a failed lookup, falls back to
+the plain destination charge (TEGO named, statement `TEGO LLC* HOUSEOFTRACK`) and logs
+`[shop] seller name falls back to TEGO`. A $0 order has no payment and is unaffected.
+
+**Fees with `on_behalf_of`.** Stripe bills the processing fee to TEGO's platform
+account, not the connected account. Stripe sends a "Review connected account fees
+setup" health email about this (first one 2026-12-05). It needs no action: the
+application fee already includes Stripe's 2.9% + 30¢, so TEGO nets its 1%. Example:
+$47 order, Stripe fee about $1.66, application fee about $2.13, House of Track
+receives about $44.87. Don't switch to direct charges to silence the email: House of
+Track would then carry refunds and disputes, and the fee model changes. Buyers don't
+pay a separate processing fee. If costs matter, raise the price instead. Card
+surcharges have card-network rules, aren't allowed on debit cards, and are banned in
+some states.
+
+**What Stripe's page looks like (#38).** Every session sends `branding_settings`:
+display name "House of Track", the wordmark (`/assets/wordmark-navy.png`, https only),
+cream background, indigo button, Open Sans, rounded corners. The display name shows
+even when the seller falls back to TEGO. If Stripe refuses a session because of
+branding, it opens the same session without it (`[shop] checkout branding refused`).
+Receipts and statements follow the seller, not this.
 
 **No connected account = no checkout.** Without `STRIPE_CONNECTED_ACCOUNT_ID` the
 pages show "Opening soon" and the API refuses with 503. Money never sits on TEGO's
@@ -83,7 +108,14 @@ handled once (`processed_stripe_events`). Orders are numbered `HOT-1001`, `HOT-1
 also become TEGO email contacts through `POST /api/v1/contacts` (the site key needs
 `contacts:write`, added 2026-11-13): the newsletter (tag `newsletter`) and drop notify
 (tags `shop-notify`, `drop:<slug>`), each with `consentSource` + `consentAt`. A drop's
-launch email in TEGO targets `drop:<slug>`. The creative/athlete join forms don't become
+launch email in TEGO targets `drop:<slug>`.
+
+**Sold-out waitlist (#37).** Once a product is sold out, its page shows "Email me if more
+come in". Those signups also get `waitlist`, `waitlist:<product-slug>` and, when the
+product has more than one size, `waitlist-size:<product>:<size>` from an optional size
+picker. To count demand for a restock, filter TEGO contacts by `waitlist:<product-slug>`.
+The Space submission records `waitlist: sold out`, and the consent source says
+"sold-out waitlist". The creative/athlete join forms don't become
 email contacts: joining the roster isn't asking for marketing email.
 
 The pre-site list (7 contacts exported from the old GoHighLevel sub-account on
@@ -122,8 +154,14 @@ has the order number, amount, summary and buyer email, and no ship-to.
 `recordPurchase`, then remove the local alert loop in `notifyPaidOrder`. TEGO already
 sends the alert. `orderUrl` has to be `https` on `houseoftrack.media` or
 `www.houseoftrack.media`. While both paths run, an address on both lists gets the
-same order twice. Leave /admin → Settings empty until the loop is gone. Receipts and
-the shipped email stay on the shop.
+same order twice. Receipts and the shipped email stay on the shop.
+
+**Who gets alerts today (2026-12-05).** TEGO's order-alert list for House of Track is
+empty, so TEGO's alert goes to the account owner, David Ribich (houseoftrackpodcast@).
+For HOT-1003 it arrived and was opened. The shop's /admin → Settings list holds **only
+David Fuller**, so he gets the shop's alert, which includes the ship-to. No address is on
+both lists, so nobody gets an order twice. To add someone, put them on exactly one list.
+Never add the account owner to Settings, since they already get TEGO's alert.
 
 ## Brand
 
@@ -172,12 +210,14 @@ Status 2026-11-26: the coming-soon gate is down and the whole site is public. St
 live with checkout off. A test drop ("TEST Drop 01 — Hat") sits in Draft: delete or replace it when
 the real drop is set up.
 The admin is live too (docs/ADMIN.md), including Discounts and Settings. Settings is the
-shop's own alert list; leave it empty (see After payment).
+shop's own alert list. It holds only David Fuller (see After payment).
 As of 2026-12-05 the connected account is on Production, migration `0005` is applied, and
 Drop 01 (Hot Hat, $40, shipping $7) is `live` with an open time of 3:00pm Pacific that day.
-The next production deploy is what turns checkout on. Confirm TEGO's order-alert list
-before that window (step 6). Leave the shop's Settings list empty until the local
-alert loop is removed.
+The next production deploy is what turns checkout on. Launch day: checkout went on with
+#35 + 8b735bb (discount crash fix). Aidan's TRACKTEST order HOT-1003 ($7) passed end
+to end (paid, receipt, TEGO purchase, TEGO alert). The open time was moved back to
+3:00pm Pacific after that test. TRACKTEST is a 100% code: disable it once testing is
+done.
 
 Production env vars set as of 2026-11-11: `DATABASE_URL`, `POSTGRES_URL_NON_POOLING`,
 `TEGO_API_KEY`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`,
@@ -186,7 +226,8 @@ Production env vars set as of 2026-11-11: `DATABASE_URL`, `POSTGRES_URL_NON_POOL
 Preview (2026-12-05), to House of Track's connected account. The next production
 deploy charges live cards. Preview still charges only with a test key. TEGO emails
 new orders to the client's order-alert list, not from an env var. The shop's
-Settings list is the older loop and stays empty until that loop is removed.
+Settings list is the older loop. It holds only addresses that aren't on TEGO's list
+(see After payment).
 
 ## Test purchase on a preview
 
@@ -274,8 +315,8 @@ house-of-track Space, with its email account set up):
    secret, or every event gets a 400. Live mode has no "send test event": the first real
    delivery shows up under the destination's Event deliveries.
 6. **Alerts:** TEGO emails the client's order-alert list (empty means the account
-   owner). Do not also fill /admin → Settings until the shop's alert loop is removed,
-   or the same order is mailed twice. See After payment.
+   owner). /admin → Settings is the shop's own alert loop. Put each person on only one of
+   the two lists, or they get the same order twice. See After payment.
 7. **Catalog:** set up the real drop, products, photos and stock in `/admin` (docs/ADMIN.md).
    Keep the drop `draft` until it's ready, then `live` with an open time for a countdown.
 8. **Redeploy after adding env vars** (`vercel --prod`): a deploy made before a var
