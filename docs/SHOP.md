@@ -142,32 +142,31 @@ Status 2026-11-26: the coming-soon gate is down and the whole site is public. St
 live with checkout off. A test drop ("TEST Drop 01 — Hat") sits in Draft: delete or replace it when
 the real drop is set up.
 The admin is live too (docs/ADMIN.md), including Settings for order alerts and Discounts.
-The connected account is set up in TEGO. Live checkout stays off until
-`STRIPE_CONNECTED_ACCOUNT_ID` is set on Production. Still left before that: order-alert
-recipients (step 6), the real drop (step 7) and one real test order (step 8). A preview
-test purchase is documented above and does not require the Production variable.
+As of 2026-12-05 the connected account is on Production, migration `0005` is applied, and
+Drop 01 (Hot Hat, $40, shipping $7) is `live` with an open time of 3:00pm Pacific that day.
+The next production deploy is what turns checkout on. Order-alert recipients (step 6) are
+still worth confirming before that window.
 
 Production env vars set as of 2026-11-11: `DATABASE_URL`, `POSTGRES_URL_NON_POOLING`,
 `TEGO_API_KEY`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`,
 `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_TEGO_WIDGET_KEY`, `STRIPE_SECRET_KEY`,
-`STRIPE_WEBHOOK_SECRET`. Not set on Production: `STRIPE_CONNECTED_ACCOUNT_ID` (live
-checkout stays off until it is). The connected account exists in TEGO; the variable
-is set on **Preview only** (2026-12-05) so a preview can destination-charge it in
-test mode. Do not copy that variable onto Production until a real drop should take
-live cards. Order alerts are set in /admin → Settings, not an env var.
+`STRIPE_WEBHOOK_SECRET`. `STRIPE_CONNECTED_ACCOUNT_ID` is set on Production and on
+Preview (2026-12-05), to House of Track's connected account. The next production
+deploy charges live cards. Preview still charges only with a test key. Order alerts
+are set in /admin → Settings, not an env var.
 
 ## Test purchase on a preview
 
-Production behavior does not change: `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`
-are Production-only, and Production `STRIPE_CONNECTED_ACCOUNT_ID` is still unset, so
-www.houseoftrack.media keeps showing "Opening soon".
+`STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` are Production-only (the live key and
+the live webhook). Production `STRIPE_CONNECTED_ACCOUNT_ID` is set, so a production
+deploy charges for real. A preview still needs its own test key.
 
 Set these on the Vercel **Preview** environment (names only; not Production):
 
 | Name | What to put there |
 | --- | --- |
 | `STRIPE_SECRET_KEY` | TEGO platform **test** secret (`sk_test_…`). Preview does not inherit the live key. |
-| `STRIPE_CONNECTED_ACCOUNT_ID` | Already set on Preview to House of Track's connected account. If Stripe says that account isn't in test mode, replace the Preview value with the test-mode account id. Leave Production unset. |
+| `STRIPE_CONNECTED_ACCOUNT_ID` | Set on Preview and on Production. If Stripe says the account isn't in test mode, the Preview value needs the test-mode account id. Production keeps the live account. |
 | `STRIPE_WEBHOOK_SECRET` | Signing secret of a **test-mode** webhook endpoint whose URL is `https://<preview-host>/api/shop/webhook` and whose events are `checkout.session.completed` and `checkout.session.expired`. |
 | `DATABASE_URL` | The shop database. It is Production-only today, so Preview has no database until this is set. Pointing it at production writes the test order into the live order list. |
 | `NEXT_PUBLIC_SUPABASE_URL` | Same project URL as Production, or Preview admin login cannot start. |
@@ -175,7 +174,7 @@ Set these on the Vercel **Preview** environment (names only; not Production):
 
 Redeploy the preview after the variables exist. Then:
 
-1. Apply migration `0005_discount_codes` to the database that Preview `DATABASE_URL` uses: `POSTGRES_URL_NON_POOLING=… npm run db:migrate`, from this branch. This does not turn checkout on. It has not been applied to production from here.
+1. Migration `0005_discount_codes` is already applied on the House of Track database (2026-12-05). A new database still needs `POSTGRES_URL_NON_POOLING=… npm run db:migrate` from this branch.
 2. In `/admin/discounts` on that database, create **TRACKTEST**: percent, 100, active, usage limit 5, no expiry, no minimum. Disable it before live checkout.
 3. The drop being purchased has to be `live` and open. A draft test drop stays hidden. Setting it live on a shared production database also lists it on the public shop, where checkout stays "Opening soon".
 4. Open the preview `/shop/<product>`, enter `TRACKTEST`, Apply (the line should say what comes off and what is left, including shipping), then Buy now.
@@ -214,10 +213,9 @@ house-of-track Space, with its email account set up):
    2026-11-13), bound to the House
    of Track client → Vercel `TEGO_API_KEY`. TEGO's create form starts with **every**
    scope selected: turn the others off, don't click the two you want.
-3. **Stripe Connect (account ready, Production env still unset):** House of Track's
-   connected account is set up in TEGO. `STRIPE_CONNECTED_ACCOUNT_ID` is on Vercel
-   Preview only, not Production, so the live shop stays closed. Setting it on
-   Production turns live checkout on. `STRIPE_SECRET_KEY` is done (2026-11-11): a live
+3. **Stripe Connect (done 2026-12-05):** House of Track's connected account is set up,
+   and `STRIPE_CONNECTED_ACCOUNT_ID` is on Vercel Production and Preview. The next
+   production deploy takes live cards. `STRIPE_SECRET_KEY` is done (2026-11-11): a live
    standard key on TEGO's platform account named "House of Track", so it can be rolled
    without touching the other sites. Creating a key needs the account owner's Touch ID.
 4. **Database (done 2026-11-10):** Supabase project `house-of-track`, migration
@@ -228,9 +226,9 @@ house-of-track Space, with its email account set up):
    production. Later migrations: `POSTGRES_URL_NON_POOLING=… npm run db:migrate`, run from
    `main` (a stale branch can miss a migration). The URLs are **Sensitive** in Vercel,
    so `vercel env pull` writes them blank and the script stops with "No Postgres URL": paste
-   the session-pooler URL from Supabase instead. Applied so far: `0000`–`0004`
-   (checked 2026-11-26). `0005_discount_codes` is in the repo and has not been applied
-   to production.
+   the session-pooler URL from Supabase instead. Applied so far: `0000`–`0005`
+   (`0005_discount_codes` applied 2026-12-05). The `discount_codes` table is owned by
+   `hot_app`, same as the other shop tables.
 5. **Stripe webhook (done 2026-11-11):** destination `house-of-track` on TEGO's platform
    account (Your account, Snapshot payload). Endpoint
    `https://www.houseoftrack.media/api/shop/webhook` with events
