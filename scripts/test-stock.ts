@@ -6,11 +6,12 @@
 import assert from "node:assert/strict";
 import { eq } from "drizzle-orm";
 import { connectPglite, type Db } from "../src/db";
-import { drops, orderAlertRecipients as alertTable, orders, products, variants } from "../src/db/schema";
+import { discountCodes, drops, orderAlertRecipients as alertTable, orders, products, variants } from "../src/db/schema";
 import { orderAlertRecipients } from "../src/lib/shop/notify";
 import { dropPhase, formatShipsBy, getCurrentDrop, runOf } from "../src/lib/shop/catalog";
+import { assessDiscount, chargeLine, discountCentsFor, type DiscountRow } from "../src/lib/shop/discounts";
 import { attachSession, completeOrder, createPendingOrder, onceForEvent, releaseOrder, ShopError } from "../src/lib/shop/orders";
-import { applicationFeeCents, STATEMENT_DESCRIPTOR } from "../src/lib/shop/stripe";
+import { applicationFeeCents, checkoutOpen, checkoutOpenForRequest, STATEMENT_DESCRIPTOR } from "../src/lib/shop/stripe";
 
 let passed = 0;
 async function check(name: string, fn: () => Promise<void> | void) {
@@ -19,14 +20,20 @@ async function check(name: string, fn: () => Promise<void> | void) {
   console.log(`  ✓ ${name}`);
 }
 
-async function seed(db: Db, stock: number | null, opts: { startsAt?: Date | null; status?: "live" | "closed" | "draft" } = {}) {
+async function seed(db: Db, stock: number | null, opts: { startsAt?: Date | null; status?: "live" | "closed" | "draft"; shippingCents?: number; priceCents?: number } = {}) {
   const [d] = await db
     .insert(drops)
-    .values({ slug: `d-${Math.random()}`, title: "T", status: opts.status ?? "live", startsAt: opts.startsAt ?? null, shippingCents: 600 })
+    .values({
+      slug: `d-${Math.random()}`,
+      title: "T",
+      status: opts.status ?? "live",
+      startsAt: opts.startsAt ?? null,
+      shippingCents: opts.shippingCents ?? 600,
+    })
     .returning();
   const [p] = await db
     .insert(products)
-    .values({ dropId: d.id, slug: `p-${Math.random()}`, name: "Hat", priceCents: 3800 })
+    .values({ dropId: d.id, slug: `p-${Math.random()}`, name: "Hat", priceCents: opts.priceCents ?? 3800 })
     .returning();
   const [v] = await db
     .insert(variants)
@@ -166,6 +173,207 @@ async function main() {
     assert.equal((await getCurrentDrop(fresh))?.id, closed.drop.id);
     const live = await seed(fresh, 5, { status: "live" });
     assert.equal((await getCurrentDrop(fresh))?.id, live.drop.id);
+  });
+
+  await check("discount math: percent rounds half up, fixed amount cannot exceed the subtotal", () => {
+    assert.equal(discountCentsFor(3800, { kind: "percent", percentOff: 100, amountOffCents: null }), 3800);
+    assert.equal(discountCentsFor(3801, { kind: "percent", percentOff: 50, amountOffCents: null }), 1901);
+    assert.equal(discountCentsFor(100, { kind: "percent", percentOff: 10, amountOffCents: null }), 10);
+    assert.equal(discountCentsFor(3800, { kind: "fixed", percentOff: null, amountOffCents: 500 }), 500);
+    assert.equal(discountCentsFor(3800, { kind: "fixed", percentOff: null, amountOffCents: 9000 }), 3800);
+    assert.equal(discountCentsFor(0, { kind: "percent", percentOff: 100, amountOffCents: null }), 0);
+    // Shipping is not part of the merchandise line Stripe is charged.
+    assert.deepEqual(chargeLine(7600, 0, 2), { unitAmount: 3800, quantity: 2 });
+    assert.deepEqual(chargeLine(100, 2, 3), { unitAmount: 98, quantity: 1 });
+  });
+
+  const baseRow = (over: Partial<DiscountRow> = {}): DiscountRow => ({
+    id: 1,
+    code: "SAVE",
+    kind: "percent",
+    percentOff: 20,
+    amountOffCents: null,
+    active: 1,
+    expiresAt: null,
+    usageLimit: null,
+    timesUsed: 0,
+    minSubtotalCents: null,
+    ...over,
+  });
+
+  await check("discount validation rejects invalid, inactive, expired, over-limit, and below-minimum codes", () => {
+    const now = new Date("2026-12-05T12:00:00Z");
+    assert.equal(assessDiscount(null, 3800, now).ok, false);
+    assert.equal((assessDiscount(null, 3800, now) as { reason: string }).reason, "invalid");
+    assert.equal((assessDiscount(baseRow({ active: 0 }), 3800, now) as { reason: string }).reason, "inactive");
+    assert.equal(
+      (assessDiscount(baseRow({ expiresAt: new Date("2026-12-05T11:59:00Z") }), 3800, now) as { reason: string }).reason,
+      "expired",
+    );
+    assert.equal((assessDiscount(baseRow({ usageLimit: 2, timesUsed: 2 }), 3800, now) as { reason: string }).reason, "over_limit");
+    assert.equal((assessDiscount(baseRow({ minSubtotalCents: 5000 }), 3800, now) as { reason: string }).reason, "minimum");
+    const ok = assessDiscount(baseRow({ expiresAt: new Date("2026-12-06T00:00:00Z"), usageLimit: 2, timesUsed: 1 }), 3800, now);
+    assert.equal(ok.ok && ok.discountCents, 760);
+  });
+
+  await check("a valid code is stored on the order and comes off the item, not shipping", async () => {
+    const { variant } = await seed(db, 5);
+    const [code] = await db
+      .insert(discountCodes)
+      .values({ code: `HALF${variant.id}`, kind: "percent", percentOff: 50, active: 1 })
+      .returning();
+    const o = await createPendingOrder(db, { variantId: variant.id, qty: 2, code: ` half${variant.id} ` });
+    assert.equal(o.discountCode, code.code);
+    assert.equal(o.discountCents, 3800);
+    assert.equal(o.subtotalCents, 7600);
+    assert.equal(o.shippingCents, 600);
+    assert.equal(o.totalCents, 4400);
+    const [saved] = await db.select().from(orders).where(eq(orders.id, o.orderId));
+    assert.equal(saved.discountCode, code.code);
+    assert.equal(saved.discountCents, 3800);
+    assert.equal(saved.totalCents, 4400);
+    const [held] = await db.select().from(discountCodes).where(eq(discountCodes.id, code.id));
+    assert.equal(held.timesUsed, 1);
+  });
+
+  await check("invalid, inactive, expired, over-limit, and minimum failures reserve nothing", async () => {
+    const { variant } = await seed(db, 4);
+    const [inactive] = await db
+      .insert(discountCodes)
+      .values({ code: `OFF${variant.id}`, kind: "fixed", amountOffCents: 500, active: 0 })
+      .returning();
+    const [expired] = await db
+      .insert(discountCodes)
+      .values({
+        code: `OLD${variant.id}`,
+        kind: "percent",
+        percentOff: 10,
+        active: 1,
+        expiresAt: new Date(Date.now() - 60_000),
+      })
+      .returning();
+    const [capped] = await db
+      .insert(discountCodes)
+      .values({ code: `ONE${variant.id}`, kind: "percent", percentOff: 100, active: 1, usageLimit: 1 })
+      .returning();
+    const [minny] = await db
+      .insert(discountCodes)
+      .values({ code: `MIN${variant.id}`, kind: "percent", percentOff: 10, active: 1, minSubtotalCents: 10000 })
+      .returning();
+
+    assert.equal(await errCode(createPendingOrder(db, { variantId: variant.id, qty: 1, code: "NOPE" })), "BAD_CODE");
+    assert.equal(await errCode(createPendingOrder(db, { variantId: variant.id, qty: 1, code: inactive.code })), "BAD_CODE");
+    assert.equal(await errCode(createPendingOrder(db, { variantId: variant.id, qty: 1, code: expired.code })), "BAD_CODE");
+    assert.equal(await errCode(createPendingOrder(db, { variantId: variant.id, qty: 1, code: minny.code })), "BAD_CODE");
+    const won = await createPendingOrder(db, { variantId: variant.id, qty: 1, code: capped.code });
+    assert.equal(won.discountCents, 3800);
+    assert.equal(won.totalCents, 600);
+    assert.equal(await errCode(createPendingOrder(db, { variantId: variant.id, qty: 1, code: capped.code })), "BAD_CODE");
+    assert.deepEqual(await counts(db, variant.id), { reserved: 1, sold: 0 });
+    const [used] = await db.select().from(discountCodes).where(eq(discountCodes.id, capped.id));
+    assert.equal(used.timesUsed, 1);
+    // The failed attempts did not consume a use.
+    for (const id of [inactive.id, expired.id, minny.id]) {
+      const [row] = await db.select().from(discountCodes).where(eq(discountCodes.id, id));
+      assert.equal(row.timesUsed, 0);
+    }
+  });
+
+  await check("an expired checkout gives the discount use back; paying keeps it", async () => {
+    const { variant } = await seed(db, 5);
+    const [code] = await db
+      .insert(discountCodes)
+      .values({ code: `USE${variant.id}`, kind: "fixed", amountOffCents: 500, active: 1, usageLimit: 2 })
+      .returning();
+    const pending = await createPendingOrder(db, { variantId: variant.id, qty: 1, code: code.code });
+    await attachSession(db, pending.orderId, `cs_disc_${variant.id}`);
+    assert.equal(await releaseOrder(db, { sessionId: `cs_disc_${variant.id}` }), true);
+    assert.equal(await releaseOrder(db, { sessionId: `cs_disc_${variant.id}` }), false);
+    let [row] = await db.select().from(discountCodes).where(eq(discountCodes.id, code.id));
+    assert.equal(row.timesUsed, 0);
+    const paid = await createPendingOrder(db, { variantId: variant.id, qty: 1, code: code.code });
+    await attachSession(db, paid.orderId, `cs_paid_${variant.id}`);
+    await completeOrder(db, `cs_paid_${variant.id}`, {
+      email: "buyer@example.com",
+      name: "A Buyer",
+      shipping: null,
+      paymentIntentId: "pi_disc",
+      totalCents: paid.totalCents,
+    });
+    [row] = await db.select().from(discountCodes).where(eq(discountCodes.id, code.id));
+    assert.equal(row.timesUsed, 1);
+    const [order] = await db.select().from(orders).where(eq(orders.id, paid.orderId));
+    assert.equal(order.status, "paid");
+    assert.equal(order.discountCents, 500);
+    assert.equal(order.totalCents, 3800 - 500 + 600);
+  });
+
+  await check("two buyers cannot both take the last use of a code", async () => {
+    const { variant } = await seed(db, 10);
+    const [code] = await db
+      .insert(discountCodes)
+      .values({ code: `RACE${variant.id}`, kind: "percent", percentOff: 25, active: 1, usageLimit: 1 })
+      .returning();
+    const results = await Promise.all(
+      Array.from({ length: 6 }, () => errCode(createPendingOrder(db, { variantId: variant.id, qty: 1, code: code.code }))),
+    );
+    assert.equal(results.filter((r) => r === "ok").length, 1);
+    assert.equal(results.filter((r) => r === "BAD_CODE").length, 5);
+    const [row] = await db.select().from(discountCodes).where(eq(discountCodes.id, code.id));
+    assert.equal(row.timesUsed, 1);
+  });
+
+  await check("a discount that leaves under $0.50 is refused and holds nothing", async () => {
+    const { variant } = await seed(db, 3, { shippingCents: 0, priceCents: 100 });
+    const [code] = await db
+      .insert(discountCodes)
+      .values({ code: `TINY${variant.id}`, kind: "fixed", amountOffCents: 60, active: 1 })
+      .returning();
+    assert.equal(await errCode(createPendingOrder(db, { variantId: variant.id, qty: 1, code: code.code })), "BAD_CODE");
+    assert.deepEqual(await counts(db, variant.id), { reserved: 0, sold: 0 });
+    const [row] = await db.select().from(discountCodes).where(eq(discountCodes.id, code.id));
+    assert.equal(row.timesUsed, 0);
+  });
+
+  await check("production checkout stays closed without a connected account, and a live key cannot charge a preview", () => {
+    assert.equal(checkoutOpen({ STRIPE_SECRET_KEY: "sk_live_x", VERCEL_ENV: "production" }), false);
+    assert.equal(
+      checkoutOpen({ STRIPE_SECRET_KEY: "sk_live_x", STRIPE_CONNECTED_ACCOUNT_ID: "acct_live", VERCEL_ENV: "production" }),
+      true,
+    );
+    assert.equal(
+      checkoutOpen({ STRIPE_SECRET_KEY: "sk_test_x", STRIPE_CONNECTED_ACCOUNT_ID: "acct_test", VERCEL_ENV: "production" }),
+      false,
+    );
+    assert.equal(
+      checkoutOpen({ STRIPE_SECRET_KEY: "sk_live_x", STRIPE_CONNECTED_ACCOUNT_ID: "acct_live", VERCEL_ENV: "preview" }),
+      false,
+    );
+    assert.equal(checkoutOpen({ STRIPE_SECRET_KEY: "sk_test_x", VERCEL_ENV: "preview" }), false);
+    assert.equal(
+      checkoutOpen({ STRIPE_SECRET_KEY: "sk_test_x", STRIPE_CONNECTED_ACCOUNT_ID: "not-an-account", VERCEL_ENV: "preview" }),
+      false,
+    );
+    assert.equal(
+      checkoutOpen({ STRIPE_SECRET_KEY: "sk_test_x", STRIPE_CONNECTED_ACCOUNT_ID: "acct_test", VERCEL_ENV: "preview" }),
+      true,
+    );
+    assert.equal(
+      checkoutOpenForRequest("www.houseoftrack.media", {
+        STRIPE_SECRET_KEY: "sk_test_x",
+        STRIPE_CONNECTED_ACCOUNT_ID: "acct_test",
+        VERCEL_ENV: "preview",
+      }),
+      false,
+    );
+    assert.equal(
+      checkoutOpenForRequest("www.houseoftrack.media", {
+        STRIPE_SECRET_KEY: "sk_live_x",
+        STRIPE_CONNECTED_ACCOUNT_ID: "acct_live",
+        VERCEL_ENV: "production",
+      }),
+      true,
+    );
   });
 
   await check("order alerts use the admin list, falling back to ORDER_ALERT_EMAILS only while it's empty", async () => {

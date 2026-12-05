@@ -2,13 +2,15 @@ import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 import { getDb } from "@/db";
 import { attachSession, createPendingOrder, MAX_QTY, releaseOrder, ShopError } from "@/lib/shop/orders";
+import { chargeLine } from "@/lib/shop/discounts";
 import {
   applicationFeeCents,
   CHECKOUT_HOLD_MINUTES,
-  checkoutOpen,
+  checkoutOpenForRequest,
   connectedAccountId,
   getStripe,
   STATEMENT_DESCRIPTOR_SUFFIX,
+  testModeCheckout,
 } from "@/lib/shop/stripe";
 
 export const runtime = "nodejs";
@@ -16,6 +18,7 @@ export const runtime = "nodejs";
 const Body = z.object({
   variantId: z.number().int().positive(),
   qty: z.number().int().min(1).max(MAX_QTY),
+  code: z.string().trim().max(40).optional(),
 });
 
 function siteUrl(req: NextRequest): string {
@@ -30,12 +33,20 @@ function absoluteImage(base: string, src: string | null): string[] {
   return base.startsWith("https://") ? [`${base}${src.startsWith("/") ? "" : "/"}${src}`] : [];
 }
 
-const STATUS: Record<ShopError["code"], number> = { NOT_FOUND: 404, NOT_OPEN: 409, SOLD_OUT: 409, BAD_QTY: 400 };
+const STATUS: Record<ShopError["code"], number> = {
+  NOT_FOUND: 404,
+  NOT_OPEN: 409,
+  SOLD_OUT: 409,
+  BAD_QTY: 400,
+  BAD_CODE: 400,
+};
 
 export async function POST(req: NextRequest) {
   // No connected account = no checkout. Never take money onto TEGO's platform account.
+  // The public host only charges with a live key. Previews charge only with a test key.
+  const host = req.headers.get("x-forwarded-host") ?? req.headers.get("host");
   const destination = connectedAccountId();
-  if (!checkoutOpen() || !destination) {
+  if (!checkoutOpenForRequest(host) || !destination) {
     return NextResponse.json({ error: { code: "NOT_OPEN", message: "The shop opens soon." } }, { status: 503 });
   }
 
@@ -47,7 +58,7 @@ export async function POST(req: NextRequest) {
   const db = await getDb();
   let order;
   try {
-    order = await createPendingOrder(db, parsed.data);
+    order = await createPendingOrder(db, { variantId: parsed.data.variantId, qty: parsed.data.qty, code: parsed.data.code });
   } catch (err) {
     if (err instanceof ShopError) {
       return NextResponse.json({ error: { code: err.code, message: err.message } }, { status: STATUS[err.code] });
@@ -56,17 +67,23 @@ export async function POST(req: NextRequest) {
   }
 
   const base = siteUrl(req);
+  const line = chargeLine(order.subtotalCents, order.discountCents, order.qty);
+  const collapsed = line.quantity !== order.qty;
+  const name = collapsed
+    ? `${order.productName} — ${order.variantLabel} × ${order.qty}`
+    : `${order.productName} — ${order.variantLabel}`;
   try {
     const session = await getStripe().checkout.sessions.create({
       mode: "payment",
       line_items: [
         {
-          quantity: order.qty,
+          quantity: line.quantity,
           price_data: {
             currency: "usd",
-            unit_amount: order.unitPriceCents,
+            unit_amount: line.unitAmount,
             product_data: {
-              name: `${order.productName} — ${order.variantLabel}`,
+              name,
+              ...(order.discountCode ? { description: `Discount code ${order.discountCode}` } : {}),
               images: absoluteImage(base, order.productImage),
             },
           },
@@ -84,26 +101,41 @@ export async function POST(req: NextRequest) {
       ],
       phone_number_collection: { enabled: false },
       client_reference_id: order.number,
-      metadata: { site: "house-of-track", orderId: String(order.orderId), orderNumber: order.number },
+      metadata: {
+        site: "house-of-track",
+        orderId: String(order.orderId),
+        orderNumber: order.number,
+        ...(order.discountCode ? { discountCode: order.discountCode, discountCents: String(order.discountCents) } : {}),
+      },
       expires_at: Math.floor(Date.now() / 1000) + CHECKOUT_HOLD_MINUTES * 60,
       success_url: `${base}/shop/thanks?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${base}/shop/${order.productSlug}`,
-      payment_intent_data: {
-        statement_descriptor_suffix: STATEMENT_DESCRIPTOR_SUFFIX,
-        // Fee on the full charge (items + shipping); no tax is collected yet.
-        application_fee_amount: applicationFeeCents(order.totalCents),
-        transfer_data: { destination },
-        metadata: { site: "house-of-track", orderNumber: order.number },
-      },
+      // A fully discounted order (no shipping left either) has nothing to transfer.
+      ...(order.totalCents > 0
+        ? {
+            payment_intent_data: {
+              statement_descriptor_suffix: STATEMENT_DESCRIPTOR_SUFFIX,
+              // Fee on the full charge (items + shipping − discount); no tax is collected yet.
+              application_fee_amount: applicationFeeCents(order.totalCents),
+              transfer_data: { destination },
+              metadata: { site: "house-of-track", orderNumber: order.number },
+            },
+          }
+        : {}),
     });
     await attachSession(db, order.orderId, session.id);
     return NextResponse.json({ checkoutUrl: session.url });
   } catch (err) {
     // Give the units back right away rather than holding them for nothing.
     await releaseOrder(db, { orderId: order.orderId }).catch(() => {});
-    console.error("[shop] checkout session failed", err instanceof Error ? err.message : err);
+    const detail = err instanceof Error ? err.message : "";
+    console.error("[shop] checkout session failed", detail);
+    const hint =
+      testModeCheckout() && /no such (destination|account)|connected account/i.test(detail)
+        ? " That connected account isn't in Stripe test mode, so this preview can't charge it."
+        : "";
     return NextResponse.json(
-      { error: { code: "STRIPE", message: "Checkout couldn't start. Try again in a minute." } },
+      { error: { code: "STRIPE", message: `Checkout couldn't start. Try again in a minute.${hint}` } },
       { status: 502 },
     );
   }

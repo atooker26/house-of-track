@@ -56,6 +56,7 @@ function totalsRows(v: View): string {
   return (
     line("Subtotal", formatCents(o.subtotalCents)) +
     line("Shipping", o.shippingCents ? formatCents(o.shippingCents) : "Free") +
+    (o.discountCents > 0 ? line(`Discount${o.discountCode ? ` (${o.discountCode})` : ""}`, `−${formatCents(o.discountCents)}`) : "") +
     line("Total", formatCents(o.totalCents), true)
   );
 }
@@ -78,6 +79,7 @@ ${addr.length ? block("Shipping to", addr) : ""}
     `Order ${o.number} confirmed.${v.shipsBy ? ` It ships by ${formatShipsBy(v.shipsBy)}.` : ""}`,
     ...v.items.map((it) => `${it.productName} — ${it.variantLabel} x ${it.qty}: ${formatCents(it.unitPriceCents * it.qty)}`),
     `Shipping: ${o.shippingCents ? formatCents(o.shippingCents) : "Free"}`,
+    o.discountCents > 0 ? `Discount${o.discountCode ? ` (${o.discountCode})` : ""}: −${formatCents(o.discountCents)}` : "",
     `Total: ${formatCents(o.totalCents)}`,
     addr.length ? `Shipping to: ${addr.join(", ")}` : "",
     `Your card statement will read ${STATEMENT_DESCRIPTOR}.`,
@@ -102,6 +104,7 @@ ${block("Buyer", [o.name ?? "", o.email ?? ""].filter(Boolean))}
   });
   const text = [
     `New order ${o.number}: ${units} unit(s), paid ${formatCents(o.totalCents)}.`,
+    o.discountCents > 0 ? `Discount${o.discountCode ? ` ${o.discountCode}` : ""}: −${formatCents(o.discountCents)}` : "",
     ...v.items.map((it) => `${it.productName} — ${it.variantLabel} (SKU ${it.sku}) x ${it.qty}`),
     `Ship to: ${addr.join(", ") || "no address"}`,
     `Buyer: ${o.name ?? ""} ${o.email ?? ""}`.trim(),

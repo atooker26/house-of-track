@@ -3,6 +3,14 @@ import { and, eq, sql } from "drizzle-orm";
 import type { Db } from "@/db";
 import { drops, orderItems, orders, processedStripeEvents, products, variants, type ShippingAddress } from "@/db/schema";
 import { dropPhase } from "./catalog";
+import {
+  discountLeavesUnpayableCharge,
+  discountRejectionMessage,
+  holdDiscount,
+  normalizeDiscountCode,
+  payableTotal,
+  releaseDiscountUse,
+} from "./discounts";
 
 /**
  * Stock and order state. Every function takes the db, so the same code runs on
@@ -20,7 +28,7 @@ export const MAX_QTY = 5;
 
 export class ShopError extends Error {
   constructor(
-    public code: "NOT_FOUND" | "NOT_OPEN" | "SOLD_OUT" | "BAD_QTY",
+    public code: "NOT_FOUND" | "NOT_OPEN" | "SOLD_OUT" | "BAD_QTY" | "BAD_CODE",
     message: string,
   ) {
     super(message);
@@ -41,6 +49,8 @@ export type PendingOrder = {
   qty: number;
   subtotalCents: number;
   shippingCents: number;
+  discountCode: string | null;
+  discountCents: number;
   totalCents: number;
 };
 
@@ -50,7 +60,7 @@ export function formatOrderNumber(id: number): string {
 
 export async function createPendingOrder(
   db: Db,
-  input: { variantId: number; qty: number },
+  input: { variantId: number; qty: number; code?: string | null },
   now = new Date(),
 ): Promise<PendingOrder> {
   const { variantId, qty } = input;
@@ -89,7 +99,21 @@ export async function createPendingOrder(
 
     const subtotalCents = row.p.priceCents * qty;
     const shippingCents = row.d.shippingCents;
-    const totalCents = subtotalCents + shippingCents;
+    const normalized = normalizeDiscountCode(input.code);
+    let discountCode: string | null = null;
+    let discountCodeId: number | null = null;
+    let discountCents = 0;
+    if (normalized) {
+      const held = await holdDiscount(tx, normalized, subtotalCents, now);
+      if (!held.ok) throw new ShopError("BAD_CODE", held.message);
+      discountCode = held.code;
+      discountCodeId = held.id;
+      discountCents = held.discountCents;
+    }
+    const totalCents = payableTotal(subtotalCents, shippingCents, discountCents);
+    if (discountLeavesUnpayableCharge(totalCents, discountCents)) {
+      throw new ShopError("BAD_CODE", discountRejectionMessage("too_small"));
+    }
 
     // Number comes from the id, so insert with a throwaway unique value first.
     const [o] = await tx
@@ -100,6 +124,9 @@ export async function createPendingOrder(
         dropId: row.d.id,
         subtotalCents,
         shippingCents,
+        discountCents,
+        discountCode,
+        discountCodeId,
         totalCents,
       })
       .returning({ id: orders.id });
@@ -129,6 +156,8 @@ export async function createPendingOrder(
       qty,
       subtotalCents,
       shippingCents,
+      discountCode,
+      discountCents,
       totalCents,
     };
   });
@@ -165,9 +194,10 @@ export async function releaseOrder(db: Db | Tx, where: { orderId: number } | { s
       .update(orders)
       .set({ status: "cancelled", updatedAt: new Date() })
       .where(and(cond, eq(orders.status, "pending")))
-      .returning({ id: orders.id });
+      .returning({ id: orders.id, discountCodeId: orders.discountCodeId });
     if (!o) return false;
     await moveItems(tx, o.id, "release");
+    if (o.discountCodeId) await releaseDiscountUse(tx, o.discountCodeId);
     return true;
   };
   // Inside another transaction this nests as a savepoint.

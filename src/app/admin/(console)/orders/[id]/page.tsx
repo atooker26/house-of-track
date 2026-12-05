@@ -65,6 +65,14 @@ export default async function OrderPage({ params }: { params: Promise<{ id: stri
                   </td>
                   <td className="num">{o.shippingCents ? formatCents(o.shippingCents) : "Free"}</td>
                 </tr>
+                {o.discountCents > 0 ? (
+                  <tr>
+                    <td colSpan={2} className="adm-sub">
+                      Discount{o.discountCode ? ` (${o.discountCode})` : ""}
+                    </td>
+                    <td className="num">−{formatCents(o.discountCents)}</td>
+                  </tr>
+                ) : null}
                 <tr>
                   <td colSpan={2}>
                     <strong>Total</strong>

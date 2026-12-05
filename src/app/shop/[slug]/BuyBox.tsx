@@ -15,22 +15,48 @@ export default function BuyBox({
   variants,
   canBuy,
   closedLabel,
+  testMode = false,
 }: {
   variants: Variant[];
   canBuy: boolean;
   /** Why buying is off, when it is: "Opening soon", "Drop opens …", "This drop has ended". */
   closedLabel: string | null;
+  /** Preview/local Stripe test mode. Production never sets this. */
+  testMode?: boolean;
 }) {
   const firstAvailable = variants.find((v) => v.available !== 0) ?? null;
   const [variantId, setVariantId] = useState<number | null>(variants.length === 1 ? (firstAvailable?.id ?? null) : null);
   const [qty, setQty] = useState(1);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [code, setCode] = useState("");
+  const [quote, setQuote] = useState<{ ok: boolean; message: string } | null>(null);
+  const [quoting, setQuoting] = useState(false);
 
   const selected = variants.find((v) => v.id === variantId) ?? null;
   const maxQty = Math.min(MAX_QTY, selected?.available ?? MAX_QTY);
   const allGone = variants.length === 0 || variants.every((v) => v.available === 0);
   const someHeld = variants.some((v) => v.heldOnly);
+
+  async function applyCode() {
+    if (!selected || !code.trim()) return;
+    setQuoting(true);
+    setQuote(null);
+    setError(null);
+    try {
+      const res = await fetch("/api/shop/discount", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ variantId: selected.id, qty, code }),
+      });
+      const json = (await res.json().catch(() => null)) as { message?: string; error?: { message?: string } } | null;
+      if (res.ok && json?.message) setQuote({ ok: true, message: json.message });
+      else setQuote({ ok: false, message: json?.error?.message ?? "That code isn't valid." });
+    } catch {
+      setQuote({ ok: false, message: "Couldn't check that code. Try again." });
+    }
+    setQuoting(false);
+  }
 
   async function buy() {
     if (!selected) return;
@@ -40,7 +66,7 @@ export default function BuyBox({
       const res = await fetch("/api/shop/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ variantId: selected.id, qty }),
+        body: JSON.stringify({ variantId: selected.id, qty, ...(code.trim() ? { code } : {}) }),
       });
       const json = (await res.json().catch(() => null)) as { checkoutUrl?: string; error?: { message?: string } } | null;
       if (res.ok && json?.checkoutUrl) {
@@ -118,6 +144,46 @@ export default function BuyBox({
             <span className="buybox-left">Only {selected.available} left</span>
           ) : null}
         </div>
+      ) : null}
+
+      {canBuy && !allGone ? (
+        <div className="buybox-code-wrap">
+          <label className="buybox-legend" htmlFor="discount-code">
+            Discount code
+          </label>
+          <div className="buybox-code">
+            <input
+              id="discount-code"
+              value={code}
+              autoComplete="off"
+              spellCheck={false}
+              maxLength={40}
+              placeholder="Optional"
+              onChange={(e) => {
+                setCode(e.target.value);
+                setQuote(null);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  void applyCode();
+                }
+              }}
+            />
+            <button type="button" className="buybox-apply" onClick={() => void applyCode()} disabled={quoting || !code.trim() || !selected}>
+              {quoting ? "Checking…" : "Apply"}
+            </button>
+          </div>
+          {quote ? (
+            <p className={quote.ok ? "buybox-ok" : "buybox-error"} role={quote.ok ? "status" : "alert"}>
+              {quote.message}
+            </p>
+          ) : null}
+        </div>
+      ) : null}
+
+      {testMode && canBuy ? (
+        <p className="buybox-note">Test checkout. Card 4242 4242 4242 4242, any future date, any CVC. No real charge.</p>
       ) : null}
 
       <button type="button" className="btn btn-primary btn-lg buybox-buy" data-tego-cta="checkout" onClick={buy} disabled={disabled} aria-disabled={disabled}>

@@ -29,6 +29,42 @@ read `TEGO LLC* HOUSEOFTRACK`.
 pages show "Opening soon" and the API refuses with 503. Money never sits on TEGO's
 platform account.
 
+**Production vs preview.** `VERCEL_ENV=production` charges only when the key is live
+(`sk_live_…`) and the connected account is set. Preview and local dev charge only
+when the key is a test key (`sk_test_…`) and the connected account is set. A live
+key on a preview does not open checkout, and the public host (`houseoftrack.media`)
+never checks out on a test key. The charge is still a destination charge to
+`STRIPE_CONNECTED_ACCOUNT_ID`. A live-mode account id does not exist in Stripe test
+mode: if session creation says the account isn't there, the preview needs the
+test-mode connected account id (Stripe Dashboard, test data on, Connect).
+
+## Discount codes
+
+`discount_codes` (migration `0005_discount_codes`) is the source of truth, not Stripe
+Coupons or Promotion Codes. Checkout computes the discount on the server and sends
+Stripe the discounted merchandise amount. A Stripe coupon would have to be kept in
+sync with every admin edit, and the order total would only be known after the
+webhook. One table means the pending order, the Checkout charge, and the paid row
+all carry the same code and the same cents.
+
+A code is percent (1–100) or a fixed amount off the **merchandise subtotal**.
+Shipping is not discounted. Optional expiry, usage limit, and minimum subtotal.
+`times_used` goes up when checkout starts and back down if the session expires or
+Stripe never opens; a paid order keeps the use. The code text and `discount_cents`
+are copied onto the order. The browser can show a quote (`POST /api/shop/discount`)
+but checkout ignores any price the browser sends and runs the same checks again.
+Invalid, inactive, expired, used-up, below the minimum, and a remainder under
+Stripe's $0.50 minimum (unless the total is $0) are refused before stock is held.
+
+Admins create, edit, and disable codes at `/admin/discounts`. Disabling stops new
+uses. Orders already placed keep the code they used.
+
+Local seed (`npm run db:seed:dev`) inserts **TRACKTEST**: 100% off the item, limit 5
+uses, no expiry, no minimum. It is not inserted by the migration. Create that same
+code in `/admin/discounts` on the database the preview uses, and disable it before
+live checkout is turned on. With the seeded drop, shipping is still $6, so the test
+charge is shipping only.
+
 Shipping is a flat US rate per drop (`drops.shipping_cents`). **No sales tax is
 collected yet** (see Open questions).
 
@@ -78,9 +114,9 @@ never mails twice. With no `TEGO_API_KEY`, nothing is sent and the log says so.
 | --- | --- |
 | `DATABASE_URL` | Supabase transaction pooler (:6543). App runtime. |
 | `POSTGRES_URL_NON_POOLING` | Supabase session pooler (:5432). Migrations only. |
-| `STRIPE_SECRET_KEY` | TEGO's platform secret key. |
-| `STRIPE_CONNECTED_ACCOUNT_ID` | House of Track's connected account (`acct_…`). Unset = checkout off. |
-| `STRIPE_WEBHOOK_SECRET` | Signing secret of the endpoint below. |
+| `STRIPE_SECRET_KEY` | TEGO's platform secret key. Production: live key. Preview: test key (`sk_test_…`). |
+| `STRIPE_CONNECTED_ACCOUNT_ID` | House of Track's connected account (`acct_…`). Unset = checkout off. Must be an account in the same Stripe mode as the key. |
+| `STRIPE_WEBHOOK_SECRET` | Signing secret of the endpoint below. Preview needs the test-mode endpoint's secret. |
 | `TEGO_API_KEY` | House of Track's TEGO API key, scopes `email:send` + `purchases:write` + `contacts:write`. |
 | `TEGO_ACCOUNT_ID` | Only if the key is an admin key; an account-bound key doesn't need it. |
 | `TEGO_API_URL` | Optional, defaults to `https://www.tegomarketing.com`. |
@@ -105,15 +141,48 @@ Status 2026-11-26: the coming-soon gate is down and the whole site is public. St
 (email), 2 (TEGO API key), 4 (database) and 5 (Stripe webhook) are done; the shop pages are
 live with checkout off. A test drop ("TEST Drop 01 — Hat") sits in Draft: delete or replace it when
 the real drop is set up.
-The admin is live too (docs/ADMIN.md), including Settings for order alerts. Left before
-checkout can turn on: Stripe Connect onboarding (step 3), order-alert recipients (step 6),
-the real drop (step 7) and one real test order (step 8).
+The admin is live too (docs/ADMIN.md), including Settings for order alerts and Discounts.
+The connected account is set up in TEGO. Live checkout stays off until
+`STRIPE_CONNECTED_ACCOUNT_ID` is set on Production. Still left before that: order-alert
+recipients (step 6), the real drop (step 7) and one real test order (step 8). A preview
+test purchase is documented above and does not require the Production variable.
 
 Production env vars set as of 2026-11-11: `DATABASE_URL`, `POSTGRES_URL_NON_POOLING`,
 `TEGO_API_KEY`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`,
 `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_TEGO_WIDGET_KEY`, `STRIPE_SECRET_KEY`,
-`STRIPE_WEBHOOK_SECRET`. Not set: `STRIPE_CONNECTED_ACCOUNT_ID` (checkout stays off until
-it is). Order alerts are set in /admin → Settings, not an env var.
+`STRIPE_WEBHOOK_SECRET`. Not set on Production: `STRIPE_CONNECTED_ACCOUNT_ID` (live
+checkout stays off until it is). The connected account exists in TEGO; the variable
+is set on **Preview only** (2026-12-05) so a preview can destination-charge it in
+test mode. Do not copy that variable onto Production until a real drop should take
+live cards. Order alerts are set in /admin → Settings, not an env var.
+
+## Test purchase on a preview
+
+Production behavior does not change: `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`
+are Production-only, and Production `STRIPE_CONNECTED_ACCOUNT_ID` is still unset, so
+www.houseoftrack.media keeps showing "Opening soon".
+
+Set these on the Vercel **Preview** environment (names only; not Production):
+
+| Name | What to put there |
+| --- | --- |
+| `STRIPE_SECRET_KEY` | TEGO platform **test** secret (`sk_test_…`). Preview does not inherit the live key. |
+| `STRIPE_CONNECTED_ACCOUNT_ID` | Already set on Preview to House of Track's connected account. If Stripe says that account isn't in test mode, replace the Preview value with the test-mode account id. Leave Production unset. |
+| `STRIPE_WEBHOOK_SECRET` | Signing secret of a **test-mode** webhook endpoint whose URL is `https://<preview-host>/api/shop/webhook` and whose events are `checkout.session.completed` and `checkout.session.expired`. |
+| `DATABASE_URL` | The shop database. It is Production-only today, so Preview has no database until this is set. Pointing it at production writes the test order into the live order list. |
+| `NEXT_PUBLIC_SUPABASE_URL` | Same project URL as Production, or Preview admin login cannot start. |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Same publishable key as Production. |
+
+Redeploy the preview after the variables exist. Then:
+
+1. Apply migration `0005_discount_codes` to the database that Preview `DATABASE_URL` uses: `POSTGRES_URL_NON_POOLING=… npm run db:migrate`, from this branch. This does not turn checkout on. It has not been applied to production from here.
+2. In `/admin/discounts` on that database, create **TRACKTEST**: percent, 100, active, usage limit 5, no expiry, no minimum. Disable it before live checkout.
+3. The drop being purchased has to be `live` and open. A draft test drop stays hidden. Setting it live on a shared production database also lists it on the public shop, where checkout stays "Opening soon".
+4. Open the preview `/shop/<product>`, enter `TRACKTEST`, Apply (the line should say what comes off and what is left, including shipping), then Buy now.
+5. On Stripe use card `4242 4242 4242 4242`, any future date, any CVC, any ZIP. 100% off covers the item only, so shipping is still charged in test mode.
+6. The success page is `/shop/thanks`. After the test webhook arrives, `/admin/orders` shows the order paid, with the code and discount amount, and stock moves from held to sold. Refund from the order page (the charge is a destination charge, so the existing refund applies).
+
+Without the webhook secret pointed at that preview, Stripe can take the test payment and the order stays pending with stock held.
 
 On the **existing** House of Track client account in TEGO (already linked to the
 house-of-track Space, with its email account set up):
@@ -145,8 +214,10 @@ house-of-track Space, with its email account set up):
    2026-11-13), bound to the House
    of Track client → Vercel `TEGO_API_KEY`. TEGO's create form starts with **every**
    scope selected: turn the others off, don't click the two you want.
-3. **Stripe Connect:** House of Track completes onboarding through TEGO → Vercel
-   `STRIPE_CONNECTED_ACCOUNT_ID`. `STRIPE_SECRET_KEY` is done (2026-11-11): a live
+3. **Stripe Connect (account ready, Production env still unset):** House of Track's
+   connected account is set up in TEGO. `STRIPE_CONNECTED_ACCOUNT_ID` is on Vercel
+   Preview only, not Production, so the live shop stays closed. Setting it on
+   Production turns live checkout on. `STRIPE_SECRET_KEY` is done (2026-11-11): a live
    standard key on TEGO's platform account named "House of Track", so it can be rolled
    without touching the other sites. Creating a key needs the account owner's Touch ID.
 4. **Database (done 2026-11-10):** Supabase project `house-of-track`, migration
@@ -158,7 +229,8 @@ house-of-track Space, with its email account set up):
    `main` (a stale branch can miss a migration). The URLs are **Sensitive** in Vercel,
    so `vercel env pull` writes them blank and the script stops with "No Postgres URL": paste
    the session-pooler URL from Supabase instead. Applied so far: `0000`–`0004`
-   (checked 2026-11-26).
+   (checked 2026-11-26). `0005_discount_codes` is in the repo and has not been applied
+   to production.
 5. **Stripe webhook (done 2026-11-11):** destination `house-of-track` on TEGO's platform
    account (Your account, Snapshot payload). Endpoint
    `https://www.houseoftrack.media/api/shop/webhook` with events

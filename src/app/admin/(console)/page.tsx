@@ -3,14 +3,17 @@ import { getDb } from "@/db";
 import { overview } from "@/lib/admin/queries";
 import { fmtDate, STATUS_LABEL } from "@/lib/admin/format";
 import { formatCents } from "@/lib/shop/catalog";
-import { checkoutOpen } from "@/lib/shop/stripe";
+import { checkoutOpen, testModeCheckout } from "@/lib/shop/stripe";
 import { tegoConfigured } from "@/lib/shop/tego";
 
 export default async function Overview() {
   const db = await getDb();
   const o = await overview(db);
   const setup = [
-    !checkoutOpen() && "Checkout is off until House of Track finishes Stripe in TEGO (Documents → Payments).",
+    testModeCheckout() &&
+      "This deployment charges in Stripe test mode to the connected account. Use card 4242 4242 4242 4242. Production is unchanged.",
+    !checkoutOpen() &&
+      "Checkout is off on this deployment. Production stays closed until STRIPE_CONNECTED_ACCOUNT_ID is set there.",
     !tegoConfigured() && "Receipts, order alerts and shipped emails are off until TEGO_API_KEY is set.",
     !process.env.STRIPE_WEBHOOK_SECRET && "Paid orders won't be recorded until the Stripe webhook secret is set.",
   ].filter(Boolean) as string[];

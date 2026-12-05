@@ -92,7 +92,14 @@
 .buybox-buy { justify-content: center; width: 100%; }
 .buybox-buy:disabled { background: transparent; color: var(--fg-2); border-color: var(--line); cursor: not-allowed; }
 .buybox-error { margin: 0; font-size: 14px; font-weight: 600; color: #A33A33; }
+.buybox-ok { margin: 0; font-size: 14px; font-weight: 600; color: #1d6b45; }
 .buybox-note { margin: 0; font-size: 14px; color: var(--fg-2); }
+.buybox-code-wrap { display: flex; flex-direction: column; gap: 8px; }
+.buybox-code { display: flex; gap: 8px; align-items: stretch; }
+.buybox-code input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: var(--r-sm); background: #fff; color: var(--ink); }
+.buybox-code input:focus-visible, .buybox-apply:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.buybox-apply { border: 1.5px solid var(--ink); background: #fff; color: var(--ink); border-radius: var(--r-sm); padding: 0 14px; font-weight: 700; min-height: 44px; }
+.buybox-apply:disabled { color: var(--fg-2); border-color: var(--line); cursor: not-allowed; }
 
 .shop-thanks { max-width: 640px; }
 .shop-thanks p { font-size: 17px; color: var(--fg-2); }

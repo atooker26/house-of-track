@@ -36,6 +36,13 @@
       "when": 1795533954937,
       "tag": "0004_drop_tagline",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796439000000,
+      "tag": "0005_discount_codes",
+      "breakpoints": true
     }
   ]
 }

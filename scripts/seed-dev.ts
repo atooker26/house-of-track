@@ -8,7 +8,7 @@
  */
 import { eq } from "drizzle-orm";
 import { connectPglite, pgliteDir } from "../src/db";
-import { drops, products, variants } from "../src/db/schema";
+import { discountCodes, drops, products, variants } from "../src/db/schema";
 
 async function main() {
   if (process.env.DATABASE_URL || process.env.POSTGRES_URL) {
@@ -17,9 +17,15 @@ async function main() {
   }
   const db = await connectPglite(pgliteDir());
 
+  // Local stand-in for Aidan's preview test. 100% off the item, 5 uses. Shipping still applies.
+  await db
+    .insert(discountCodes)
+    .values({ code: "TRACKTEST", kind: "percent", percentOff: 100, active: 1, usageLimit: 5 })
+    .onConflictDoNothing();
+
   const existing = await db.select().from(drops).where(eq(drops.slug, "drop-01"));
   if (existing.length) {
-    console.log("drop-01 already seeded.");
+    console.log("drop-01 already seeded. TRACKTEST is present (100% off, 5 uses).");
     return;
   }
 
@@ -50,7 +56,7 @@ async function main() {
     .returning();
   await db.insert(variants).values({ productId: hat.id, label: "One size", sku: "HOT-D01-HAT-OS", stockQty: 50 });
 
-  console.log(`Seeded drop-01 (50 hats${startsAt ? `, opens ${startsAt.toISOString()}` : ", open now"}) at ${pgliteDir()}`);
+  console.log(`Seeded drop-01 (50 hats${startsAt ? `, opens ${startsAt.toISOString()}` : ", open now"}) and TRACKTEST at ${pgliteDir()}`);
 }
 
 main().catch((e) => {
