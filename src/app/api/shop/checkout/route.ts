@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import type Stripe from "stripe";
 import { z } from "zod";
 import { getDb } from "@/db";
 import { attachSession, createPendingOrder, MAX_QTY, releaseOrder, ShopError } from "@/lib/shop/orders";
@@ -32,6 +33,39 @@ function absoluteImage(base: string, src: string | null): string[] {
   if (!src) return [];
   if (/^https:\/\//.test(src)) return [src];
   return base.startsWith("https://") ? [`${base}${src.startsWith("/") ? "" : "/"}${src}`] : [];
+}
+
+/**
+ * House of Track's look on Stripe's page: name, wordmark, cream background, indigo
+ * button, Open Sans (the site's body font). `display_name` overrides the name at the
+ * top even while the charge still runs as TEGO (see canSellOnBehalfOf); receipts and
+ * card statements follow the seller, not this.
+ * Images need a public https URL, so local dev (http) gets colors and name only.
+ */
+function brandingFor(base: string): Stripe.Checkout.SessionCreateParams.BrandingSettings {
+  return {
+    display_name: "House of Track",
+    background_color: "#EDE9D8",
+    button_color: "#4540BF",
+    border_style: "rounded",
+    font_family: "open_sans",
+    ...(base.startsWith("https://") ? { logo: { type: "url", url: `${base}/assets/wordmark-navy.png` } } : {}),
+  };
+}
+
+/**
+ * Branding is cosmetic, so it must never cost a sale: if Stripe refuses the session
+ * because of it, open the same session without it.
+ */
+async function createBranded(params: Stripe.Checkout.SessionCreateParams, base: string) {
+  try {
+    return await getStripe().checkout.sessions.create({ ...params, branding_settings: brandingFor(base) });
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : "";
+    if (!/branding/i.test(msg)) throw err;
+    console.warn("[shop] checkout branding refused, opening unbranded:", msg);
+    return getStripe().checkout.sessions.create(params);
+  }
 }
 
 const STATUS: Record<ShopError["code"], number> = {
@@ -76,7 +110,7 @@ export async function POST(req: NextRequest) {
   // House of Track as the named seller when its account can take cards; otherwise TEGO (see canSellOnBehalfOf).
   const onBehalf = order.totalCents > 0 && (await canSellOnBehalfOf(destination));
   try {
-    const session = await getStripe().checkout.sessions.create({
+    const params: Stripe.Checkout.SessionCreateParams = {
       mode: "payment",
       line_items: [
         {
@@ -126,7 +160,8 @@ export async function POST(req: NextRequest) {
             },
           }
         : {}),
-    });
+    };
+    const session = await createBranded(params, base);
     await attachSession(db, order.orderId, session.id);
     return NextResponse.json({ checkoutUrl: session.url });
   } catch (err) {
