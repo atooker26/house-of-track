@@ -1,4 +1,4 @@
-import { and, eq, sql } from "drizzle-orm";
+import { and, eq, gt, isNull, or, sql } from "drizzle-orm";
 import type { Db } from "@/db";
 import { discountCodes, drops, products, variants, type DiscountKind } from "@/db/schema";
 import { dropPhase, formatCents } from "./catalog";
@@ -147,7 +147,10 @@ export async function holdDiscount(tx: Querier, rawCode: string, subtotalCents: 
       and(
         eq(discountCodes.id, row.id),
         eq(discountCodes.active, 1),
-        sql`(${discountCodes.expiresAt} is null or ${discountCodes.expiresAt} > ${now})`,
+        // Bind `now` through the timestamp column so the driver gets a string.
+        // A Date inside sql`` hits postgres.js after Drizzle replaces the
+        // timestamptz serializer with a passthrough, and Buffer.byteLength throws.
+        or(isNull(discountCodes.expiresAt), gt(discountCodes.expiresAt, now)),
         sql`(${discountCodes.usageLimit} is null or ${discountCodes.timesUsed} < ${discountCodes.usageLimit})`,
       ),
     )

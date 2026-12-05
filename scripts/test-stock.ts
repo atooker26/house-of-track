@@ -4,6 +4,7 @@
  * No network, no Stripe. Exits non-zero on the first failed check.
  */
 import assert from "node:assert/strict";
+import path from "node:path";
 import { eq } from "drizzle-orm";
 import { connectPglite, type Db } from "../src/db";
 import { discountCodes, drops, orderAlertRecipients as alertTable, orders, products, variants } from "../src/db/schema";
@@ -45,6 +46,16 @@ async function seed(db: Db, stock: number | null, opts: { startsAt?: Date | null
 async function counts(db: Db, id: number) {
   const [v] = await db.select().from(variants).where(eq(variants.id, id));
   return { reserved: v.reserved, sold: v.sold };
+}
+
+/** In-memory database that records every bound parameter. */
+async function connectLogging(logQuery: (query: string, params: unknown[]) => void): Promise<Db> {
+  const { PGlite } = await import("@electric-sql/pglite");
+  const { drizzle } = await import("drizzle-orm/pglite");
+  const { migrate } = await import("drizzle-orm/pglite/migrator");
+  const db = drizzle(new PGlite(), { logger: { logQuery } });
+  await migrate(db, { migrationsFolder: path.join(process.cwd(), "drizzle") });
+  return db as unknown as Db;
 }
 
 async function errCode(p: Promise<unknown>): Promise<string> {
@@ -321,6 +332,32 @@ async function main() {
     assert.equal(results.filter((r) => r === "BAD_CODE").length, 5);
     const [row] = await db.select().from(discountCodes).where(eq(discountCodes.id, code.id));
     assert.equal(row.timesUsed, 1);
+  });
+
+  await check("checkout with a code never binds a raw Date", async () => {
+    const seen: unknown[][] = [];
+    const logged = await connectLogging((_query, params) => seen.push(params));
+    const { variant } = await seed(logged, 5);
+    const now = new Date("2026-12-05T22:08:04.478Z");
+    const code = `DATE${variant.id}`;
+    await logged.insert(discountCodes).values({
+      code,
+      kind: "percent",
+      percentOff: 10,
+      active: 1,
+      expiresAt: new Date("2026-12-06T00:00:00Z"),
+    });
+    const order = await createPendingOrder(logged, { variantId: variant.id, qty: 1, code }, now);
+    assert.equal(order.discountCode, code);
+    assert.ok(seen.length > 0);
+    for (const params of seen) {
+      for (const p of params) {
+        // postgres.js, after drizzle() swaps in a passthrough timestamptz serializer,
+        // calls Buffer.byteLength on the value and throws if it is still a Date.
+        assert.equal(p instanceof Date, false);
+      }
+    }
+    assert.ok(seen.some((params) => params.includes(now.toISOString())));
   });
 
   await check("a discount that leaves under $0.50 is refused and holds nothing", async () => {
