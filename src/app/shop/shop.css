@@ -137,6 +137,7 @@
 .shop-product-policy { font-size: 13px; color: var(--fg-3); margin: 8px 0 0; }
 .notify { margin-top: 18px; }
 .notify-row { display: flex; gap: 8px; margin-top: 8px; position: relative; }
+.notify-size { display: block; width: 100%; margin-top: 8px; padding: 12px 14px; font: inherit; font-size: 15px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); color: var(--fg); }
 .notify-row input[type="email"] {
   flex: 1; min-width: 0; padding: 12px 14px; font: inherit; font-size: 15px;
   border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); color: var(--fg);
