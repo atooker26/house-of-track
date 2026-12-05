@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:34:42.630Z",
+  "generatedAt": "2026-12-05T15:25:08.275Z",
   "source": "youtube:data-api-v3",
   "runId": null,
   "quotaUnits": 82,
@@ -42,7 +42,7 @@
       "description": "Just running around the world. ",
       "avatar": "https://yt3.ggpht.com/PHy-OUtm6Sznye8_V-XEDcXooiDP-IS391OqG8MsEH_dNfQ8pBSwy6DppZQR9HQDOgbsnXIfUA=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 917000,
-      "videoCount": 760,
+      "videoCount": 761,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -98,7 +98,7 @@
       "description": "Pro Distance Running Tips and Advice from 2:16 Marathoner (16th place at Boston Marathon), 2-time US Olympic Marathon Trials Qualifier and Mountain-Ultra-Trail runner Sage Canaday. Best running form tips and run technique videos on Youtube as well as nutrition for runners, marathon and half marathon training advice as well as trail running, strength training, long runs, 5k training, ultramarathons",
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkZOYCRFSvUO-YsygJG6GUFac3XAAJM12iHul63_YVTg=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 253000,
-      "videoCount": 1454,
+      "videoCount": 1455,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -224,7 +224,7 @@
       "description": "Welcome to the life of an elite runner. Through all the highs and lows of running, I have kept coming back to the sport because I love it so much. This channel is my way of sharing that passion with the world and providing inspiration for working through tough workouts, injuries, mental health struggles, and anything else life throws our way. \n\nAbout me: Hi! I'm Allie O, a runner from Alaska who l",
       "avatar": "https://yt3.ggpht.com/lzNU5OJHIWWXNoEblw-oKWGZ23jr2OVMNEeN0p7pilSjLWZjk0rr91nsynjPZGZ7KaX7RpfDPJM=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 143000,
-      "videoCount": 801,
+      "videoCount": 802,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -251,7 +251,7 @@
       "url": "https://www.youtube.com/@woah_max",
       "description": "",
       "avatar": "https://yt3.ggpht.com/XXJGUOqS8MJ9UBFNIWBVNv6nZ6QgUproa2h0tFOBfALbaBF2KGID5u8QHcqfbit8l3CW5t4rrg=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 73100,
+      "subscriberCount": 73200,
       "videoCount": 18,
       "kind": "athlete",
       "claimState": "unclaimed"
@@ -336,7 +336,7 @@
       "description": "2024 Canadian Olympian, Husband, Father, Believer, and Marathoner for Puma 🐾🇨🇦\nDocumenting the process and my story of being a professional runner. \n\n\nhttps://www.letstango.run\n\n",
       "avatar": "https://yt3.ggpht.com/EgVeUSQtdU4ScAIpImLeChSkBSyP5Avcib6p7lzYjSjsyid3PqGzBSYD90bs-TqTitbQ3I3cwLQ=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 19800,
-      "videoCount": 138,
+      "videoCount": 140,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -399,6 +399,44 @@
   ],
   "items": [
     {
+      "id": "uZBMRIL_TuU",
+      "videoId": "uZBMRIL_TuU",
+      "title": "What I learned from doing a Backyard Ultra! First-timer tips #backyardultra #ultramarathon",
+      "url": "https://www.youtube.com/watch?v=uZBMRIL_TuU",
+      "discipline": "Trail",
+      "creator": {
+        "name": "Sage Canaday",
+        "slug": "sage-canaday",
+        "handle": "Vo2maxProductions",
+        "url": "https://www.youtube.com/@Vo2maxProductions",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-04T21:32:43.000Z",
+      "durationSeconds": 893,
+      "viewCount": 2778,
+      "kind": "video"
+    },
+    {
+      "id": "2_dFpmAC5nw",
+      "videoId": "2_dFpmAC5nw",
+      "title": "Road to Valencia - EP IV \"Tuned up to Tango\"",
+      "url": "https://www.youtube.com/watch?v=2_dFpmAC5nw",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Rory Linkletter",
+        "slug": "rory-linkletter",
+        "handle": "LinkletterRory",
+        "url": "https://www.youtube.com/@LinkletterRory",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-04T15:00:02.000Z",
+      "durationSeconds": 531,
+      "viewCount": 19295,
+      "kind": "video"
+    },
+    {
       "id": "e_ANAgAcJ3Y",
       "videoId": "e_ANAgAcJ3Y",
       "title": "Everything Has Led to This | My First Marathon",
@@ -414,7 +452,7 @@
       "athlete": null,
       "publishedAt": "2026-12-03T19:00:14.000Z",
       "durationSeconds": 970,
-      "viewCount": 72057,
+      "viewCount": 109265,
       "kind": "video"
     },
     {
@@ -433,7 +471,7 @@
       "athlete": null,
       "publishedAt": "2026-12-03T16:00:09.000Z",
       "durationSeconds": 854,
-      "viewCount": 27784,
+      "viewCount": 50923,
       "kind": "video"
     },
     {
@@ -452,7 +490,7 @@
       "athlete": null,
       "publishedAt": "2026-12-02T14:00:05.000Z",
       "durationSeconds": 732,
-      "viewCount": 41878,
+      "viewCount": 45392,
       "kind": "video"
     },
     {
@@ -471,7 +509,7 @@
       "athlete": null,
       "publishedAt": "2026-12-02T05:56:20.000Z",
       "durationSeconds": 585,
-      "viewCount": 8753,
+      "viewCount": 9353,
       "kind": "video"
     },
     {
@@ -490,7 +528,7 @@
       "athlete": null,
       "publishedAt": "2026-12-01T20:00:19.000Z",
       "durationSeconds": 709,
-      "viewCount": 284627,
+      "viewCount": 308210,
       "kind": "video"
     },
     {
@@ -509,7 +547,7 @@
       "athlete": null,
       "publishedAt": "2026-11-30T13:30:38.000Z",
       "durationSeconds": 1140,
-      "viewCount": 243307,
+      "viewCount": 261824,
       "kind": "video"
     },
     {
@@ -528,7 +566,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:26:50.000Z",
       "durationSeconds": 1525,
-      "viewCount": 2180,
+      "viewCount": 2236,
       "kind": "video"
     },
     {
@@ -547,7 +585,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:00:24.000Z",
       "durationSeconds": 923,
-      "viewCount": 231660,
+      "viewCount": 238286,
       "kind": "video"
     },
     {
@@ -566,26 +604,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:24:39.000Z",
       "durationSeconds": 2017,
-      "viewCount": 97448,
-      "kind": "video"
-    },
-    {
-      "id": "sGX2wJdEieQ",
-      "videoId": "sGX2wJdEieQ",
-      "title": "\"THE PROGRAM\" FOR BOSTON MARATHON QUALIFYING (AND/OR A SUB 3 HOUR MARATHON)",
-      "url": "https://www.youtube.com/watch?v=sGX2wJdEieQ",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Sage Canaday",
-        "slug": "sage-canaday",
-        "handle": "Vo2maxProductions",
-        "url": "https://www.youtube.com/@Vo2maxProductions",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-29T09:18:23.000Z",
-      "durationSeconds": 597,
-      "viewCount": 5135,
+      "viewCount": 102020,
       "kind": "video"
     },
     {
@@ -604,26 +623,7 @@
       "athlete": null,
       "publishedAt": "2026-11-28T13:00:08.000Z",
       "durationSeconds": 1050,
-      "viewCount": 72253,
-      "kind": "video"
-    },
-    {
-      "id": "mZUagnqfUdw",
-      "videoId": "mZUagnqfUdw",
-      "title": "Road To Valencia - EP III “It’s all coming together”",
-      "url": "https://www.youtube.com/watch?v=mZUagnqfUdw",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-26T14:23:10.000Z",
-      "durationSeconds": 935,
-      "viewCount": 38167,
+      "viewCount": 75804,
       "kind": "video"
     },
     {
@@ -642,7 +642,7 @@
       "athlete": null,
       "publishedAt": "2026-11-25T18:13:36.000Z",
       "durationSeconds": 639,
-      "viewCount": 119489,
+      "viewCount": 121397,
       "kind": "video"
     },
     {
@@ -661,7 +661,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T21:05:05.000Z",
       "durationSeconds": 1207,
-      "viewCount": 37975,
+      "viewCount": 38667,
       "kind": "video"
     },
     {
@@ -680,7 +680,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T18:06:57.000Z",
       "durationSeconds": 1167,
-      "viewCount": 36355,
+      "viewCount": 36588,
       "kind": "video"
     },
     {
@@ -699,7 +699,7 @@
       "athlete": null,
       "publishedAt": "2026-11-17T18:16:33.000Z",
       "durationSeconds": 1903,
-      "viewCount": 299166,
+      "viewCount": 305113,
       "kind": "video"
     },
     {
@@ -718,7 +718,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T19:59:10.000Z",
       "durationSeconds": 1452,
-      "viewCount": 75861,
+      "viewCount": 77568,
       "kind": "video"
     },
     {
@@ -737,7 +737,7 @@
       "athlete": null,
       "publishedAt": "2026-11-10T13:17:54.000Z",
       "durationSeconds": 844,
-      "viewCount": 35655,
+      "viewCount": 35734,
       "kind": "video"
     },
     {
@@ -756,7 +756,7 @@
       "athlete": null,
       "publishedAt": "2026-11-05T12:00:01.000Z",
       "durationSeconds": 801,
-      "viewCount": 9730,
+      "viewCount": 9757,
       "kind": "video"
     },
     {
@@ -775,7 +775,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T17:07:17.000Z",
       "durationSeconds": 1014,
-      "viewCount": 63021,
+      "viewCount": 63184,
       "kind": "video"
     },
     {
@@ -794,7 +794,7 @@
       "athlete": null,
       "publishedAt": "2026-10-09T20:29:01.000Z",
       "durationSeconds": 3032,
-      "viewCount": 195821,
+      "viewCount": 196685,
       "kind": "video"
     },
     {
@@ -851,7 +851,7 @@
       "athlete": null,
       "publishedAt": "2026-03-06T16:10:58.000Z",
       "durationSeconds": 1168,
-      "viewCount": 20407,
+      "viewCount": 20413,
       "kind": "video"
     },
     {
@@ -870,7 +870,7 @@
       "athlete": null,
       "publishedAt": "2026-02-22T15:08:07.000Z",
       "durationSeconds": 875,
-      "viewCount": 126245,
+      "viewCount": 126362,
       "kind": "video"
     },
     {
@@ -889,7 +889,45 @@
       "athlete": null,
       "publishedAt": "2025-10-17T13:00:55.000Z",
       "durationSeconds": 1110,
-      "viewCount": 730684,
+      "viewCount": 732173,
+      "kind": "video"
+    },
+    {
+      "id": "sGX2wJdEieQ",
+      "videoId": "sGX2wJdEieQ",
+      "title": "\"THE PROGRAM\" FOR BOSTON MARATHON QUALIFYING (AND/OR A SUB 3 HOUR MARATHON)",
+      "url": "https://www.youtube.com/watch?v=sGX2wJdEieQ",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Sage Canaday",
+        "slug": "sage-canaday",
+        "handle": "Vo2maxProductions",
+        "url": "https://www.youtube.com/@Vo2maxProductions",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-29T09:18:23.000Z",
+      "durationSeconds": 597,
+      "viewCount": 5218,
+      "kind": "video"
+    },
+    {
+      "id": "mZUagnqfUdw",
+      "videoId": "mZUagnqfUdw",
+      "title": "Road To Valencia - EP III “It’s all coming together”",
+      "url": "https://www.youtube.com/watch?v=mZUagnqfUdw",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Rory Linkletter",
+        "slug": "rory-linkletter",
+        "handle": "LinkletterRory",
+        "url": "https://www.youtube.com/@LinkletterRory",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-26T14:23:10.000Z",
+      "durationSeconds": 935,
+      "viewCount": 38987,
       "kind": "video"
     },
     {
@@ -908,7 +946,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T19:30:00.000Z",
       "durationSeconds": 925,
-      "viewCount": 115451,
+      "viewCount": 116326,
       "kind": "video"
     },
     {
@@ -927,7 +965,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:00:08.000Z",
       "durationSeconds": 1098,
-      "viewCount": 38059,
+      "viewCount": 38792,
       "kind": "video"
     },
     {
@@ -946,7 +984,7 @@
       "athlete": null,
       "publishedAt": "2026-12-01T14:00:27.000Z",
       "durationSeconds": 881,
-      "viewCount": 71581,
+      "viewCount": 75639,
       "kind": "video"
     },
     {
@@ -965,7 +1003,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T17:19:35.000Z",
       "durationSeconds": 773,
-      "viewCount": 12172,
+      "viewCount": 12317,
       "kind": "video"
     },
     {
@@ -984,7 +1022,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:11:04.000Z",
       "durationSeconds": 831,
-      "viewCount": 141229,
+      "viewCount": 154723,
       "kind": "video"
     },
     {
@@ -1003,7 +1041,7 @@
       "athlete": null,
       "publishedAt": "2026-11-07T13:58:01.000Z",
       "durationSeconds": 1686,
-      "viewCount": 571908,
+      "viewCount": 578422,
       "kind": "video"
     },
     {
@@ -1022,7 +1060,7 @@
       "athlete": null,
       "publishedAt": "2026-11-16T01:27:37.000Z",
       "durationSeconds": 1143,
-      "viewCount": 2716,
+      "viewCount": 2720,
       "kind": "video"
     },
     {
@@ -1041,7 +1079,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T19:00:02.000Z",
       "durationSeconds": 1837,
-      "viewCount": 245432,
+      "viewCount": 246889,
       "kind": "video"
     },
     {
@@ -1060,26 +1098,7 @@
       "athlete": null,
       "publishedAt": "2026-11-13T01:01:04.000Z",
       "durationSeconds": 1466,
-      "viewCount": 95133,
-      "kind": "video"
-    },
-    {
-      "id": "8Y0iwfo6868",
-      "videoId": "8Y0iwfo6868",
-      "title": "I ran 41-miles (66km) on the Track for my Birthday!",
-      "url": "https://www.youtube.com/watch?v=8Y0iwfo6868",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Sage Canaday",
-        "slug": "sage-canaday",
-        "handle": "Vo2maxProductions",
-        "url": "https://www.youtube.com/@Vo2maxProductions",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-20T16:27:51.000Z",
-      "durationSeconds": 671,
-      "viewCount": 9768,
+      "viewCount": 95359,
       "kind": "video"
     },
     {
@@ -1098,26 +1117,7 @@
       "athlete": null,
       "publishedAt": "2026-11-14T21:30:10.000Z",
       "durationSeconds": 513,
-      "viewCount": 24771,
-      "kind": "video"
-    },
-    {
-      "id": "o0reC-ARjTI",
-      "videoId": "o0reC-ARjTI",
-      "title": "Road To Valencia - EP II “Checking the Ego”",
-      "url": "https://www.youtube.com/watch?v=o0reC-ARjTI",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-15T14:00:29.000Z",
-      "durationSeconds": 952,
-      "viewCount": 52542,
+      "viewCount": 24875,
       "kind": "video"
     },
     {
@@ -1136,7 +1136,7 @@
       "athlete": null,
       "publishedAt": "2026-10-05T20:00:24.000Z",
       "durationSeconds": 975,
-      "viewCount": 27492,
+      "viewCount": 27535,
       "kind": "video"
     },
     {
@@ -1155,7 +1155,7 @@
       "athlete": null,
       "publishedAt": "2026-10-13T22:39:29.000Z",
       "durationSeconds": 1723,
-      "viewCount": 537777,
+      "viewCount": 541870,
       "kind": "video"
     },
     {
@@ -1174,7 +1174,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T20:08:03.000Z",
       "durationSeconds": 1425,
-      "viewCount": 67197,
+      "viewCount": 67305,
       "kind": "video"
     },
     {
@@ -1193,7 +1193,7 @@
       "athlete": null,
       "publishedAt": "2026-10-26T19:53:20.000Z",
       "durationSeconds": 3650,
-      "viewCount": 109406,
+      "viewCount": 109966,
       "kind": "video"
     },
     {
@@ -1212,7 +1212,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T14:05:02.000Z",
       "durationSeconds": 1314,
-      "viewCount": 44476,
+      "viewCount": 44658,
       "kind": "video"
     },
     {
@@ -1231,7 +1231,7 @@
       "athlete": null,
       "publishedAt": "2026-10-28T00:06:40.000Z",
       "durationSeconds": 818,
-      "viewCount": 21651,
+      "viewCount": 21673,
       "kind": "video"
     },
     {
@@ -1250,7 +1250,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T00:05:49.000Z",
       "durationSeconds": 734,
-      "viewCount": 12327,
+      "viewCount": 12342,
       "kind": "video"
     },
     {
@@ -1269,7 +1269,7 @@
       "athlete": null,
       "publishedAt": "2026-10-03T15:31:22.000Z",
       "durationSeconds": 923,
-      "viewCount": 73743,
+      "viewCount": 73777,
       "kind": "video"
     },
     {
@@ -1288,7 +1288,7 @@
       "athlete": null,
       "publishedAt": "2026-05-29T15:42:53.000Z",
       "durationSeconds": 903,
-      "viewCount": 22982,
+      "viewCount": 23001,
       "kind": "video"
     },
     {
@@ -1307,7 +1307,7 @@
       "athlete": null,
       "publishedAt": "2026-06-22T04:27:00.000Z",
       "durationSeconds": 22221,
-      "viewCount": 11055,
+      "viewCount": 11060,
       "kind": "video"
     },
     {
@@ -1345,7 +1345,7 @@
       "athlete": null,
       "publishedAt": "2025-09-19T15:05:04.000Z",
       "durationSeconds": 1303,
-      "viewCount": 47798,
+      "viewCount": 47823,
       "kind": "video"
     },
     {
@@ -1364,7 +1364,7 @@
       "athlete": null,
       "publishedAt": "2025-10-23T20:43:51.000Z",
       "durationSeconds": 1208,
-      "viewCount": 124835,
+      "viewCount": 124956,
       "kind": "video"
     },
     {
@@ -1383,7 +1383,45 @@
       "athlete": null,
       "publishedAt": "2025-08-08T21:00:29.000Z",
       "durationSeconds": 1244,
-      "viewCount": 335997,
+      "viewCount": 336662,
+      "kind": "video"
+    },
+    {
+      "id": "8Y0iwfo6868",
+      "videoId": "8Y0iwfo6868",
+      "title": "I ran 41-miles (66km) on the Track for my Birthday!",
+      "url": "https://www.youtube.com/watch?v=8Y0iwfo6868",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Sage Canaday",
+        "slug": "sage-canaday",
+        "handle": "Vo2maxProductions",
+        "url": "https://www.youtube.com/@Vo2maxProductions",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-20T16:27:51.000Z",
+      "durationSeconds": 671,
+      "viewCount": 9842,
+      "kind": "video"
+    },
+    {
+      "id": "o0reC-ARjTI",
+      "videoId": "o0reC-ARjTI",
+      "title": "Road To Valencia - EP II “Checking the Ego”",
+      "url": "https://www.youtube.com/watch?v=o0reC-ARjTI",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Rory Linkletter",
+        "slug": "rory-linkletter",
+        "handle": "LinkletterRory",
+        "url": "https://www.youtube.com/@LinkletterRory",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-15T14:00:29.000Z",
+      "durationSeconds": 952,
+      "viewCount": 52988,
       "kind": "video"
     },
     {
@@ -1402,7 +1440,7 @@
       "athlete": null,
       "publishedAt": "2026-11-21T20:00:37.000Z",
       "durationSeconds": 804,
-      "viewCount": 120885,
+      "viewCount": 121155,
       "kind": "video"
     },
     {
@@ -1421,7 +1459,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T16:00:30.000Z",
       "durationSeconds": 1195,
-      "viewCount": 57452,
+      "viewCount": 57910,
       "kind": "video"
     },
     {
@@ -1440,7 +1478,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T21:17:40.000Z",
       "durationSeconds": 1374,
-      "viewCount": 30935,
+      "viewCount": 31318,
       "kind": "video"
     },
     {
@@ -1459,7 +1497,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T04:50:41.000Z",
       "durationSeconds": 803,
-      "viewCount": 33850,
+      "viewCount": 33860,
       "kind": "video"
     },
     {
@@ -1478,7 +1516,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T06:00:03.000Z",
       "durationSeconds": 1979,
-      "viewCount": 287555,
+      "viewCount": 294215,
       "kind": "video"
     },
     {
@@ -1497,7 +1535,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T13:00:33.000Z",
       "durationSeconds": 1313,
-      "viewCount": 103288,
+      "viewCount": 103508,
       "kind": "video"
     },
     {
@@ -1516,7 +1554,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T16:01:17.000Z",
       "durationSeconds": 383,
-      "viewCount": 7234,
+      "viewCount": 7236,
       "kind": "video"
     },
     {
@@ -1535,7 +1573,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T18:00:07.000Z",
       "durationSeconds": 2122,
-      "viewCount": 349095,
+      "viewCount": 349682,
       "kind": "video"
     },
     {
@@ -1554,26 +1592,7 @@
       "athlete": null,
       "publishedAt": "2026-10-31T20:00:32.000Z",
       "durationSeconds": 1867,
-      "viewCount": 131481,
-      "kind": "video"
-    },
-    {
-      "id": "9sPQqcvAH6I",
-      "videoId": "9sPQqcvAH6I",
-      "title": "New Suunto Race 3S GPS Sports Watch! Lightweight w/navigation. Sponsored Product Feature",
-      "url": "https://www.youtube.com/watch?v=9sPQqcvAH6I",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Sage Canaday",
-        "slug": "sage-canaday",
-        "handle": "Vo2maxProductions",
-        "url": "https://www.youtube.com/@Vo2maxProductions",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-06T06:24:56.000Z",
-      "durationSeconds": 397,
-      "viewCount": 3291,
+      "viewCount": 131627,
       "kind": "video"
     },
     {
@@ -1592,26 +1611,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T22:00:13.000Z",
       "durationSeconds": 345,
-      "viewCount": 93890,
-      "kind": "video"
-    },
-    {
-      "id": "ORJPtGxP-xg",
-      "videoId": "ORJPtGxP-xg",
-      "title": "Road To Valencia - EP I “The Midway Point”",
-      "url": "https://www.youtube.com/watch?v=ORJPtGxP-xg",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-02T01:00:06.000Z",
-      "durationSeconds": 1644,
-      "viewCount": 39028,
+      "viewCount": 94040,
       "kind": "video"
     },
     {
@@ -1630,7 +1630,7 @@
       "athlete": null,
       "publishedAt": "2026-09-10T18:45:06.000Z",
       "durationSeconds": 633,
-      "viewCount": 46544,
+      "viewCount": 46557,
       "kind": "video"
     },
     {
@@ -1649,7 +1649,7 @@
       "athlete": null,
       "publishedAt": "2026-10-10T07:44:26.000Z",
       "durationSeconds": 2054,
-      "viewCount": 38421,
+      "viewCount": 38478,
       "kind": "video"
     },
     {
@@ -1668,7 +1668,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T16:36:15.000Z",
       "durationSeconds": 1521,
-      "viewCount": 342219,
+      "viewCount": 343536,
       "kind": "video"
     },
     {
@@ -1687,7 +1687,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T02:46:42.000Z",
       "durationSeconds": 1622,
-      "viewCount": 276814,
+      "viewCount": 277878,
       "kind": "video"
     },
     {
@@ -1706,7 +1706,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T16:26:49.000Z",
       "durationSeconds": 1590,
-      "viewCount": 68859,
+      "viewCount": 69020,
       "kind": "video"
     },
     {
@@ -1725,7 +1725,7 @@
       "athlete": null,
       "publishedAt": "2026-09-14T17:01:16.000Z",
       "durationSeconds": 894,
-      "viewCount": 24088,
+      "viewCount": 24094,
       "kind": "video"
     },
     {
@@ -1744,7 +1744,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T02:05:20.000Z",
       "durationSeconds": 670,
-      "viewCount": 11878,
+      "viewCount": 11894,
       "kind": "video"
     },
     {
@@ -1763,7 +1763,7 @@
       "athlete": null,
       "publishedAt": "2026-09-26T18:27:47.000Z",
       "durationSeconds": 633,
-      "viewCount": 59454,
+      "viewCount": 59479,
       "kind": "video"
     },
     {
@@ -1782,7 +1782,7 @@
       "athlete": null,
       "publishedAt": "2026-01-23T19:01:28.000Z",
       "durationSeconds": 735,
-      "viewCount": 60868,
+      "viewCount": 60902,
       "kind": "video"
     },
     {
@@ -1801,7 +1801,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T04:44:58.000Z",
       "durationSeconds": 16082,
-      "viewCount": 5423,
+      "viewCount": 5425,
       "kind": "video"
     },
     {
@@ -1839,7 +1839,7 @@
       "athlete": null,
       "publishedAt": "2025-06-28T00:42:42.000Z",
       "durationSeconds": 426,
-      "viewCount": 29095,
+      "viewCount": 29101,
       "kind": "video"
     },
     {
@@ -1858,26 +1858,45 @@
       "athlete": null,
       "publishedAt": "2025-09-03T17:13:31.000Z",
       "durationSeconds": 934,
-      "viewCount": 265466,
+      "viewCount": 265725,
       "kind": "video"
     },
     {
-      "id": "t1y2VSVsCH0",
-      "videoId": "t1y2VSVsCH0",
-      "title": "I Might Not Make It to My Marathon Debut",
-      "url": "https://www.youtube.com/watch?v=t1y2VSVsCH0",
-      "discipline": "Distance",
+      "id": "9sPQqcvAH6I",
+      "videoId": "9sPQqcvAH6I",
+      "title": "New Suunto Race 3S GPS Sports Watch! Lightweight w/navigation. Sponsored Product Feature",
+      "url": "https://www.youtube.com/watch?v=9sPQqcvAH6I",
+      "discipline": "Trail",
       "creator": {
-        "name": "Allie Ostrander",
-        "slug": "allie-ostrander",
-        "handle": "allie_ostrander",
-        "url": "https://www.youtube.com/@allie_ostrander",
+        "name": "Sage Canaday",
+        "slug": "sage-canaday",
+        "handle": "Vo2maxProductions",
+        "url": "https://www.youtube.com/@Vo2maxProductions",
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2026-11-14T19:00:35.000Z",
-      "durationSeconds": 894,
-      "viewCount": 120911,
+      "publishedAt": "2026-11-06T06:24:56.000Z",
+      "durationSeconds": 397,
+      "viewCount": 3293,
+      "kind": "video"
+    },
+    {
+      "id": "ORJPtGxP-xg",
+      "videoId": "ORJPtGxP-xg",
+      "title": "Road To Valencia - EP I “The Midway Point”",
+      "url": "https://www.youtube.com/watch?v=ORJPtGxP-xg",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Rory Linkletter",
+        "slug": "rory-linkletter",
+        "handle": "LinkletterRory",
+        "url": "https://www.youtube.com/@LinkletterRory",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-02T01:00:06.000Z",
+      "durationSeconds": 1644,
+      "viewCount": 39258,
       "kind": "video"
     },
     {
@@ -1896,7 +1915,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T16:00:20.000Z",
       "durationSeconds": 1205,
-      "viewCount": 48391,
+      "viewCount": 48485,
       "kind": "video"
     },
     {
@@ -1915,7 +1934,7 @@
       "athlete": null,
       "publishedAt": "2026-11-25T12:56:55.000Z",
       "durationSeconds": 890,
-      "viewCount": 55763,
+      "viewCount": 56630,
       "kind": "video"
     },
     {
@@ -1934,7 +1953,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T06:59:46.000Z",
       "durationSeconds": 662,
-      "viewCount": 21300,
+      "viewCount": 21309,
       "kind": "video"
     },
     {
@@ -1953,7 +1972,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T17:00:26.000Z",
       "durationSeconds": 724,
-      "viewCount": 138475,
+      "viewCount": 139568,
       "kind": "video"
     },
     {
@@ -1972,7 +1991,7 @@
       "athlete": null,
       "publishedAt": "2026-10-23T13:00:06.000Z",
       "durationSeconds": 1579,
-      "viewCount": 197463,
+      "viewCount": 197887,
       "kind": "video"
     },
     {
@@ -1991,7 +2010,7 @@
       "athlete": null,
       "publishedAt": "2026-10-04T20:14:18.000Z",
       "durationSeconds": 605,
-      "viewCount": 6244,
+      "viewCount": 6245,
       "kind": "video"
     },
     {
@@ -2010,7 +2029,7 @@
       "athlete": null,
       "publishedAt": "2026-10-31T17:00:13.000Z",
       "durationSeconds": 659,
-      "viewCount": 186075,
+      "viewCount": 186116,
       "kind": "video"
     },
     {
@@ -2029,26 +2048,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T00:54:43.000Z",
       "durationSeconds": 1886,
-      "viewCount": 256951,
-      "kind": "video"
-    },
-    {
-      "id": "-L00OEDww4A",
-      "videoId": "-L00OEDww4A",
-      "title": "My First Backyard Ultra! The Barnyard Backyard at Luvin' Arms #backyardultra",
-      "url": "https://www.youtube.com/watch?v=-L00OEDww4A",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Sage Canaday",
-        "slug": "sage-canaday",
-        "handle": "Vo2maxProductions",
-        "url": "https://www.youtube.com/@Vo2maxProductions",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-03T21:34:03.000Z",
-      "durationSeconds": 694,
-      "viewCount": 15730,
+      "viewCount": 257094,
       "kind": "video"
     },
     {
@@ -2067,26 +2067,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T20:45:11.000Z",
       "durationSeconds": 747,
-      "viewCount": 87742,
-      "kind": "video"
-    },
-    {
-      "id": "LfGaWXdaj90",
-      "videoId": "LfGaWXdaj90",
-      "title": "I’m Officially in Marathon Mode",
-      "url": "https://www.youtube.com/watch?v=LfGaWXdaj90",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-08T16:00:10.000Z",
-      "durationSeconds": 1810,
-      "viewCount": 33716,
+      "viewCount": 87847,
       "kind": "video"
     },
     {
@@ -2105,7 +2086,7 @@
       "athlete": null,
       "publishedAt": "2026-09-02T19:45:06.000Z",
       "durationSeconds": 756,
-      "viewCount": 41904,
+      "viewCount": 41955,
       "kind": "video"
     },
     {
@@ -2124,7 +2105,7 @@
       "athlete": null,
       "publishedAt": "2026-10-07T05:36:13.000Z",
       "durationSeconds": 1454,
-      "viewCount": 36856,
+      "viewCount": 36916,
       "kind": "video"
     },
     {
@@ -2143,7 +2124,7 @@
       "athlete": null,
       "publishedAt": "2026-10-06T12:00:47.000Z",
       "durationSeconds": 1954,
-      "viewCount": 73393,
+      "viewCount": 73510,
       "kind": "video"
     },
     {
@@ -2162,7 +2143,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T19:14:55.000Z",
       "durationSeconds": 3717,
-      "viewCount": 153593,
+      "viewCount": 153829,
       "kind": "video"
     },
     {
@@ -2181,7 +2162,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:41:18.000Z",
       "durationSeconds": 1702,
-      "viewCount": 44890,
+      "viewCount": 44966,
       "kind": "video"
     },
     {
@@ -2219,7 +2200,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T03:03:04.000Z",
       "durationSeconds": 1100,
-      "viewCount": 15539,
+      "viewCount": 15552,
       "kind": "video"
     },
     {
@@ -2238,7 +2219,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T17:28:18.000Z",
       "durationSeconds": 1124,
-      "viewCount": 91807,
+      "viewCount": 91829,
       "kind": "video"
     },
     {
@@ -2257,7 +2238,7 @@
       "athlete": null,
       "publishedAt": "2025-10-07T23:55:07.000Z",
       "durationSeconds": 773,
-      "viewCount": 14831,
+      "viewCount": 14836,
       "kind": "video"
     },
     {
@@ -2314,7 +2295,7 @@
       "athlete": null,
       "publishedAt": "2025-02-26T15:14:48.000Z",
       "durationSeconds": 517,
-      "viewCount": 18786,
+      "viewCount": 18788,
       "kind": "video"
     },
     {
@@ -2333,7 +2314,45 @@
       "athlete": null,
       "publishedAt": "2025-06-13T16:41:11.000Z",
       "durationSeconds": 860,
-      "viewCount": 120766,
+      "viewCount": 120825,
+      "kind": "video"
+    },
+    {
+      "id": "-L00OEDww4A",
+      "videoId": "-L00OEDww4A",
+      "title": "My First Backyard Ultra! The Barnyard Backyard at Luvin' Arms #backyardultra",
+      "url": "https://www.youtube.com/watch?v=-L00OEDww4A",
+      "discipline": "Trail",
+      "creator": {
+        "name": "Sage Canaday",
+        "slug": "sage-canaday",
+        "handle": "Vo2maxProductions",
+        "url": "https://www.youtube.com/@Vo2maxProductions",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-03T21:34:03.000Z",
+      "durationSeconds": 694,
+      "viewCount": 15744,
+      "kind": "video"
+    },
+    {
+      "id": "LfGaWXdaj90",
+      "videoId": "LfGaWXdaj90",
+      "title": "I’m Officially in Marathon Mode",
+      "url": "https://www.youtube.com/watch?v=LfGaWXdaj90",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Rory Linkletter",
+        "slug": "rory-linkletter",
+        "handle": "LinkletterRory",
+        "url": "https://www.youtube.com/@LinkletterRory",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-08T16:00:10.000Z",
+      "durationSeconds": 1810,
+      "viewCount": 33758,
       "kind": "video"
     },
     {
@@ -2352,7 +2371,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T16:00:04.000Z",
       "durationSeconds": 1196,
-      "viewCount": 70725,
+      "viewCount": 70837,
       "kind": "video"
     },
     {
@@ -2371,7 +2390,7 @@
       "athlete": null,
       "publishedAt": "2026-11-23T12:00:34.000Z",
       "durationSeconds": 1357,
-      "viewCount": 28169,
+      "viewCount": 28416,
       "kind": "video"
     },
     {
@@ -2390,7 +2409,7 @@
       "athlete": null,
       "publishedAt": "2026-08-27T02:11:28.000Z",
       "durationSeconds": 1191,
-      "viewCount": 46767,
+      "viewCount": 46798,
       "kind": "video"
     },
     {
@@ -2409,7 +2428,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T17:00:04.000Z",
       "durationSeconds": 924,
-      "viewCount": 182351,
+      "viewCount": 184205,
       "kind": "video"
     },
     {
@@ -2447,7 +2466,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T19:00:20.000Z",
       "durationSeconds": 1930,
-      "viewCount": 153259,
+      "viewCount": 153336,
       "kind": "video"
     },
     {
@@ -2466,26 +2485,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T00:30:08.000Z",
       "durationSeconds": 2204,
-      "viewCount": 117761,
-      "kind": "video"
-    },
-    {
-      "id": "7c0W1yDkfVA",
-      "videoId": "7c0W1yDkfVA",
-      "title": "Getting Ready For My First Backyard Ultra!",
-      "url": "https://www.youtube.com/watch?v=7c0W1yDkfVA",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Sage Canaday",
-        "slug": "sage-canaday",
-        "handle": "Vo2maxProductions",
-        "url": "https://www.youtube.com/@Vo2maxProductions",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-23T08:29:07.000Z",
-      "durationSeconds": 744,
-      "viewCount": 10054,
+      "viewCount": 117819,
       "kind": "video"
     },
     {
@@ -2504,26 +2504,7 @@
       "athlete": null,
       "publishedAt": "2026-09-25T22:30:06.000Z",
       "durationSeconds": 309,
-      "viewCount": 867130,
-      "kind": "video"
-    },
-    {
-      "id": "SUQdgAYhTbQ",
-      "videoId": "SUQdgAYhTbQ",
-      "title": "Racing the World Half Marathon Champs | Copenhagen World Road Running Championships 2026",
-      "url": "https://www.youtube.com/watch?v=SUQdgAYhTbQ",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-27T18:00:28.000Z",
-      "durationSeconds": 1876,
-      "viewCount": 44581,
+      "viewCount": 872337,
       "kind": "video"
     },
     {
@@ -2542,7 +2523,7 @@
       "athlete": null,
       "publishedAt": "2026-08-26T17:00:06.000Z",
       "durationSeconds": 1055,
-      "viewCount": 44528,
+      "viewCount": 44565,
       "kind": "video"
     },
     {
@@ -2561,7 +2542,7 @@
       "athlete": null,
       "publishedAt": "2026-09-30T07:08:32.000Z",
       "durationSeconds": 979,
-      "viewCount": 32568,
+      "viewCount": 32614,
       "kind": "video"
     },
     {
@@ -2580,7 +2561,7 @@
       "athlete": null,
       "publishedAt": "2026-09-16T16:53:34.000Z",
       "durationSeconds": 1396,
-      "viewCount": 46261,
+      "viewCount": 46295,
       "kind": "video"
     },
     {
@@ -2599,7 +2580,7 @@
       "athlete": null,
       "publishedAt": "2026-07-28T16:01:07.000Z",
       "durationSeconds": 364,
-      "viewCount": 22695,
+      "viewCount": 22830,
       "kind": "video"
     },
     {
@@ -2618,7 +2599,7 @@
       "athlete": null,
       "publishedAt": "2026-09-01T12:54:41.000Z",
       "durationSeconds": 940,
-      "viewCount": 79409,
+      "viewCount": 79489,
       "kind": "video"
     },
     {
@@ -2637,7 +2618,7 @@
       "athlete": null,
       "publishedAt": "2026-07-25T19:57:10.000Z",
       "durationSeconds": 957,
-      "viewCount": 12395,
+      "viewCount": 12397,
       "kind": "video"
     },
     {
@@ -2656,7 +2637,7 @@
       "athlete": null,
       "publishedAt": "2026-08-21T21:59:57.000Z",
       "durationSeconds": 583,
-      "viewCount": 8867,
+      "viewCount": 8870,
       "kind": "video"
     },
     {
@@ -2675,7 +2656,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T16:44:30.000Z",
       "durationSeconds": 1110,
-      "viewCount": 66570,
+      "viewCount": 66588,
       "kind": "video"
     },
     {
@@ -2694,7 +2675,7 @@
       "athlete": null,
       "publishedAt": "2025-09-05T21:51:40.000Z",
       "durationSeconds": 519,
-      "viewCount": 27825,
+      "viewCount": 27834,
       "kind": "video"
     },
     {
@@ -2713,7 +2694,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:35:39.000Z",
       "durationSeconds": 348,
-      "viewCount": 1477,
+      "viewCount": 1478,
       "kind": "video"
     },
     {
@@ -2751,7 +2732,45 @@
       "athlete": null,
       "publishedAt": "2025-04-21T16:39:16.000Z",
       "durationSeconds": 947,
-      "viewCount": 309807,
+      "viewCount": 310141,
+      "kind": "video"
+    },
+    {
+      "id": "7c0W1yDkfVA",
+      "videoId": "7c0W1yDkfVA",
+      "title": "Getting Ready For My First Backyard Ultra!",
+      "url": "https://www.youtube.com/watch?v=7c0W1yDkfVA",
+      "discipline": "Trail",
+      "creator": {
+        "name": "Sage Canaday",
+        "slug": "sage-canaday",
+        "handle": "Vo2maxProductions",
+        "url": "https://www.youtube.com/@Vo2maxProductions",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-23T08:29:07.000Z",
+      "durationSeconds": 744,
+      "viewCount": 10060,
+      "kind": "video"
+    },
+    {
+      "id": "SUQdgAYhTbQ",
+      "videoId": "SUQdgAYhTbQ",
+      "title": "Racing the World Half Marathon Champs | Copenhagen World Road Running Championships 2026",
+      "url": "https://www.youtube.com/watch?v=SUQdgAYhTbQ",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Rory Linkletter",
+        "slug": "rory-linkletter",
+        "handle": "LinkletterRory",
+        "url": "https://www.youtube.com/@LinkletterRory",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-27T18:00:28.000Z",
+      "durationSeconds": 1876,
+      "viewCount": 44645,
       "kind": "video"
     },
     {
@@ -2770,7 +2789,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T16:00:04.000Z",
       "durationSeconds": 909,
-      "viewCount": 72372,
+      "viewCount": 72524,
       "kind": "video"
     },
     {
@@ -2789,7 +2808,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T16:04:26.000Z",
       "durationSeconds": 802,
-      "viewCount": 107469,
+      "viewCount": 108441,
       "kind": "video"
     },
     {
@@ -2808,7 +2827,7 @@
       "athlete": null,
       "publishedAt": "2026-08-20T03:19:14.000Z",
       "durationSeconds": 1245,
-      "viewCount": 27004,
+      "viewCount": 27048,
       "kind": "video"
     },
     {
@@ -2827,7 +2846,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T17:00:07.000Z",
       "durationSeconds": 605,
-      "viewCount": 892972,
+      "viewCount": 903705,
       "kind": "video"
     },
     {
@@ -2865,7 +2884,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T18:00:21.000Z",
       "durationSeconds": 532,
-      "viewCount": 200628,
+      "viewCount": 200650,
       "kind": "video"
     },
     {
@@ -2884,26 +2903,7 @@
       "athlete": null,
       "publishedAt": "2026-09-17T01:30:25.000Z",
       "durationSeconds": 2018,
-      "viewCount": 103413,
-      "kind": "video"
-    },
-    {
-      "id": "6DJjvcYrg9c",
-      "videoId": "6DJjvcYrg9c",
-      "title": "I barely survived The Taco Bell 50km in Denver 2026!",
-      "url": "https://www.youtube.com/watch?v=6DJjvcYrg9c",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Sage Canaday",
-        "slug": "sage-canaday",
-        "handle": "Vo2maxProductions",
-        "url": "https://www.youtube.com/@Vo2maxProductions",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-12T08:23:14.000Z",
-      "durationSeconds": 454,
-      "viewCount": 15559,
+      "viewCount": 103472,
       "kind": "video"
     },
     {
@@ -2922,26 +2922,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T21:45:06.000Z",
       "durationSeconds": 739,
-      "viewCount": 115535,
-      "kind": "video"
-    },
-    {
-      "id": "QI-Hh1q05gk",
-      "videoId": "QI-Hh1q05gk",
-      "title": "Week of Training for Copenhagen26",
-      "url": "https://www.youtube.com/watch?v=QI-Hh1q05gk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-06T16:30:29.000Z",
-      "durationSeconds": 1150,
-      "viewCount": 29170,
+      "viewCount": 115670,
       "kind": "video"
     },
     {
@@ -2960,7 +2941,7 @@
       "athlete": null,
       "publishedAt": "2026-08-18T17:00:06.000Z",
       "durationSeconds": 498,
-      "viewCount": 35053,
+      "viewCount": 35070,
       "kind": "video"
     },
     {
@@ -2979,7 +2960,7 @@
       "athlete": null,
       "publishedAt": "2026-09-22T16:29:33.000Z",
       "durationSeconds": 706,
-      "viewCount": 30824,
+      "viewCount": 30878,
       "kind": "video"
     },
     {
@@ -2998,7 +2979,7 @@
       "athlete": null,
       "publishedAt": "2026-09-11T13:00:09.000Z",
       "durationSeconds": 1191,
-      "viewCount": 35003,
+      "viewCount": 35017,
       "kind": "video"
     },
     {
@@ -3017,7 +2998,7 @@
       "athlete": null,
       "publishedAt": "2026-07-18T15:45:00.000Z",
       "durationSeconds": 3212,
-      "viewCount": 93872,
+      "viewCount": 94238,
       "kind": "video"
     },
     {
@@ -3036,7 +3017,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T17:39:16.000Z",
       "durationSeconds": 1222,
-      "viewCount": 50198,
+      "viewCount": 50282,
       "kind": "video"
     },
     {
@@ -3055,7 +3036,7 @@
       "athlete": null,
       "publishedAt": "2026-08-12T19:14:44.000Z",
       "durationSeconds": 509,
-      "viewCount": 6497,
+      "viewCount": 6498,
       "kind": "video"
     },
     {
@@ -3074,7 +3055,7 @@
       "athlete": null,
       "publishedAt": "2026-08-08T19:23:08.000Z",
       "durationSeconds": 1092,
-      "viewCount": 74302,
+      "viewCount": 74346,
       "kind": "video"
     },
     {
@@ -3093,7 +3074,7 @@
       "athlete": null,
       "publishedAt": "2025-08-23T01:01:58.000Z",
       "durationSeconds": 496,
-      "viewCount": 22754,
+      "viewCount": 22757,
       "kind": "video"
     },
     {
@@ -3150,7 +3131,26 @@
       "athlete": null,
       "publishedAt": "2025-03-21T16:00:06.000Z",
       "durationSeconds": 3149,
-      "viewCount": 2223048,
+      "viewCount": 2226509,
+      "kind": "video"
+    },
+    {
+      "id": "QI-Hh1q05gk",
+      "videoId": "QI-Hh1q05gk",
+      "title": "Week of Training for Copenhagen26",
+      "url": "https://www.youtube.com/watch?v=QI-Hh1q05gk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Rory Linkletter",
+        "slug": "rory-linkletter",
+        "handle": "LinkletterRory",
+        "url": "https://www.youtube.com/@LinkletterRory",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-06T16:30:29.000Z",
+      "durationSeconds": 1150,
+      "viewCount": 29190,
       "kind": "video"
     },
     {
@@ -3169,7 +3169,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T15:00:06.000Z",
       "durationSeconds": 1127,
-      "viewCount": 96731,
+      "viewCount": 96789,
       "kind": "video"
     },
     {
@@ -3188,7 +3188,7 @@
       "athlete": null,
       "publishedAt": "2026-11-18T15:49:47.000Z",
       "durationSeconds": 1388,
-      "viewCount": 32180,
+      "viewCount": 32324,
       "kind": "video"
     },
     {
@@ -3207,7 +3207,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T10:16:48.000Z",
       "durationSeconds": 1450,
-      "viewCount": 7955,
+      "viewCount": 7959,
       "kind": "video"
     },
     {
@@ -3226,7 +3226,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T17:00:31.000Z",
       "durationSeconds": 1231,
-      "viewCount": 189188,
+      "viewCount": 190619,
       "kind": "video"
     },
     {
@@ -3245,7 +3245,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:51:38.000Z",
       "durationSeconds": 526,
-      "viewCount": 6008,
+      "viewCount": 6009,
       "kind": "video"
     },
     {
@@ -3264,7 +3264,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T18:00:26.000Z",
       "durationSeconds": 1576,
-      "viewCount": 137051,
+      "viewCount": 137113,
       "kind": "video"
     },
     {
@@ -3283,7 +3283,7 @@
       "athlete": null,
       "publishedAt": "2026-09-03T01:00:30.000Z",
       "durationSeconds": 1759,
-      "viewCount": 163768,
+      "viewCount": 163790,
       "kind": "video"
     },
     {
@@ -3302,26 +3302,7 @@
       "athlete": null,
       "publishedAt": "2026-08-14T15:00:06.000Z",
       "durationSeconds": 1175,
-      "viewCount": 551229,
-      "kind": "video"
-    },
-    {
-      "id": "oOk3JQ4JsRQ",
-      "videoId": "oOk3JQ4JsRQ",
-      "title": "Calling My Shot in Edmonton - 2026 Canadian Half Marathon Championships",
-      "url": "https://www.youtube.com/watch?v=oOk3JQ4JsRQ",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-23T16:30:30.000Z",
-      "durationSeconds": 1456,
-      "viewCount": 24487,
+      "viewCount": 553059,
       "kind": "video"
     },
     {
@@ -3340,7 +3321,7 @@
       "athlete": null,
       "publishedAt": "2026-03-20T16:00:06.000Z",
       "durationSeconds": 677,
-      "viewCount": 24013,
+      "viewCount": 24018,
       "kind": "video"
     },
     {
@@ -3359,7 +3340,7 @@
       "athlete": null,
       "publishedAt": "2026-09-12T22:23:02.000Z",
       "durationSeconds": 1002,
-      "viewCount": 40415,
+      "viewCount": 40458,
       "kind": "video"
     },
     {
@@ -3378,7 +3359,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T13:00:40.000Z",
       "durationSeconds": 1327,
-      "viewCount": 44791,
+      "viewCount": 44807,
       "kind": "video"
     },
     {
@@ -3397,7 +3378,7 @@
       "athlete": null,
       "publishedAt": "2026-07-13T16:00:25.000Z",
       "durationSeconds": 746,
-      "viewCount": 79487,
+      "viewCount": 79647,
       "kind": "video"
     },
     {
@@ -3416,7 +3397,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T07:59:54.000Z",
       "durationSeconds": 1067,
-      "viewCount": 37954,
+      "viewCount": 37993,
       "kind": "video"
     },
     {
@@ -3435,7 +3416,7 @@
       "athlete": null,
       "publishedAt": "2026-07-20T21:48:31.000Z",
       "durationSeconds": 888,
-      "viewCount": 8828,
+      "viewCount": 8834,
       "kind": "video"
     },
     {
@@ -3454,7 +3435,7 @@
       "athlete": null,
       "publishedAt": "2026-04-25T15:39:20.000Z",
       "durationSeconds": 1376,
-      "viewCount": 60600,
+      "viewCount": 60633,
       "kind": "video"
     },
     {
@@ -3473,7 +3454,7 @@
       "athlete": null,
       "publishedAt": "2025-08-08T23:25:12.000Z",
       "durationSeconds": 592,
-      "viewCount": 23300,
+      "viewCount": 23310,
       "kind": "video"
     },
     {
@@ -3530,7 +3511,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T16:01:46.000Z",
       "durationSeconds": 1057,
-      "viewCount": 79671,
+      "viewCount": 80065,
       "kind": "video"
     },
     {
@@ -3549,7 +3530,7 @@
       "athlete": null,
       "publishedAt": "2026-11-16T16:53:37.000Z",
       "durationSeconds": 1113,
-      "viewCount": 72573,
+      "viewCount": 72788,
       "kind": "video"
     },
     {
@@ -3568,7 +3549,7 @@
       "athlete": null,
       "publishedAt": "2026-07-03T00:44:43.000Z",
       "durationSeconds": 1528,
-      "viewCount": 8998,
+      "viewCount": 9001,
       "kind": "video"
     },
     {
@@ -3587,7 +3568,7 @@
       "athlete": null,
       "publishedAt": "2026-11-04T17:00:21.000Z",
       "durationSeconds": 792,
-      "viewCount": 218636,
+      "viewCount": 219951,
       "kind": "video"
     },
     {
@@ -3625,7 +3606,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T18:00:30.000Z",
       "durationSeconds": 1184,
-      "viewCount": 133887,
+      "viewCount": 133943,
       "kind": "video"
     },
     {
@@ -3644,7 +3625,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T00:45:34.000Z",
       "durationSeconds": 1629,
-      "viewCount": 94119,
+      "viewCount": 94145,
       "kind": "video"
     },
     {
@@ -3663,26 +3644,7 @@
       "athlete": null,
       "publishedAt": "2026-07-17T20:00:25.000Z",
       "durationSeconds": 262,
-      "viewCount": 210545,
-      "kind": "video"
-    },
-    {
-      "id": "jx3WnfxKcNE",
-      "videoId": "jx3WnfxKcNE",
-      "title": "Fall European Tour  - Starting the Journey to LA 2028",
-      "url": "https://www.youtube.com/watch?v=jx3WnfxKcNE",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Rory Linkletter",
-        "slug": "rory-linkletter",
-        "handle": "LinkletterRory",
-        "url": "https://www.youtube.com/@LinkletterRory",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-10T15:00:30.000Z",
-      "durationSeconds": 1108,
-      "viewCount": 20027,
+      "viewCount": 212354,
       "kind": "video"
     },
     {
@@ -3701,7 +3663,7 @@
       "athlete": null,
       "publishedAt": "2026-02-26T19:00:06.000Z",
       "durationSeconds": 551,
-      "viewCount": 47136,
+      "viewCount": 47208,
       "kind": "video"
     },
     {
@@ -3720,7 +3682,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T08:09:35.000Z",
       "durationSeconds": 1546,
-      "viewCount": 43521,
+      "viewCount": 43623,
       "kind": "video"
     },
     {
@@ -3739,7 +3701,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T12:45:15.000Z",
       "durationSeconds": 2221,
-      "viewCount": 47502,
+      "viewCount": 47524,
       "kind": "video"
     },
     {
@@ -3758,7 +3720,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T15:51:06.000Z",
       "durationSeconds": 1041,
-      "viewCount": 36304,
+      "viewCount": 36345,
       "kind": "video"
     },
     {
@@ -3777,7 +3739,7 @@
       "athlete": null,
       "publishedAt": "2026-04-19T20:24:26.000Z",
       "durationSeconds": 571,
-      "viewCount": 6009,
+      "viewCount": 6010,
       "kind": "video"
     },
     {
@@ -3796,7 +3758,7 @@
       "athlete": null,
       "publishedAt": "2026-04-18T15:42:32.000Z",
       "durationSeconds": 1163,
-      "viewCount": 78838,
+      "viewCount": 78871,
       "kind": "video"
     },
     {
@@ -3815,7 +3777,7 @@
       "athlete": null,
       "publishedAt": "2025-07-25T22:28:28.000Z",
       "durationSeconds": 668,
-      "viewCount": 24906,
+      "viewCount": 24911,
       "kind": "video"
     },
     {
@@ -3834,7 +3796,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:12:22.000Z",
       "durationSeconds": 897,
-      "viewCount": 9286,
+      "viewCount": 9287,
       "kind": "video"
     },
     {
@@ -3872,7 +3834,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T15:00:07.000Z",
       "durationSeconds": 980,
-      "viewCount": 273794,
+      "viewCount": 275376,
       "kind": "video"
     },
     {
@@ -3891,7 +3853,7 @@
       "athlete": null,
       "publishedAt": "2026-11-14T12:00:09.000Z",
       "durationSeconds": 1293,
-      "viewCount": 36234,
+      "viewCount": 36312,
       "kind": "video"
     },
     {
@@ -3910,7 +3872,7 @@
       "athlete": null,
       "publishedAt": "2026-05-29T05:53:40.000Z",
       "durationSeconds": 929,
-      "viewCount": 11226,
+      "viewCount": 11228,
       "kind": "video"
     },
     {
@@ -3929,7 +3891,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T17:00:22.000Z",
       "durationSeconds": 891,
-      "viewCount": 162788,
+      "viewCount": 163094,
       "kind": "video"
     },
     {
@@ -3948,7 +3910,7 @@
       "athlete": null,
       "publishedAt": "2026-09-06T16:38:47.000Z",
       "durationSeconds": 865,
-      "viewCount": 6965,
+      "viewCount": 6967,
       "kind": "video"
     },
     {
@@ -3967,7 +3929,7 @@
       "athlete": null,
       "publishedAt": "2026-08-07T02:21:01.000Z",
       "durationSeconds": 1305,
-      "viewCount": 48554,
+      "viewCount": 48578,
       "kind": "video"
     },
     {
@@ -3986,7 +3948,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T21:30:06.000Z",
       "durationSeconds": 273,
-      "viewCount": 34908,
+      "viewCount": 34947,
       "kind": "video"
     },
     {
@@ -4005,7 +3967,7 @@
       "athlete": null,
       "publishedAt": "2026-02-22T01:00:06.000Z",
       "durationSeconds": 605,
-      "viewCount": 33582,
+      "viewCount": 33702,
       "kind": "video"
     },
     {
@@ -4024,7 +3986,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T15:21:01.000Z",
       "durationSeconds": 1980,
-      "viewCount": 28326,
+      "viewCount": 28386,
       "kind": "video"
     },
     {
@@ -4043,7 +4005,7 @@
       "athlete": null,
       "publishedAt": "2026-08-17T16:15:39.000Z",
       "durationSeconds": 146,
-      "viewCount": 51909,
+      "viewCount": 51945,
       "kind": "video"
     },
     {
@@ -4062,7 +4024,7 @@
       "athlete": null,
       "publishedAt": "2026-06-03T15:16:23.000Z",
       "durationSeconds": 1018,
-      "viewCount": 29393,
+      "viewCount": 29454,
       "kind": "video"
     },
     {
@@ -4081,7 +4043,7 @@
       "athlete": null,
       "publishedAt": "2026-04-15T15:54:48.000Z",
       "durationSeconds": 507,
-      "viewCount": 11634,
+      "viewCount": 11643,
       "kind": "video"
     },
     {
@@ -4100,7 +4062,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T18:10:11.000Z",
       "durationSeconds": 1215,
-      "viewCount": 94039,
+      "viewCount": 94066,
       "kind": "video"
     },
     {
@@ -4119,7 +4081,7 @@
       "athlete": null,
       "publishedAt": "2025-07-11T21:14:58.000Z",
       "durationSeconds": 641,
-      "viewCount": 21938,
+      "viewCount": 21943,
       "kind": "video"
     },
     {
@@ -4138,7 +4100,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:04:55.000Z",
       "durationSeconds": 185,
-      "viewCount": 2104,
+      "viewCount": 2105,
       "kind": "video"
     },
     {
@@ -4157,7 +4119,7 @@
       "athlete": null,
       "publishedAt": "2026-10-07T15:00:10.000Z",
       "durationSeconds": 1563,
-      "viewCount": 68687,
+      "viewCount": 68733,
       "kind": "video"
     },
     {
@@ -4176,7 +4138,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T17:54:04.000Z",
       "durationSeconds": 941,
-      "viewCount": 157083,
+      "viewCount": 157181,
       "kind": "video"
     },
     {
@@ -4195,7 +4157,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T17:00:10.000Z",
       "durationSeconds": 892,
-      "viewCount": 172693,
+      "viewCount": 173623,
       "kind": "video"
     },
     {
@@ -4214,7 +4176,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T15:04:10.000Z",
       "durationSeconds": 377,
-      "viewCount": 12342,
+      "viewCount": 12344,
       "kind": "video"
     },
     {
@@ -4233,7 +4195,7 @@
       "athlete": null,
       "publishedAt": "2026-07-31T18:00:17.000Z",
       "durationSeconds": 1458,
-      "viewCount": 52928,
+      "viewCount": 52956,
       "kind": "video"
     },
     {
@@ -4252,7 +4214,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T18:15:06.000Z",
       "durationSeconds": 422,
-      "viewCount": 76922,
+      "viewCount": 77000,
       "kind": "video"
     },
     {
@@ -4271,7 +4233,7 @@
       "athlete": null,
       "publishedAt": "2026-02-05T21:15:06.000Z",
       "durationSeconds": 576,
-      "viewCount": 56060,
+      "viewCount": 56191,
       "kind": "video"
     },
     {
@@ -4290,7 +4252,7 @@
       "athlete": null,
       "publishedAt": "2026-06-06T09:00:17.000Z",
       "durationSeconds": 1144,
-      "viewCount": 16885,
+      "viewCount": 16908,
       "kind": "video"
     },
     {
@@ -4309,7 +4271,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T13:28:02.000Z",
       "durationSeconds": 1442,
-      "viewCount": 26896,
+      "viewCount": 26913,
       "kind": "video"
     },
     {
@@ -4347,7 +4309,7 @@
       "athlete": null,
       "publishedAt": "2026-03-21T17:11:32.000Z",
       "durationSeconds": 934,
-      "viewCount": 109780,
+      "viewCount": 109825,
       "kind": "video"
     },
     {
@@ -4366,7 +4328,7 @@
       "athlete": null,
       "publishedAt": "2025-06-27T21:29:23.000Z",
       "durationSeconds": 683,
-      "viewCount": 45726,
+      "viewCount": 45750,
       "kind": "video"
     },
     {
@@ -4404,7 +4366,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T15:00:16.000Z",
       "durationSeconds": 2024,
-      "viewCount": 37592,
+      "viewCount": 37602,
       "kind": "video"
     },
     {
@@ -4423,7 +4385,7 @@
       "athlete": null,
       "publishedAt": "2026-11-10T13:08:11.000Z",
       "durationSeconds": 1760,
-      "viewCount": 53769,
+      "viewCount": 53900,
       "kind": "video"
     },
     {
@@ -4442,7 +4404,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T18:10:30.000Z",
       "durationSeconds": 1134,
-      "viewCount": 116651,
+      "viewCount": 116961,
       "kind": "video"
     },
     {
@@ -4461,7 +4423,7 @@
       "athlete": null,
       "publishedAt": "2026-08-23T21:53:29.000Z",
       "durationSeconds": 1762,
-      "viewCount": 3026,
+      "viewCount": 3027,
       "kind": "video"
     },
     {
@@ -4480,7 +4442,7 @@
       "athlete": null,
       "publishedAt": "2026-07-24T01:30:21.000Z",
       "durationSeconds": 1090,
-      "viewCount": 48943,
+      "viewCount": 48978,
       "kind": "video"
     },
     {
@@ -4499,7 +4461,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T18:00:06.000Z",
       "durationSeconds": 812,
-      "viewCount": 78621,
+      "viewCount": 78768,
       "kind": "video"
     },
     {
@@ -4518,7 +4480,7 @@
       "athlete": null,
       "publishedAt": "2026-01-12T17:15:06.000Z",
       "durationSeconds": 618,
-      "viewCount": 24008,
+      "viewCount": 24022,
       "kind": "video"
     },
     {
@@ -4537,7 +4499,7 @@
       "athlete": null,
       "publishedAt": "2026-03-15T13:57:48.000Z",
       "durationSeconds": 715,
-      "viewCount": 46237,
+      "viewCount": 46375,
       "kind": "video"
     },
     {
@@ -4556,7 +4518,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T16:46:39.000Z",
       "durationSeconds": 1112,
-      "viewCount": 33340,
+      "viewCount": 33368,
       "kind": "video"
     },
     {
@@ -4575,7 +4537,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T15:38:34.000Z",
       "durationSeconds": 882,
-      "viewCount": 6859,
+      "viewCount": 6865,
       "kind": "video"
     },
     {
@@ -4594,7 +4556,7 @@
       "athlete": null,
       "publishedAt": "2025-11-15T18:46:02.000Z",
       "durationSeconds": 1060,
-      "viewCount": 60842,
+      "viewCount": 60848,
       "kind": "video"
     },
     {
@@ -4613,7 +4575,7 @@
       "athlete": null,
       "publishedAt": "2025-06-13T19:51:09.000Z",
       "durationSeconds": 642,
-      "viewCount": 28054,
+      "viewCount": 28059,
       "kind": "video"
     },
     {
@@ -4651,7 +4613,7 @@
       "athlete": null,
       "publishedAt": "2026-11-06T12:30:34.000Z",
       "durationSeconds": 848,
-      "viewCount": 21527,
+      "viewCount": 21558,
       "kind": "video"
     },
     {
@@ -4670,7 +4632,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T16:30:31.000Z",
       "durationSeconds": 587,
-      "viewCount": 178206,
+      "viewCount": 178610,
       "kind": "video"
     },
     {
@@ -4689,7 +4651,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T18:00:06.000Z",
       "durationSeconds": 567,
-      "viewCount": 43156,
+      "viewCount": 43222,
       "kind": "video"
     },
     {
@@ -4708,7 +4670,7 @@
       "athlete": null,
       "publishedAt": "2026-03-07T13:19:45.000Z",
       "durationSeconds": 834,
-      "viewCount": 14789,
+      "viewCount": 14804,
       "kind": "video"
     },
     {
@@ -4727,7 +4689,7 @@
       "athlete": null,
       "publishedAt": "2026-07-29T19:45:27.000Z",
       "durationSeconds": 2131,
-      "viewCount": 32678,
+      "viewCount": 32692,
       "kind": "video"
     },
     {
@@ -4746,7 +4708,7 @@
       "athlete": null,
       "publishedAt": "2025-09-20T16:46:24.000Z",
       "durationSeconds": 1074,
-      "viewCount": 67121,
+      "viewCount": 67132,
       "kind": "video"
     },
     {
@@ -4765,7 +4727,7 @@
       "athlete": null,
       "publishedAt": "2025-05-30T21:15:01.000Z",
       "durationSeconds": 528,
-      "viewCount": 19308,
+      "viewCount": 19310,
       "kind": "video"
     },
     {
