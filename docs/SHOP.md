@@ -187,6 +187,10 @@ shopper to TEGO for a "finish your order" email. Code: `src/lib/shop/abandoned.t
 - **The link is our product page with `?qty=`**, never Stripe's recovery URL: a
   recovered Stripe session would skip the stock hold and arrive as a payment with no
   pending order behind it.
+- **Status (2026-12-06): live.** TEGO flow "House of Track — abandoned checkout" is
+  Active (wait 60m, condition `bought:hot-corduroy-hat`), the key has `events:write`.
+  Still unproven: let one real checkout expire with the consent box ticked and confirm
+  the event reaches TEGO.
 
 ## Brand
 
