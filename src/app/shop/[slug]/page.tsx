@@ -65,7 +65,7 @@ export default async function ProductPage({ params }: Props) {
             <p className="shop-product-price">{formatCents(product.priceCents)}</p>
             {product.run ? (
               <p className="shop-product-run">
-                Limited run of {product.run.made}
+                Limited run
                 {drop.phase !== "upcoming" ? ` · ${product.run.left === 0 ? "sold out" : `${product.run.left} left`}` : ""}
               </p>
             ) : null}
