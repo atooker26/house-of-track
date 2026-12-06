@@ -66,7 +66,7 @@ export default async function ProductPage({ params }: Props) {
             {product.run ? (
               <p className="shop-product-run">
                 Limited run
-                {drop.phase !== "upcoming" ? ` · ${product.run.left === 0 ? "sold out" : `${product.run.left} left`}` : ""}
+                {drop.phase !== "upcoming" && product.run.left === 0 ? " · sold out" : ""}
               </p>
             ) : null}
             {product.description ? <p className="shop-product-desc">{product.description}</p> : null}
