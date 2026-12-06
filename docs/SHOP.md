@@ -163,6 +163,31 @@ David Fuller**, so he gets the shop's alert, which includes the ship-to. No addr
 both lists, so nobody gets an order twice. To add someone, put them on exactly one list.
 Never add the account owner to Settings, since they already get TEGO's alert.
 
+## Abandoned checkout
+
+When a checkout expires unpaid (the 30-minute stock hold), the shop can hand the
+shopper to TEGO for a "finish your order" email. Code: `src/lib/shop/abandoned.ts`.
+
+- **Who gets it.** Only a shopper who typed an email on Stripe's page **and** ticked
+  Stripe's promotional-consent box (`consent_collection.promotions: "auto"`, US
+  shoppers). No consent or no email = nothing leaves the shop. Someone with a paid
+  order on the same drop under that email is skipped. The email is still kept on the
+  cancelled order so `/admin` shows who it was.
+- **What the shop sends TEGO.** The contact (subscribed, with the Stripe consent
+  stamped, tagged `abandoned:<drop slug>`) and the event `checkout_abandoned` with
+  `data`: `email`, `firstName`, `orderNumber`, `dropSlug`, `dropTitle`, `productName`,
+  `qty`, `total`, `productUrl`, `imageUrl`. Needs `events:write` on the TEGO key.
+  Never put a `name` field in event data: TEGO overwrites it with the event name.
+- **Buyers are tagged `bought:<drop slug>`** on every paid order (on file only, not
+  subscribed, unless they ticked the consent box).
+- **The email lives in TEGO.** House of Track workflow, trigger *External event*
+  `checkout_abandoned` → delay → condition *lacks tag* `bought:<drop slug>` → send
+  template email (`{{data.productUrl}}`, `{{data.qty}}` …). The tag value in that
+  condition is per drop: **change it when the next drop opens.** No discount.
+- **The link is our product page with `?qty=`**, never Stripe's recovery URL: a
+  recovered Stripe session would skip the stock hold and arrive as a payment with no
+  pending order behind it.
+
 ## Brand
 
 From `src/app/globals.css`: cream `#EDE9D8`, ink `#2B2928`, indigo `#4540BF`, navy

@@ -9,6 +9,9 @@
  *  - POST /api/v1/contacts (scope contacts:write): newsletter and "notify me"
  *    signups become email contacts, tagged so a drop's launch email can target them.
  *    Upserts by email and only ADDS tags, so a repeat signup is harmless.
+ *  - POST /api/v1/events (scope events:write): shop moments TEGO acts on, e.g.
+ *    `checkout_abandoned`, which a portal-built House of Track workflow turns into
+ *    the "finish your order" email. Copy, timing and the send live in TEGO.
  *  - POST /api/v1/purchases (scope purchases:write): the sale lands on the buyer's
  *    TEGO contact. Idempotent on (source, externalId); externalId is
  *    "house-of-track-shop:<order number>".
@@ -81,9 +84,10 @@ export async function upsertContact(
   input:
     // Opt-in signups: proof of consent is stamped here.
     | { email: string; tags: string[]; consentSource: string; firstName?: string; lastName?: string }
-    // Anything else (survey responses): the caller supplies its own fields,
-    // and consent only if the person actually gave it.
-    | { email: string; tags: string[]; firstName?: string; lastName?: string; customFields: Record<string, string> },
+    // Anything else (survey responses, buyers): the caller supplies its own fields,
+    // and consent only if the person actually gave it. `subscribed: false` puts them
+    // on file (tags, flows) without adding them to the marketing list.
+    | { email: string; tags: string[]; firstName?: string; lastName?: string; customFields: Record<string, string>; subscribed?: boolean },
 ): Promise<void> {
   const accountId = process.env.TEGO_ACCOUNT_ID?.trim();
   const fields =
@@ -100,8 +104,19 @@ export async function upsertContact(
     tags: input.tags,
     ...fields,
     ...names,
+    ...("subscribed" in input && input.subscribed !== undefined ? { subscribed: input.subscribed } : {}),
     ...(accountId ? { accountId } : {}),
   });
+}
+
+/**
+ * Raise a named event on House of Track's TEGO account, for a portal-built workflow
+ * (trigger "External event", same name). `data` fields reach the workflow's steps as
+ * {{data.x}}; `email` is who the workflow emails. TEGO answers 202 (recorded), so this
+ * never waits on the workflow itself.
+ */
+export async function emitEvent(name: string, data: Record<string, string | number | boolean | null>): Promise<void> {
+  await post("/api/v1/events", { name, data });
 }
 
 export async function recordPurchase(input: {

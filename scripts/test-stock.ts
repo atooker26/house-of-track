@@ -9,6 +9,8 @@ import { eq } from "drizzle-orm";
 import { connectPglite, type Db } from "../src/db";
 import { discountCodes, drops, orderAlertRecipients as alertTable, orders, products, variants } from "../src/db/schema";
 import { orderAlertRecipients } from "../src/lib/shop/notify";
+import { abandonDecision, notifyAbandoned } from "../src/lib/shop/abandoned";
+import type Stripe from "stripe";
 import { dropPhase, formatShipsBy, getCurrentDrop, runOf } from "../src/lib/shop/catalog";
 import { assessDiscount, chargeLine, discountCentsFor, type DiscountRow } from "../src/lib/shop/discounts";
 import { attachSession, completeOrder, createPendingOrder, onceForEvent, releaseOrder, ShopError } from "../src/lib/shop/orders";
@@ -424,6 +426,76 @@ async function main() {
     } finally {
       if (prev === undefined) delete process.env.ORDER_ALERT_EMAILS;
       else process.env.ORDER_ALERT_EMAILS = prev;
+    }
+  });
+
+  await check("abandoned checkout: email + consent required, buyers skipped", () => {
+    assert.deepEqual(abandonDecision({ email: " A@B.co ", consent: true, alreadyBought: false }), { send: true, email: "a@b.co" });
+    assert.equal(abandonDecision({ email: "a@b.co", consent: false, alreadyBought: false }).send, false);
+    assert.equal(abandonDecision({ email: null, consent: true, alreadyBought: false }).send, false);
+    assert.equal(abandonDecision({ email: "a@b.co", consent: true, alreadyBought: true }).send, false);
+  });
+
+  await check("abandoned checkout: expired session raises checkout_abandoned with a ?qty link, once, only with consent", async () => {
+    const fresh = await connectPglite();
+    const { variant } = await seed(fresh, 20);
+    const sessionFor = (id: string, consent: "opt_in" | "opt_out" | null) =>
+      ({ id, customer_details: { email: "Runner@Example.com", name: "Pat Runner" }, consent: consent ? { promotions: consent } : null }) as unknown as Stripe.Checkout.Session;
+
+    const calls: Array<{ url: string; body: Record<string, unknown> }> = [];
+    const prevFetch = globalThis.fetch;
+    const prevKey = process.env.TEGO_API_KEY;
+    process.env.TEGO_API_KEY = "tego_test";
+    globalThis.fetch = (async (url: string | URL, init?: RequestInit) => {
+      calls.push({ url: String(url), body: JSON.parse(String(init?.body ?? "{}")) });
+      return new Response(JSON.stringify({ ok: true }), { status: 202 });
+    }) as typeof fetch;
+    try {
+      // Consent: contact + event, email kept on the order.
+      const a = await createPendingOrder(fresh, { variantId: variant.id, qty: 3 });
+      await attachSession(fresh, a.orderId, "cs_a");
+      await releaseOrder(fresh, { sessionId: "cs_a" });
+      await notifyAbandoned(fresh, sessionFor("cs_a", "opt_in"));
+      const ev = calls.find((c) => c.url.endsWith("/api/v1/events"));
+      assert.ok(ev, "event posted");
+      assert.equal(ev.body.name, "checkout_abandoned");
+      const data = ev.body.data as Record<string, unknown>;
+      assert.equal(data.email, "runner@example.com");
+      assert.equal(data.qty, 3);
+      assert.match(String(data.productUrl), /\/shop\/[^?]+\?qty=3$/);
+      assert.ok(!("name" in data), "data.name would be overwritten by TEGO");
+      const contact = calls.find((c) => c.url.endsWith("/api/v1/contacts"));
+      assert.equal(contact?.body.subscribed, true);
+      const [row] = await fresh.select().from(orders).where(eq(orders.id, a.orderId));
+      assert.equal(row.email, "runner@example.com");
+
+      // No consent: nothing leaves the shop.
+      calls.length = 0;
+      const b = await createPendingOrder(fresh, { variantId: variant.id, qty: 1 });
+      await attachSession(fresh, b.orderId, "cs_b");
+      await releaseOrder(fresh, { sessionId: "cs_b" });
+      await notifyAbandoned(fresh, sessionFor("cs_b", "opt_out"));
+      assert.equal(calls.length, 0);
+
+      // Already bought on this drop under that email: skipped.
+      const c = await createPendingOrder(fresh, { variantId: variant.id, qty: 1 });
+      await attachSession(fresh, c.orderId, "cs_c");
+      await completeOrder(fresh, "cs_c", { email: "runner@example.com", name: null, shipping: null, paymentIntentId: "pi", totalCents: 4700 });
+      const d2 = await createPendingOrder(fresh, { variantId: variant.id, qty: 1 });
+      await attachSession(fresh, d2.orderId, "cs_d");
+      await releaseOrder(fresh, { sessionId: "cs_d" });
+      await notifyAbandoned(fresh, sessionFor("cs_d", "opt_in"));
+      assert.equal(calls.length, 0);
+
+      // A still-pending (not cancelled) order is never treated as abandoned.
+      const e = await createPendingOrder(fresh, { variantId: variant.id, qty: 1 });
+      await attachSession(fresh, e.orderId, "cs_e");
+      await notifyAbandoned(fresh, sessionFor("cs_e", "opt_in"));
+      assert.equal(calls.length, 0);
+    } finally {
+      globalThis.fetch = prevFetch;
+      if (prevKey === undefined) delete process.env.TEGO_API_KEY;
+      else process.env.TEGO_API_KEY = prevKey;
     }
   });
 

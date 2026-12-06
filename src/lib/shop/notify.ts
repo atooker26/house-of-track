@@ -1,11 +1,12 @@
-import { asc } from "drizzle-orm";
+import { asc, eq } from "drizzle-orm";
 import type { Db } from "@/db";
-import { orderAlertRecipients as alertTable } from "@/db/schema";
+import { drops, orderAlertRecipients as alertTable } from "@/db/schema";
 import { absoluteUrl, EMAIL_COLORS, emailButton, emailLayout, esc } from "@/lib/email/layout";
 import { formatCents, formatShipsBy } from "./catalog";
 import { getOrderView } from "./orders";
 import { STATEMENT_DESCRIPTOR } from "./stripe";
-import { envAlertRecipients, recordPurchase, sendEmail, tegoConfigured } from "./tego";
+import { boughtTag } from "./abandoned";
+import { envAlertRecipients, recordPurchase, sendEmail, tegoConfigured, upsertContact } from "./tego";
 
 
 type View = NonNullable<Awaited<ReturnType<typeof getOrderView>>>;
@@ -123,7 +124,7 @@ export async function orderAlertRecipients(db: Db): Promise<string[]> {
  * (Kirk at Pyramid ships it; House of Track sees it), and the sale on TEGO.
  * Each step is independent and only logs on failure.
  */
-export async function notifyPaidOrder(db: Db, orderId: number): Promise<void> {
+export async function notifyPaidOrder(db: Db, orderId: number, opts: { promoConsent?: boolean } = {}): Promise<void> {
   if (!tegoConfigured()) {
     console.info(`[shop] order ${orderId} paid; TEGO_API_KEY unset, no emails sent`);
     return;
@@ -143,6 +144,26 @@ export async function notifyPaidOrder(db: Db, orderId: number): Promise<void> {
       `alert:${to}`,
       () => sendEmail({ to, ...a, ...(o.email ? { replyTo: o.email } : {}), idempotencyKey: `hot-${o.number}-alert-${to}` }),
     ]);
+  }
+  if (o.email) {
+    // `bought:<drop>` is what the abandoned-checkout workflow checks before it sends,
+    // so a shopper who comes back and buys is never told to finish their order.
+    // On file without joining the list, unless they ticked Stripe's consent box.
+    const [d] = await db.select({ slug: drops.slug }).from(drops).where(eq(drops.id, o.dropId));
+    if (d) {
+      steps.push([
+        "buyer-tag",
+        () =>
+          upsertContact({
+            email: o.email!,
+            tags: [boughtTag(d.slug)],
+            subscribed: opts.promoConsent === true,
+            customFields: opts.promoConsent
+              ? { consentSource: "houseoftrack.media shop: Stripe checkout promotional consent", consentAt: new Date().toISOString() }
+              : {},
+          }),
+      ]);
+    }
   }
   steps.push([
     "purchase",

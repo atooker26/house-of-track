@@ -1,6 +1,7 @@
 import { after, NextResponse } from "next/server";
 import type Stripe from "stripe";
 import { getDb } from "@/db";
+import { notifyAbandoned, promoConsent } from "@/lib/shop/abandoned";
 import { notifyPaidOrder } from "@/lib/shop/notify";
 import { completeOrder, onceForEvent, releaseOrder } from "@/lib/shop/orders";
 import { getStripe } from "@/lib/shop/stripe";
@@ -37,7 +38,9 @@ export async function POST(request: Request) {
   const db = await getDb();
 
   if (event.type === "checkout.session.expired") {
-    await onceForEvent(db, event, (tx) => releaseOrder(tx, { sessionId: session.id }));
+    const released = await onceForEvent(db, event, (tx) => releaseOrder(tx, { sessionId: session.id }));
+    // Only the first delivery of this event, and only if it actually cancelled a pending order.
+    if (released.handled && released.result) after(() => notifyAbandoned(db, session));
     return NextResponse.json({ received: true });
   }
 
@@ -68,7 +71,7 @@ export async function POST(request: Request) {
 
   if (outcome.handled && outcome.result !== null) {
     const orderId = outcome.result;
-    after(() => notifyPaidOrder(db, orderId));
+    after(() => notifyPaidOrder(db, orderId, { promoConsent: promoConsent(session) }));
   } else if (outcome.handled) {
     // Paid, but the order wasn't pending (already cancelled). Shouldn't happen —
     // Stripe can't complete an expired session — so make it loud.
