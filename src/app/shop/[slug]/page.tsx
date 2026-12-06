@@ -10,7 +10,7 @@ import BuyBox from "./BuyBox";
 import NotifyForm from "./NotifyForm";
 import ProductGallery from "./ProductGallery";
 
-type Props = { params: Promise<{ slug: string }> };
+type Props = { params: Promise<{ slug: string }>; searchParams?: Promise<Record<string, string | string[] | undefined>> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -40,9 +40,13 @@ function closedLabel(drop: ShopDrop): string | null {
   return null;
 }
 
-export default async function ProductPage({ params }: Props) {
+export default async function ProductPage({ params, searchParams }: Props) {
   await connection();
   const { slug } = await params;
+  // ?qty=N (the abandoned-checkout email's link) starts the stepper where they left it.
+  // BuyBox still clamps it to the cap and to what's in stock.
+  const qtyParam = (await searchParams)?.qty;
+  const initialQty = Number.parseInt(Array.isArray(qtyParam) ? (qtyParam[0] ?? "") : (qtyParam ?? ""), 10);
   const db = await getDb();
   const page = await getProductPage(db, slug);
   if (!page) notFound();
@@ -75,6 +79,7 @@ export default async function ProductPage({ params }: Props) {
               canBuy={canBuy}
               closedLabel={closedLabel(drop)}
               testMode={testModeCheckout()}
+              initialQty={Number.isFinite(initialQty) ? initialQty : 1}
             />
             {!canBuy || product.soldOut ? <NotifyForm
                 dropSlug={drop.slug}

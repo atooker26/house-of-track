@@ -54,17 +54,17 @@ function brandingFor(base: string): Stripe.Checkout.SessionCreateParams.Branding
 }
 
 /**
- * Branding is cosmetic, so it must never cost a sale: if Stripe refuses the session
- * because of it, open the same session without it.
+ * Branding and the consent box are extras, so they must never cost a sale: if Stripe
+ * refuses the session because of either, open the same session without both.
  */
 async function createBranded(params: Stripe.Checkout.SessionCreateParams, base: string) {
   try {
     return await getStripe().checkout.sessions.create({ ...params, branding_settings: brandingFor(base) });
   } catch (err) {
     const msg = err instanceof Error ? err.message : "";
-    if (!/branding/i.test(msg)) throw err;
-    console.warn("[shop] checkout branding refused, opening unbranded:", msg);
-    return getStripe().checkout.sessions.create(params);
+    if (!/branding|consent|promotion/i.test(msg)) throw err;
+    console.warn("[shop] checkout extras refused, opening without them:", msg);
+    return getStripe().checkout.sessions.create({ ...params, consent_collection: undefined });
   }
 }
 
@@ -137,6 +137,9 @@ export async function POST(req: NextRequest) {
         },
       ],
       phone_number_collection: { enabled: false },
+      // Stripe's "send me updates" box (US shoppers). Ticked = the abandoned-checkout
+      // email may go out if this session expires unpaid (lib/shop/abandoned.ts).
+      consent_collection: { promotions: "auto" },
       client_reference_id: order.number,
       metadata: {
         site: "house-of-track",

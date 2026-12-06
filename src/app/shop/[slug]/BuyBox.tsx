@@ -16,6 +16,7 @@ export default function BuyBox({
   canBuy,
   closedLabel,
   testMode = false,
+  initialQty = 1,
 }: {
   variants: Variant[];
   canBuy: boolean;
@@ -23,10 +24,13 @@ export default function BuyBox({
   closedLabel: string | null;
   /** Preview/local Stripe test mode. Production never sets this. */
   testMode?: boolean;
+  /** Starting quantity (from ?qty=), clamped to 1..cap and to stock. */
+  initialQty?: number;
 }) {
   const firstAvailable = variants.find((v) => v.available !== 0) ?? null;
   const [variantId, setVariantId] = useState<number | null>(variants.length === 1 ? (firstAvailable?.id ?? null) : null);
-  const [qty, setQty] = useState(1);
+  const startCap = Math.min(MAX_QTY, firstAvailable?.available ?? MAX_QTY);
+  const [qty, setQty] = useState(() => (variants.length === 1 ? Math.max(1, Math.min(Math.trunc(initialQty), startCap)) : 1));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [code, setCode] = useState("");
