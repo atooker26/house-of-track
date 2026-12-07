@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:25:08.275Z",
+  "generatedAt": "2026-12-07T18:53:44.696Z",
   "source": "youtube:data-api-v3",
   "runId": null,
   "quotaUnits": 82,
@@ -55,8 +55,8 @@
       "url": "https://www.youtube.com/@benparkes",
       "description": "Athlete - Coach - Creator - 2:25 Marathon PB \n\nCreating videos to help you become the runner you want to be. \n\nBased in London, UK.",
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_mDy4ZoQqcj7DiO_-1z6j2Y6Nu_PvFESGAsJagEM5FdPg=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 378000,
-      "videoCount": 584,
+      "subscriberCount": 379000,
+      "videoCount": 585,
       "kind": "creative",
       "claimState": "unclaimed"
     },
@@ -70,7 +70,7 @@
       "description": "Alica Schmidt, Track&Field Athlete,\nInstagram: @alicasmd",
       "avatar": "https://yt3.ggpht.com/FRrLLgvSvPtlMsDZwLsA_OgsvuszwsBLTnsRXVgepmIyR0UcKhRvpIEctg4g7kDvxQs-OZqrrkc=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 309000,
-      "videoCount": 104,
+      "videoCount": 105,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -98,7 +98,7 @@
       "description": "Pro Distance Running Tips and Advice from 2:16 Marathoner (16th place at Boston Marathon), 2-time US Olympic Marathon Trials Qualifier and Mountain-Ultra-Trail runner Sage Canaday. Best running form tips and run technique videos on Youtube as well as nutrition for runners, marathon and half marathon training advice as well as trail running, strength training, long runs, 5k training, ultramarathons",
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkZOYCRFSvUO-YsygJG6GUFac3XAAJM12iHul63_YVTg=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 253000,
-      "videoCount": 1455,
+      "videoCount": 1456,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -112,7 +112,7 @@
       "description": "non elite runner who reviews shoes\n",
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3XwPwWSYZpWcrJ7xUZi4hj33WfMTkwsL4rDZL0C-MwQ=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 244000,
-      "videoCount": 3508,
+      "videoCount": 3509,
       "kind": "creative",
       "claimState": "unclaimed"
     },
@@ -181,8 +181,8 @@
       "url": "https://www.youtube.com/@benisrunning",
       "description": "Documenting my running journey- sharing videos on my training, the gear I use and race day vlogs.\nThank you for your support. \n\nInquiries: benfelton@benisrunning.com",
       "avatar": "https://yt3.ggpht.com/K-mVXkTijLVtW2pVByXP5FuW026wV6bVesxWI8AJfgABAYYpylZqRxp-sfyWEwSBbwMTgpYE=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 159000,
-      "videoCount": 717,
+      "subscriberCount": 160000,
+      "videoCount": 718,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -251,7 +251,7 @@
       "url": "https://www.youtube.com/@woah_max",
       "description": "",
       "avatar": "https://yt3.ggpht.com/XXJGUOqS8MJ9UBFNIWBVNv6nZ6QgUproa2h0tFOBfALbaBF2KGID5u8QHcqfbit8l3CW5t4rrg=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 73200,
+      "subscriberCount": 73300,
       "videoCount": 18,
       "kind": "athlete",
       "claimState": "unclaimed"
@@ -307,7 +307,7 @@
       "url": "https://www.youtube.com/channel/UCm3ERqka5Tzpzdki3RAmKiQ",
       "description": "Mile World Record Holder | 222\nWorld Champion & Olympic Medalist",
       "avatar": "https://yt3.ggpht.com/k0VaGSjJwQfANf-bwiWh386WDHqjgrZZ0kM91wVaJTFQJrC9FCUyQIlaB4AQdKmbfd6UYfIc0A=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 34000,
+      "subscriberCount": 34100,
       "videoCount": 155,
       "kind": "athlete",
       "claimState": "unclaimed"
@@ -399,6 +399,82 @@
   ],
   "items": [
     {
+      "id": "ackl-pJbiPQ",
+      "videoId": "ackl-pJbiPQ",
+      "title": "If I Was Your Running Coach, This Is What We’d Work On First",
+      "url": "https://www.youtube.com/watch?v=ackl-pJbiPQ",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-06T17:27:50.000Z",
+      "durationSeconds": 519,
+      "viewCount": 55863,
+      "kind": "video"
+    },
+    {
+      "id": "6kCVaRSElkk",
+      "videoId": "6kCVaRSElkk",
+      "title": "Winter arc, Eiskammer & quality time | Vlog Alica Schmidt",
+      "url": "https://www.youtube.com/watch?v=6kCVaRSElkk",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-06T17:01:04.000Z",
+      "durationSeconds": 1177,
+      "viewCount": 19788,
+      "kind": "video"
+    },
+    {
+      "id": "2q2Th6wsusk",
+      "videoId": "2q2Th6wsusk",
+      "title": "thanksgiving - norwegian singles method w6",
+      "url": "https://www.youtube.com/watch?v=2q2Th6wsusk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-06T16:43:17.000Z",
+      "durationSeconds": 2056,
+      "viewCount": 16171,
+      "kind": "video"
+    },
+    {
+      "id": "2xSvnDaEJcc",
+      "videoId": "2xSvnDaEJcc",
+      "title": "A Full Day of Training On Camp | Run and Bike Session + What I Eat!",
+      "url": "https://www.youtube.com/watch?v=2xSvnDaEJcc",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-06T16:00:10.000Z",
+      "durationSeconds": 876,
+      "viewCount": 19038,
+      "kind": "video"
+    },
+    {
       "id": "uZBMRIL_TuU",
       "videoId": "uZBMRIL_TuU",
       "title": "What I learned from doing a Backyard Ultra! First-timer tips #backyardultra #ultramarathon",
@@ -414,7 +490,7 @@
       "athlete": null,
       "publishedAt": "2026-12-04T21:32:43.000Z",
       "durationSeconds": 893,
-      "viewCount": 2778,
+      "viewCount": 5397,
       "kind": "video"
     },
     {
@@ -433,7 +509,7 @@
       "athlete": null,
       "publishedAt": "2026-12-04T15:00:02.000Z",
       "durationSeconds": 531,
-      "viewCount": 19295,
+      "viewCount": 27009,
       "kind": "video"
     },
     {
@@ -452,45 +528,7 @@
       "athlete": null,
       "publishedAt": "2026-12-03T19:00:14.000Z",
       "durationSeconds": 970,
-      "viewCount": 109265,
-      "kind": "video"
-    },
-    {
-      "id": "xzF1FTnW_nU",
-      "videoId": "xzF1FTnW_nU",
-      "title": "The BEST Running Shoe Of The Year...NOT EVEN CLOSE!",
-      "url": "https://www.youtube.com/watch?v=xzF1FTnW_nU",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-12-03T16:00:09.000Z",
-      "durationSeconds": 854,
-      "viewCount": 50923,
-      "kind": "video"
-    },
-    {
-      "id": "ARWNvJIxHko",
-      "videoId": "ARWNvJIxHko",
-      "title": "Saucony Endorphin Zenith",
-      "url": "https://www.youtube.com/watch?v=ARWNvJIxHko",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-12-02T14:00:05.000Z",
-      "durationSeconds": 732,
-      "viewCount": 45392,
+      "viewCount": 134200,
       "kind": "video"
     },
     {
@@ -509,26 +547,7 @@
       "athlete": null,
       "publishedAt": "2026-12-02T05:56:20.000Z",
       "durationSeconds": 585,
-      "viewCount": 9353,
-      "kind": "video"
-    },
-    {
-      "id": "jmwYwfWqfdQ",
-      "videoId": "jmwYwfWqfdQ",
-      "title": "I bought the new Adidas EVO SL 2 - here’s my 100% honest review!",
-      "url": "https://www.youtube.com/watch?v=jmwYwfWqfdQ",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-12-01T20:00:19.000Z",
-      "durationSeconds": 709,
-      "viewCount": 308210,
+      "viewCount": 10214,
       "kind": "video"
     },
     {
@@ -547,7 +566,7 @@
       "athlete": null,
       "publishedAt": "2026-11-30T13:30:38.000Z",
       "durationSeconds": 1140,
-      "viewCount": 261824,
+      "viewCount": 292043,
       "kind": "video"
     },
     {
@@ -566,7 +585,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:26:50.000Z",
       "durationSeconds": 1525,
-      "viewCount": 2236,
+      "viewCount": 2314,
       "kind": "video"
     },
     {
@@ -585,7 +604,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:00:24.000Z",
       "durationSeconds": 923,
-      "viewCount": 238286,
+      "viewCount": 246107,
       "kind": "video"
     },
     {
@@ -604,7 +623,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:24:39.000Z",
       "durationSeconds": 2017,
-      "viewCount": 102020,
+      "viewCount": 107898,
       "kind": "video"
     },
     {
@@ -623,7 +642,7 @@
       "athlete": null,
       "publishedAt": "2026-11-28T13:00:08.000Z",
       "durationSeconds": 1050,
-      "viewCount": 75804,
+      "viewCount": 79657,
       "kind": "video"
     },
     {
@@ -642,7 +661,7 @@
       "athlete": null,
       "publishedAt": "2026-11-25T18:13:36.000Z",
       "durationSeconds": 639,
-      "viewCount": 121397,
+      "viewCount": 124192,
       "kind": "video"
     },
     {
@@ -661,7 +680,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T21:05:05.000Z",
       "durationSeconds": 1207,
-      "viewCount": 38667,
+      "viewCount": 39431,
       "kind": "video"
     },
     {
@@ -680,7 +699,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T18:06:57.000Z",
       "durationSeconds": 1167,
-      "viewCount": 36588,
+      "viewCount": 36939,
       "kind": "video"
     },
     {
@@ -699,26 +718,7 @@
       "athlete": null,
       "publishedAt": "2026-11-17T18:16:33.000Z",
       "durationSeconds": 1903,
-      "viewCount": 305113,
-      "kind": "video"
-    },
-    {
-      "id": "Hk7zSN4ZvFM",
-      "videoId": "Hk7zSN4ZvFM",
-      "title": "Birthday trip to the mountains - Vlog Alica Schmidt",
-      "url": "https://www.youtube.com/watch?v=Hk7zSN4ZvFM",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-15T19:59:10.000Z",
-      "durationSeconds": 1452,
-      "viewCount": 77568,
+      "viewCount": 317118,
       "kind": "video"
     },
     {
@@ -737,7 +737,7 @@
       "athlete": null,
       "publishedAt": "2026-11-10T13:17:54.000Z",
       "durationSeconds": 844,
-      "viewCount": 35734,
+      "viewCount": 35833,
       "kind": "video"
     },
     {
@@ -756,7 +756,7 @@
       "athlete": null,
       "publishedAt": "2026-11-05T12:00:01.000Z",
       "durationSeconds": 801,
-      "viewCount": 9757,
+      "viewCount": 9818,
       "kind": "video"
     },
     {
@@ -775,7 +775,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T17:07:17.000Z",
       "durationSeconds": 1014,
-      "viewCount": 63184,
+      "viewCount": 63451,
       "kind": "video"
     },
     {
@@ -794,7 +794,7 @@
       "athlete": null,
       "publishedAt": "2026-10-09T20:29:01.000Z",
       "durationSeconds": 3032,
-      "viewCount": 196685,
+      "viewCount": 198693,
       "kind": "video"
     },
     {
@@ -813,7 +813,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T16:07:23.000Z",
       "durationSeconds": 7387,
-      "viewCount": 3507,
+      "viewCount": 3509,
       "kind": "video"
     },
     {
@@ -851,7 +851,7 @@
       "athlete": null,
       "publishedAt": "2026-03-06T16:10:58.000Z",
       "durationSeconds": 1168,
-      "viewCount": 20413,
+      "viewCount": 20455,
       "kind": "video"
     },
     {
@@ -870,7 +870,7 @@
       "athlete": null,
       "publishedAt": "2026-02-22T15:08:07.000Z",
       "durationSeconds": 875,
-      "viewCount": 126362,
+      "viewCount": 126583,
       "kind": "video"
     },
     {
@@ -889,7 +889,83 @@
       "athlete": null,
       "publishedAt": "2025-10-17T13:00:55.000Z",
       "durationSeconds": 1110,
-      "viewCount": 732173,
+      "viewCount": 734558,
+      "kind": "video"
+    },
+    {
+      "id": "jmwYwfWqfdQ",
+      "videoId": "jmwYwfWqfdQ",
+      "title": "I bought the new Adidas EVO SL 2 - here’s my 100% honest review!",
+      "url": "https://www.youtube.com/watch?v=jmwYwfWqfdQ",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-01T20:00:19.000Z",
+      "durationSeconds": 709,
+      "viewCount": 339939,
+      "kind": "video"
+    },
+    {
+      "id": "Hk7zSN4ZvFM",
+      "videoId": "Hk7zSN4ZvFM",
+      "title": "Birthday trip to the mountains - Vlog Alica Schmidt",
+      "url": "https://www.youtube.com/watch?v=Hk7zSN4ZvFM",
+      "discipline": "Trail",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-15T19:59:10.000Z",
+      "durationSeconds": 1452,
+      "viewCount": 80669,
+      "kind": "video"
+    },
+    {
+      "id": "ARWNvJIxHko",
+      "videoId": "ARWNvJIxHko",
+      "title": "Saucony Endorphin Zenith",
+      "url": "https://www.youtube.com/watch?v=ARWNvJIxHko",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-02T14:00:05.000Z",
+      "durationSeconds": 732,
+      "viewCount": 48533,
+      "kind": "video"
+    },
+    {
+      "id": "xzF1FTnW_nU",
+      "videoId": "xzF1FTnW_nU",
+      "title": "The BEST Running Shoe Of The Year...NOT EVEN CLOSE!",
+      "url": "https://www.youtube.com/watch?v=xzF1FTnW_nU",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-03T16:00:09.000Z",
+      "durationSeconds": 854,
+      "viewCount": 69562,
       "kind": "video"
     },
     {
@@ -908,7 +984,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T09:18:23.000Z",
       "durationSeconds": 597,
-      "viewCount": 5218,
+      "viewCount": 5330,
       "kind": "video"
     },
     {
@@ -927,7 +1003,7 @@
       "athlete": null,
       "publishedAt": "2026-11-26T14:23:10.000Z",
       "durationSeconds": 935,
-      "viewCount": 38987,
+      "viewCount": 39740,
       "kind": "video"
     },
     {
@@ -946,45 +1022,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T19:30:00.000Z",
       "durationSeconds": 925,
-      "viewCount": 116326,
-      "kind": "video"
-    },
-    {
-      "id": "yILcPB5wIHw",
-      "videoId": "yILcPB5wIHw",
-      "title": "First Workout In The Adidas Pro 5 Was Very Promising! (Could be a new top dog)",
-      "url": "https://www.youtube.com/watch?v=yILcPB5wIHw",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-29T16:00:08.000Z",
-      "durationSeconds": 1098,
-      "viewCount": 38792,
-      "kind": "video"
-    },
-    {
-      "id": "0ZHKtlHg3Es",
-      "videoId": "0ZHKtlHg3Es",
-      "title": "New Balance Rebel Run v6",
-      "url": "https://www.youtube.com/watch?v=0ZHKtlHg3Es",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-12-01T14:00:27.000Z",
-      "durationSeconds": 881,
-      "viewCount": 75639,
+      "viewCount": 117785,
       "kind": "video"
     },
     {
@@ -1003,26 +1041,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T17:19:35.000Z",
       "durationSeconds": 773,
-      "viewCount": 12317,
-      "kind": "video"
-    },
-    {
-      "id": "IG1k2L7AWo4",
-      "videoId": "IG1k2L7AWo4",
-      "title": "The 12 Best Things I’ve Bought This Year to Improve My Running!",
-      "url": "https://www.youtube.com/watch?v=IG1k2L7AWo4",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-29T19:11:04.000Z",
-      "durationSeconds": 831,
-      "viewCount": 154723,
+      "viewCount": 12518,
       "kind": "video"
     },
     {
@@ -1041,7 +1060,7 @@
       "athlete": null,
       "publishedAt": "2026-11-07T13:58:01.000Z",
       "durationSeconds": 1686,
-      "viewCount": 578422,
+      "viewCount": 588872,
       "kind": "video"
     },
     {
@@ -1060,7 +1079,7 @@
       "athlete": null,
       "publishedAt": "2026-11-16T01:27:37.000Z",
       "durationSeconds": 1143,
-      "viewCount": 2720,
+      "viewCount": 2727,
       "kind": "video"
     },
     {
@@ -1079,7 +1098,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T19:00:02.000Z",
       "durationSeconds": 1837,
-      "viewCount": 246889,
+      "viewCount": 249306,
       "kind": "video"
     },
     {
@@ -1098,7 +1117,7 @@
       "athlete": null,
       "publishedAt": "2026-11-13T01:01:04.000Z",
       "durationSeconds": 1466,
-      "viewCount": 95359,
+      "viewCount": 95802,
       "kind": "video"
     },
     {
@@ -1117,7 +1136,7 @@
       "athlete": null,
       "publishedAt": "2026-11-14T21:30:10.000Z",
       "durationSeconds": 513,
-      "viewCount": 24875,
+      "viewCount": 25013,
       "kind": "video"
     },
     {
@@ -1136,7 +1155,7 @@
       "athlete": null,
       "publishedAt": "2026-10-05T20:00:24.000Z",
       "durationSeconds": 975,
-      "viewCount": 27535,
+      "viewCount": 27618,
       "kind": "video"
     },
     {
@@ -1155,7 +1174,7 @@
       "athlete": null,
       "publishedAt": "2026-10-13T22:39:29.000Z",
       "durationSeconds": 1723,
-      "viewCount": 541870,
+      "viewCount": 548648,
       "kind": "video"
     },
     {
@@ -1174,7 +1193,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T20:08:03.000Z",
       "durationSeconds": 1425,
-      "viewCount": 67305,
+      "viewCount": 67480,
       "kind": "video"
     },
     {
@@ -1193,26 +1212,7 @@
       "athlete": null,
       "publishedAt": "2026-10-26T19:53:20.000Z",
       "durationSeconds": 3650,
-      "viewCount": 109966,
-      "kind": "video"
-    },
-    {
-      "id": "96AS2TTbvlk",
-      "videoId": "96AS2TTbvlk",
-      "title": "Back to training, shoot day & tv show | Vlog Alica Schmidt",
-      "url": "https://www.youtube.com/watch?v=96AS2TTbvlk",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-08T14:05:02.000Z",
-      "durationSeconds": 1314,
-      "viewCount": 44658,
+      "viewCount": 110999,
       "kind": "video"
     },
     {
@@ -1231,7 +1231,7 @@
       "athlete": null,
       "publishedAt": "2026-10-28T00:06:40.000Z",
       "durationSeconds": 818,
-      "viewCount": 21673,
+      "viewCount": 21705,
       "kind": "video"
     },
     {
@@ -1250,7 +1250,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T00:05:49.000Z",
       "durationSeconds": 734,
-      "viewCount": 12342,
+      "viewCount": 12369,
       "kind": "video"
     },
     {
@@ -1269,7 +1269,7 @@
       "athlete": null,
       "publishedAt": "2026-10-03T15:31:22.000Z",
       "durationSeconds": 923,
-      "viewCount": 73777,
+      "viewCount": 73843,
       "kind": "video"
     },
     {
@@ -1288,7 +1288,7 @@
       "athlete": null,
       "publishedAt": "2026-05-29T15:42:53.000Z",
       "durationSeconds": 903,
-      "viewCount": 23001,
+      "viewCount": 23070,
       "kind": "video"
     },
     {
@@ -1307,7 +1307,7 @@
       "athlete": null,
       "publishedAt": "2026-06-22T04:27:00.000Z",
       "durationSeconds": 22221,
-      "viewCount": 11060,
+      "viewCount": 11068,
       "kind": "video"
     },
     {
@@ -1345,7 +1345,7 @@
       "athlete": null,
       "publishedAt": "2025-09-19T15:05:04.000Z",
       "durationSeconds": 1303,
-      "viewCount": 47823,
+      "viewCount": 47868,
       "kind": "video"
     },
     {
@@ -1364,7 +1364,7 @@
       "athlete": null,
       "publishedAt": "2025-10-23T20:43:51.000Z",
       "durationSeconds": 1208,
-      "viewCount": 124956,
+      "viewCount": 125208,
       "kind": "video"
     },
     {
@@ -1383,7 +1383,83 @@
       "athlete": null,
       "publishedAt": "2025-08-08T21:00:29.000Z",
       "durationSeconds": 1244,
-      "viewCount": 336662,
+      "viewCount": 337922,
+      "kind": "video"
+    },
+    {
+      "id": "IG1k2L7AWo4",
+      "videoId": "IG1k2L7AWo4",
+      "title": "The 12 Best Things I’ve Bought This Year to Improve My Running!",
+      "url": "https://www.youtube.com/watch?v=IG1k2L7AWo4",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-29T19:11:04.000Z",
+      "durationSeconds": 831,
+      "viewCount": 177213,
+      "kind": "video"
+    },
+    {
+      "id": "96AS2TTbvlk",
+      "videoId": "96AS2TTbvlk",
+      "title": "Back to training, shoot day & tv show | Vlog Alica Schmidt",
+      "url": "https://www.youtube.com/watch?v=96AS2TTbvlk",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-08T14:05:02.000Z",
+      "durationSeconds": 1314,
+      "viewCount": 45075,
+      "kind": "video"
+    },
+    {
+      "id": "0ZHKtlHg3Es",
+      "videoId": "0ZHKtlHg3Es",
+      "title": "New Balance Rebel Run v6",
+      "url": "https://www.youtube.com/watch?v=0ZHKtlHg3Es",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-01T14:00:27.000Z",
+      "durationSeconds": 881,
+      "viewCount": 81052,
+      "kind": "video"
+    },
+    {
+      "id": "yILcPB5wIHw",
+      "videoId": "yILcPB5wIHw",
+      "title": "First Workout In The Adidas Pro 5 Was Very Promising! (Could be a new top dog)",
+      "url": "https://www.youtube.com/watch?v=yILcPB5wIHw",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-29T16:00:08.000Z",
+      "durationSeconds": 1098,
+      "viewCount": 39646,
       "kind": "video"
     },
     {
@@ -1402,7 +1478,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T16:27:51.000Z",
       "durationSeconds": 671,
-      "viewCount": 9842,
+      "viewCount": 9881,
       "kind": "video"
     },
     {
@@ -1421,7 +1497,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T14:00:29.000Z",
       "durationSeconds": 952,
-      "viewCount": 52988,
+      "viewCount": 53705,
       "kind": "video"
     },
     {
@@ -1440,45 +1516,7 @@
       "athlete": null,
       "publishedAt": "2026-11-21T20:00:37.000Z",
       "durationSeconds": 804,
-      "viewCount": 121155,
-      "kind": "video"
-    },
-    {
-      "id": "wB-DmOIc2hM",
-      "videoId": "wB-DmOIc2hM",
-      "title": "Aiming For The Podium In My Next Marathon... 148 Days To Make It Happen.",
-      "url": "https://www.youtube.com/watch?v=wB-DmOIc2hM",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-22T16:00:30.000Z",
-      "durationSeconds": 1195,
-      "viewCount": 57910,
-      "kind": "video"
-    },
-    {
-      "id": "oDI5VJj3pXg",
-      "videoId": "oDI5VJj3pXg",
-      "title": "turkey trot - nsm w5",
-      "url": "https://www.youtube.com/watch?v=oDI5VJj3pXg",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-27T21:17:40.000Z",
-      "durationSeconds": 1374,
-      "viewCount": 31318,
+      "viewCount": 121806,
       "kind": "video"
     },
     {
@@ -1497,26 +1535,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T04:50:41.000Z",
       "durationSeconds": 803,
-      "viewCount": 33860,
-      "kind": "video"
-    },
-    {
-      "id": "Rkpap4We3TM",
-      "videoId": "Rkpap4We3TM",
-      "title": "I Spent $18,000 on Running Shoes in 2026, These Are The Very Best!",
-      "url": "https://www.youtube.com/watch?v=Rkpap4We3TM",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-27T06:00:03.000Z",
-      "durationSeconds": 1979,
-      "viewCount": 294215,
+      "viewCount": 33892,
       "kind": "video"
     },
     {
@@ -1535,7 +1554,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T13:00:33.000Z",
       "durationSeconds": 1313,
-      "viewCount": 103508,
+      "viewCount": 103858,
       "kind": "video"
     },
     {
@@ -1554,7 +1573,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T16:01:17.000Z",
       "durationSeconds": 383,
-      "viewCount": 7236,
+      "viewCount": 7244,
       "kind": "video"
     },
     {
@@ -1573,7 +1592,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T18:00:07.000Z",
       "durationSeconds": 2122,
-      "viewCount": 349682,
+      "viewCount": 350817,
       "kind": "video"
     },
     {
@@ -1592,7 +1611,7 @@
       "athlete": null,
       "publishedAt": "2026-10-31T20:00:32.000Z",
       "durationSeconds": 1867,
-      "viewCount": 131627,
+      "viewCount": 131855,
       "kind": "video"
     },
     {
@@ -1611,7 +1630,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T22:00:13.000Z",
       "durationSeconds": 345,
-      "viewCount": 94040,
+      "viewCount": 94256,
       "kind": "video"
     },
     {
@@ -1630,7 +1649,7 @@
       "athlete": null,
       "publishedAt": "2026-09-10T18:45:06.000Z",
       "durationSeconds": 633,
-      "viewCount": 46557,
+      "viewCount": 46584,
       "kind": "video"
     },
     {
@@ -1649,7 +1668,7 @@
       "athlete": null,
       "publishedAt": "2026-10-10T07:44:26.000Z",
       "durationSeconds": 2054,
-      "viewCount": 38478,
+      "viewCount": 38590,
       "kind": "video"
     },
     {
@@ -1668,7 +1687,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T16:36:15.000Z",
       "durationSeconds": 1521,
-      "viewCount": 343536,
+      "viewCount": 346273,
       "kind": "video"
     },
     {
@@ -1687,26 +1706,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T02:46:42.000Z",
       "durationSeconds": 1622,
-      "viewCount": 277878,
-      "kind": "video"
-    },
-    {
-      "id": "05m1yTH_OjY",
-      "videoId": "05m1yTH_OjY",
-      "title": "Italy with my bestie 👯🌞🌊 - Vlog Alica Schmidt",
-      "url": "https://www.youtube.com/watch?v=05m1yTH_OjY",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-27T16:26:49.000Z",
-      "durationSeconds": 1590,
-      "viewCount": 69020,
+      "viewCount": 280528,
       "kind": "video"
     },
     {
@@ -1725,7 +1725,7 @@
       "athlete": null,
       "publishedAt": "2026-09-14T17:01:16.000Z",
       "durationSeconds": 894,
-      "viewCount": 24094,
+      "viewCount": 24115,
       "kind": "video"
     },
     {
@@ -1744,7 +1744,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T02:05:20.000Z",
       "durationSeconds": 670,
-      "viewCount": 11894,
+      "viewCount": 11909,
       "kind": "video"
     },
     {
@@ -1763,7 +1763,7 @@
       "athlete": null,
       "publishedAt": "2026-09-26T18:27:47.000Z",
       "durationSeconds": 633,
-      "viewCount": 59479,
+      "viewCount": 59519,
       "kind": "video"
     },
     {
@@ -1782,7 +1782,7 @@
       "athlete": null,
       "publishedAt": "2026-01-23T19:01:28.000Z",
       "durationSeconds": 735,
-      "viewCount": 60902,
+      "viewCount": 60971,
       "kind": "video"
     },
     {
@@ -1820,7 +1820,7 @@
       "athlete": null,
       "publishedAt": "2026-04-12T14:00:12.000Z",
       "durationSeconds": 3460,
-      "viewCount": 47,
+      "viewCount": 48,
       "kind": "video"
     },
     {
@@ -1839,7 +1839,7 @@
       "athlete": null,
       "publishedAt": "2025-06-28T00:42:42.000Z",
       "durationSeconds": 426,
-      "viewCount": 29101,
+      "viewCount": 29111,
       "kind": "video"
     },
     {
@@ -1858,7 +1858,83 @@
       "athlete": null,
       "publishedAt": "2025-09-03T17:13:31.000Z",
       "durationSeconds": 934,
-      "viewCount": 265725,
+      "viewCount": 266210,
+      "kind": "video"
+    },
+    {
+      "id": "Rkpap4We3TM",
+      "videoId": "Rkpap4We3TM",
+      "title": "I Spent $18,000 on Running Shoes in 2026, These Are The Very Best!",
+      "url": "https://www.youtube.com/watch?v=Rkpap4We3TM",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-27T06:00:03.000Z",
+      "durationSeconds": 1979,
+      "viewCount": 307757,
+      "kind": "video"
+    },
+    {
+      "id": "05m1yTH_OjY",
+      "videoId": "05m1yTH_OjY",
+      "title": "Italy with my bestie 👯🌞🌊 - Vlog Alica Schmidt",
+      "url": "https://www.youtube.com/watch?v=05m1yTH_OjY",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-27T16:26:49.000Z",
+      "durationSeconds": 1590,
+      "viewCount": 69273,
+      "kind": "video"
+    },
+    {
+      "id": "oDI5VJj3pXg",
+      "videoId": "oDI5VJj3pXg",
+      "title": "turkey trot - nsm w5",
+      "url": "https://www.youtube.com/watch?v=oDI5VJj3pXg",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-27T21:17:40.000Z",
+      "durationSeconds": 1374,
+      "viewCount": 31846,
+      "kind": "video"
+    },
+    {
+      "id": "wB-DmOIc2hM",
+      "videoId": "wB-DmOIc2hM",
+      "title": "Aiming For The Podium In My Next Marathon... 148 Days To Make It Happen.",
+      "url": "https://www.youtube.com/watch?v=wB-DmOIc2hM",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-22T16:00:30.000Z",
+      "durationSeconds": 1195,
+      "viewCount": 58550,
       "kind": "video"
     },
     {
@@ -1877,7 +1953,7 @@
       "athlete": null,
       "publishedAt": "2026-11-06T06:24:56.000Z",
       "durationSeconds": 397,
-      "viewCount": 3293,
+      "viewCount": 3299,
       "kind": "video"
     },
     {
@@ -1896,45 +1972,7 @@
       "athlete": null,
       "publishedAt": "2026-11-02T01:00:06.000Z",
       "durationSeconds": 1644,
-      "viewCount": 39258,
-      "kind": "video"
-    },
-    {
-      "id": "ExXgILWl3Ic",
-      "videoId": "ExXgILWl3Ic",
-      "title": "I'm Finally Starting To Feel Like A Runner Again...",
-      "url": "https://www.youtube.com/watch?v=ExXgILWl3Ic",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-15T16:00:20.000Z",
-      "durationSeconds": 1205,
-      "viewCount": 48485,
-      "kind": "video"
-    },
-    {
-      "id": "HH7j1xNSGjI",
-      "videoId": "HH7j1xNSGjI",
-      "title": "adidas Hyperboost Run",
-      "url": "https://www.youtube.com/watch?v=HH7j1xNSGjI",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-25T12:56:55.000Z",
-      "durationSeconds": 890,
-      "viewCount": 56630,
+      "viewCount": 39510,
       "kind": "video"
     },
     {
@@ -1953,26 +1991,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T06:59:46.000Z",
       "durationSeconds": 662,
-      "viewCount": 21309,
-      "kind": "video"
-    },
-    {
-      "id": "dQAmBoKppbg",
-      "videoId": "dQAmBoKppbg",
-      "title": "Everything I Bought To Make Winter Running BETTER! (lots of tips too!)",
-      "url": "https://www.youtube.com/watch?v=dQAmBoKppbg",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-19T17:00:26.000Z",
-      "durationSeconds": 724,
-      "viewCount": 139568,
+      "viewCount": 21321,
       "kind": "video"
     },
     {
@@ -1991,7 +2010,7 @@
       "athlete": null,
       "publishedAt": "2026-10-23T13:00:06.000Z",
       "durationSeconds": 1579,
-      "viewCount": 197887,
+      "viewCount": 198943,
       "kind": "video"
     },
     {
@@ -2010,7 +2029,7 @@
       "athlete": null,
       "publishedAt": "2026-10-04T20:14:18.000Z",
       "durationSeconds": 605,
-      "viewCount": 6245,
+      "viewCount": 6247,
       "kind": "video"
     },
     {
@@ -2029,7 +2048,7 @@
       "athlete": null,
       "publishedAt": "2026-10-31T17:00:13.000Z",
       "durationSeconds": 659,
-      "viewCount": 186116,
+      "viewCount": 186204,
       "kind": "video"
     },
     {
@@ -2048,7 +2067,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T00:54:43.000Z",
       "durationSeconds": 1886,
-      "viewCount": 257094,
+      "viewCount": 257404,
       "kind": "video"
     },
     {
@@ -2067,7 +2086,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T20:45:11.000Z",
       "durationSeconds": 747,
-      "viewCount": 87847,
+      "viewCount": 88018,
       "kind": "video"
     },
     {
@@ -2086,7 +2105,7 @@
       "athlete": null,
       "publishedAt": "2026-09-02T19:45:06.000Z",
       "durationSeconds": 756,
-      "viewCount": 41955,
+      "viewCount": 42035,
       "kind": "video"
     },
     {
@@ -2105,7 +2124,7 @@
       "athlete": null,
       "publishedAt": "2026-10-07T05:36:13.000Z",
       "durationSeconds": 1454,
-      "viewCount": 36916,
+      "viewCount": 37035,
       "kind": "video"
     },
     {
@@ -2124,7 +2143,7 @@
       "athlete": null,
       "publishedAt": "2026-10-06T12:00:47.000Z",
       "durationSeconds": 1954,
-      "viewCount": 73510,
+      "viewCount": 73684,
       "kind": "video"
     },
     {
@@ -2143,26 +2162,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T19:14:55.000Z",
       "durationSeconds": 3717,
-      "viewCount": 153829,
-      "kind": "video"
-    },
-    {
-      "id": "HOxSA35URGw",
-      "videoId": "HOxSA35URGw",
-      "title": "Travel Vlog: Marrakesch, Kampagne Shooting, Fashion Show & Community Event",
-      "url": "https://www.youtube.com/watch?v=HOxSA35URGw",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-13T17:41:18.000Z",
-      "durationSeconds": 1702,
-      "viewCount": 44966,
+      "viewCount": 154442,
       "kind": "video"
     },
     {
@@ -2181,7 +2181,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T21:06:57.000Z",
       "durationSeconds": 950,
-      "viewCount": 10827,
+      "viewCount": 10838,
       "kind": "video"
     },
     {
@@ -2200,7 +2200,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T03:03:04.000Z",
       "durationSeconds": 1100,
-      "viewCount": 15552,
+      "viewCount": 15590,
       "kind": "video"
     },
     {
@@ -2219,7 +2219,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T17:28:18.000Z",
       "durationSeconds": 1124,
-      "viewCount": 91829,
+      "viewCount": 91915,
       "kind": "video"
     },
     {
@@ -2238,7 +2238,7 @@
       "athlete": null,
       "publishedAt": "2025-10-07T23:55:07.000Z",
       "durationSeconds": 773,
-      "viewCount": 14836,
+      "viewCount": 14852,
       "kind": "video"
     },
     {
@@ -2257,7 +2257,7 @@
       "athlete": null,
       "publishedAt": "2025-07-20T18:01:32.000Z",
       "durationSeconds": 9354,
-      "viewCount": 27617,
+      "viewCount": 27619,
       "kind": "video"
     },
     {
@@ -2295,7 +2295,7 @@
       "athlete": null,
       "publishedAt": "2025-02-26T15:14:48.000Z",
       "durationSeconds": 517,
-      "viewCount": 18788,
+      "viewCount": 18799,
       "kind": "video"
     },
     {
@@ -2314,7 +2314,83 @@
       "athlete": null,
       "publishedAt": "2025-06-13T16:41:11.000Z",
       "durationSeconds": 860,
-      "viewCount": 120825,
+      "viewCount": 120924,
+      "kind": "video"
+    },
+    {
+      "id": "dQAmBoKppbg",
+      "videoId": "dQAmBoKppbg",
+      "title": "Everything I Bought To Make Winter Running BETTER! (lots of tips too!)",
+      "url": "https://www.youtube.com/watch?v=dQAmBoKppbg",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-19T17:00:26.000Z",
+      "durationSeconds": 724,
+      "viewCount": 142483,
+      "kind": "video"
+    },
+    {
+      "id": "HOxSA35URGw",
+      "videoId": "HOxSA35URGw",
+      "title": "Travel Vlog: Marrakesch, Kampagne Shooting, Fashion Show & Community Event",
+      "url": "https://www.youtube.com/watch?v=HOxSA35URGw",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-13T17:41:18.000Z",
+      "durationSeconds": 1702,
+      "viewCount": 45118,
+      "kind": "video"
+    },
+    {
+      "id": "HH7j1xNSGjI",
+      "videoId": "HH7j1xNSGjI",
+      "title": "adidas Hyperboost Run",
+      "url": "https://www.youtube.com/watch?v=HH7j1xNSGjI",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-25T12:56:55.000Z",
+      "durationSeconds": 890,
+      "viewCount": 58270,
+      "kind": "video"
+    },
+    {
+      "id": "ExXgILWl3Ic",
+      "videoId": "ExXgILWl3Ic",
+      "title": "I'm Finally Starting To Feel Like A Runner Again...",
+      "url": "https://www.youtube.com/watch?v=ExXgILWl3Ic",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-15T16:00:20.000Z",
+      "durationSeconds": 1205,
+      "viewCount": 48657,
       "kind": "video"
     },
     {
@@ -2333,7 +2409,7 @@
       "athlete": null,
       "publishedAt": "2026-11-03T21:34:03.000Z",
       "durationSeconds": 694,
-      "viewCount": 15744,
+      "viewCount": 15766,
       "kind": "video"
     },
     {
@@ -2352,45 +2428,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T16:00:10.000Z",
       "durationSeconds": 1810,
-      "viewCount": 33758,
-      "kind": "video"
-    },
-    {
-      "id": "CXzPJ8CP_hk",
-      "videoId": "CXzPJ8CP_hk",
-      "title": "The Most UNFIT I've Been In Years | Comeback After Double Stress Fracture!",
-      "url": "https://www.youtube.com/watch?v=CXzPJ8CP_hk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-08T16:00:04.000Z",
-      "durationSeconds": 1196,
-      "viewCount": 70837,
-      "kind": "video"
-    },
-    {
-      "id": "oJGAMqhy4Y8",
-      "videoId": "oJGAMqhy4Y8",
-      "title": "leveling up - norwegian singles method week 4",
-      "url": "https://www.youtube.com/watch?v=oJGAMqhy4Y8",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-23T12:00:34.000Z",
-      "durationSeconds": 1357,
-      "viewCount": 28416,
+      "viewCount": 33840,
       "kind": "video"
     },
     {
@@ -2409,26 +2447,7 @@
       "athlete": null,
       "publishedAt": "2026-08-27T02:11:28.000Z",
       "durationSeconds": 1191,
-      "viewCount": 46798,
-      "kind": "video"
-    },
-    {
-      "id": "LIfR116q9A0",
-      "videoId": "LIfR116q9A0",
-      "title": "It's TOUGH, but this will make you run a Sub 3 Marathon",
-      "url": "https://www.youtube.com/watch?v=LIfR116q9A0",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-15T17:00:04.000Z",
-      "durationSeconds": 924,
-      "viewCount": 184205,
+      "viewCount": 46869,
       "kind": "video"
     },
     {
@@ -2447,7 +2466,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T21:39:04.000Z",
       "durationSeconds": 1161,
-      "viewCount": 5414,
+      "viewCount": 5415,
       "kind": "video"
     },
     {
@@ -2466,7 +2485,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T19:00:20.000Z",
       "durationSeconds": 1930,
-      "viewCount": 153336,
+      "viewCount": 153480,
       "kind": "video"
     },
     {
@@ -2485,7 +2504,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T00:30:08.000Z",
       "durationSeconds": 2204,
-      "viewCount": 117819,
+      "viewCount": 117886,
       "kind": "video"
     },
     {
@@ -2504,7 +2523,7 @@
       "athlete": null,
       "publishedAt": "2026-09-25T22:30:06.000Z",
       "durationSeconds": 309,
-      "viewCount": 872337,
+      "viewCount": 878468,
       "kind": "video"
     },
     {
@@ -2523,7 +2542,7 @@
       "athlete": null,
       "publishedAt": "2026-08-26T17:00:06.000Z",
       "durationSeconds": 1055,
-      "viewCount": 44565,
+      "viewCount": 44607,
       "kind": "video"
     },
     {
@@ -2542,7 +2561,7 @@
       "athlete": null,
       "publishedAt": "2026-09-30T07:08:32.000Z",
       "durationSeconds": 979,
-      "viewCount": 32614,
+      "viewCount": 32752,
       "kind": "video"
     },
     {
@@ -2561,7 +2580,7 @@
       "athlete": null,
       "publishedAt": "2026-09-16T16:53:34.000Z",
       "durationSeconds": 1396,
-      "viewCount": 46295,
+      "viewCount": 46355,
       "kind": "video"
     },
     {
@@ -2580,26 +2599,7 @@
       "athlete": null,
       "publishedAt": "2026-07-28T16:01:07.000Z",
       "durationSeconds": 364,
-      "viewCount": 22830,
-      "kind": "video"
-    },
-    {
-      "id": "Ci-gnX7Zy08",
-      "videoId": "Ci-gnX7Zy08",
-      "title": "Girls (training) trip to Mallorca | Vlog Alica Schmidt",
-      "url": "https://www.youtube.com/watch?v=Ci-gnX7Zy08",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-01T12:54:41.000Z",
-      "durationSeconds": 940,
-      "viewCount": 79489,
+      "viewCount": 23356,
       "kind": "video"
     },
     {
@@ -2618,7 +2618,7 @@
       "athlete": null,
       "publishedAt": "2026-07-25T19:57:10.000Z",
       "durationSeconds": 957,
-      "viewCount": 12397,
+      "viewCount": 12408,
       "kind": "video"
     },
     {
@@ -2637,7 +2637,7 @@
       "athlete": null,
       "publishedAt": "2026-08-21T21:59:57.000Z",
       "durationSeconds": 583,
-      "viewCount": 8870,
+      "viewCount": 8877,
       "kind": "video"
     },
     {
@@ -2656,7 +2656,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T16:44:30.000Z",
       "durationSeconds": 1110,
-      "viewCount": 66588,
+      "viewCount": 66635,
       "kind": "video"
     },
     {
@@ -2675,7 +2675,7 @@
       "athlete": null,
       "publishedAt": "2025-09-05T21:51:40.000Z",
       "durationSeconds": 519,
-      "viewCount": 27834,
+      "viewCount": 27864,
       "kind": "video"
     },
     {
@@ -2694,7 +2694,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:35:39.000Z",
       "durationSeconds": 348,
-      "viewCount": 1478,
+      "viewCount": 1481,
       "kind": "video"
     },
     {
@@ -2732,7 +2732,83 @@
       "athlete": null,
       "publishedAt": "2025-04-21T16:39:16.000Z",
       "durationSeconds": 947,
-      "viewCount": 310141,
+      "viewCount": 310783,
+      "kind": "video"
+    },
+    {
+      "id": "LIfR116q9A0",
+      "videoId": "LIfR116q9A0",
+      "title": "It's TOUGH, but this will make you run a Sub 3 Marathon",
+      "url": "https://www.youtube.com/watch?v=LIfR116q9A0",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-15T17:00:04.000Z",
+      "durationSeconds": 924,
+      "viewCount": 187647,
+      "kind": "video"
+    },
+    {
+      "id": "Ci-gnX7Zy08",
+      "videoId": "Ci-gnX7Zy08",
+      "title": "Girls (training) trip to Mallorca | Vlog Alica Schmidt",
+      "url": "https://www.youtube.com/watch?v=Ci-gnX7Zy08",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-01T12:54:41.000Z",
+      "durationSeconds": 940,
+      "viewCount": 79707,
+      "kind": "video"
+    },
+    {
+      "id": "oJGAMqhy4Y8",
+      "videoId": "oJGAMqhy4Y8",
+      "title": "leveling up - norwegian singles method week 4",
+      "url": "https://www.youtube.com/watch?v=oJGAMqhy4Y8",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-23T12:00:34.000Z",
+      "durationSeconds": 1357,
+      "viewCount": 28867,
+      "kind": "video"
+    },
+    {
+      "id": "CXzPJ8CP_hk",
+      "videoId": "CXzPJ8CP_hk",
+      "title": "The Most UNFIT I've Been In Years | Comeback After Double Stress Fracture!",
+      "url": "https://www.youtube.com/watch?v=CXzPJ8CP_hk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-08T16:00:04.000Z",
+      "durationSeconds": 1196,
+      "viewCount": 71022,
       "kind": "video"
     },
     {
@@ -2751,7 +2827,7 @@
       "athlete": null,
       "publishedAt": "2026-10-23T08:29:07.000Z",
       "durationSeconds": 744,
-      "viewCount": 10060,
+      "viewCount": 10072,
       "kind": "video"
     },
     {
@@ -2770,45 +2846,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T18:00:28.000Z",
       "durationSeconds": 1876,
-      "viewCount": 44645,
-      "kind": "video"
-    },
-    {
-      "id": "joUMppv4WUk",
-      "videoId": "joUMppv4WUk",
-      "title": "Why Your Lactate Threshold Is Holding You Back (And How To Fix It)",
-      "url": "https://www.youtube.com/watch?v=joUMppv4WUk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-01T16:00:04.000Z",
-      "durationSeconds": 909,
-      "viewCount": 72524,
-      "kind": "video"
-    },
-    {
-      "id": "gmTCHeDnsKk",
-      "videoId": "gmTCHeDnsKk",
-      "title": "ASICS Metasleek",
-      "url": "https://www.youtube.com/watch?v=gmTCHeDnsKk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-20T16:04:26.000Z",
-      "durationSeconds": 802,
-      "viewCount": 108441,
+      "viewCount": 44717,
       "kind": "video"
     },
     {
@@ -2827,26 +2865,7 @@
       "athlete": null,
       "publishedAt": "2026-08-20T03:19:14.000Z",
       "durationSeconds": 1245,
-      "viewCount": 27048,
-      "kind": "video"
-    },
-    {
-      "id": "vTCWl9a7VSg",
-      "videoId": "vTCWl9a7VSg",
-      "title": "The Top 6 WORST running shoes of 2026 (& what to get instead)",
-      "url": "https://www.youtube.com/watch?v=vTCWl9a7VSg",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-12T17:00:07.000Z",
-      "durationSeconds": 605,
-      "viewCount": 903705,
+      "viewCount": 27130,
       "kind": "video"
     },
     {
@@ -2865,7 +2884,7 @@
       "athlete": null,
       "publishedAt": "2026-09-20T18:21:24.000Z",
       "durationSeconds": 948,
-      "viewCount": 6965,
+      "viewCount": 6968,
       "kind": "video"
     },
     {
@@ -2884,7 +2903,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T18:00:21.000Z",
       "durationSeconds": 532,
-      "viewCount": 200650,
+      "viewCount": 200734,
       "kind": "video"
     },
     {
@@ -2903,7 +2922,7 @@
       "athlete": null,
       "publishedAt": "2026-09-17T01:30:25.000Z",
       "durationSeconds": 2018,
-      "viewCount": 103472,
+      "viewCount": 103553,
       "kind": "video"
     },
     {
@@ -2922,7 +2941,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T21:45:06.000Z",
       "durationSeconds": 739,
-      "viewCount": 115670,
+      "viewCount": 115845,
       "kind": "video"
     },
     {
@@ -2941,7 +2960,7 @@
       "athlete": null,
       "publishedAt": "2026-08-18T17:00:06.000Z",
       "durationSeconds": 498,
-      "viewCount": 35070,
+      "viewCount": 35099,
       "kind": "video"
     },
     {
@@ -2960,7 +2979,7 @@
       "athlete": null,
       "publishedAt": "2026-09-22T16:29:33.000Z",
       "durationSeconds": 706,
-      "viewCount": 30878,
+      "viewCount": 30954,
       "kind": "video"
     },
     {
@@ -2979,7 +2998,7 @@
       "athlete": null,
       "publishedAt": "2026-09-11T13:00:09.000Z",
       "durationSeconds": 1191,
-      "viewCount": 35017,
+      "viewCount": 35035,
       "kind": "video"
     },
     {
@@ -2998,26 +3017,7 @@
       "athlete": null,
       "publishedAt": "2026-07-18T15:45:00.000Z",
       "durationSeconds": 3212,
-      "viewCount": 94238,
-      "kind": "video"
-    },
-    {
-      "id": "iFaMf3GRTJ4",
-      "videoId": "iFaMf3GRTJ4",
-      "title": "Zurück zu 400m? & meine Oma wird 100 Jahre alt 💯❤️  | Vlog Alica Schmidt",
-      "url": "https://www.youtube.com/watch?v=iFaMf3GRTJ4",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-16T17:39:16.000Z",
-      "durationSeconds": 1222,
-      "viewCount": 50282,
+      "viewCount": 94936,
       "kind": "video"
     },
     {
@@ -3036,7 +3036,7 @@
       "athlete": null,
       "publishedAt": "2026-08-12T19:14:44.000Z",
       "durationSeconds": 509,
-      "viewCount": 6498,
+      "viewCount": 6505,
       "kind": "video"
     },
     {
@@ -3055,7 +3055,7 @@
       "athlete": null,
       "publishedAt": "2026-08-08T19:23:08.000Z",
       "durationSeconds": 1092,
-      "viewCount": 74346,
+      "viewCount": 74447,
       "kind": "video"
     },
     {
@@ -3074,7 +3074,7 @@
       "athlete": null,
       "publishedAt": "2025-08-23T01:01:58.000Z",
       "durationSeconds": 496,
-      "viewCount": 22757,
+      "viewCount": 22772,
       "kind": "video"
     },
     {
@@ -3131,7 +3131,83 @@
       "athlete": null,
       "publishedAt": "2025-03-21T16:00:06.000Z",
       "durationSeconds": 3149,
-      "viewCount": 2226509,
+      "viewCount": 2233894,
+      "kind": "video"
+    },
+    {
+      "id": "vTCWl9a7VSg",
+      "videoId": "vTCWl9a7VSg",
+      "title": "The Top 6 WORST running shoes of 2026 (& what to get instead)",
+      "url": "https://www.youtube.com/watch?v=vTCWl9a7VSg",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-12T17:00:07.000Z",
+      "durationSeconds": 605,
+      "viewCount": 927327,
+      "kind": "video"
+    },
+    {
+      "id": "iFaMf3GRTJ4",
+      "videoId": "iFaMf3GRTJ4",
+      "title": "Zurück zu 400m? & meine Oma wird 100 Jahre alt 💯❤️  | Vlog Alica Schmidt",
+      "url": "https://www.youtube.com/watch?v=iFaMf3GRTJ4",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-08-16T17:39:16.000Z",
+      "durationSeconds": 1222,
+      "viewCount": 50477,
+      "kind": "video"
+    },
+    {
+      "id": "gmTCHeDnsKk",
+      "videoId": "gmTCHeDnsKk",
+      "title": "ASICS Metasleek",
+      "url": "https://www.youtube.com/watch?v=gmTCHeDnsKk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-20T16:04:26.000Z",
+      "durationSeconds": 802,
+      "viewCount": 110525,
+      "kind": "video"
+    },
+    {
+      "id": "joUMppv4WUk",
+      "videoId": "joUMppv4WUk",
+      "title": "Why Your Lactate Threshold Is Holding You Back (And How To Fix It)",
+      "url": "https://www.youtube.com/watch?v=joUMppv4WUk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-01T16:00:04.000Z",
+      "durationSeconds": 909,
+      "viewCount": 72926,
       "kind": "video"
     },
     {
@@ -3150,45 +3226,7 @@
       "athlete": null,
       "publishedAt": "2026-09-06T16:30:29.000Z",
       "durationSeconds": 1150,
-      "viewCount": 29190,
-      "kind": "video"
-    },
-    {
-      "id": "u4kEz0DAyIU",
-      "videoId": "u4kEz0DAyIU",
-      "title": "I'm Finally Running Again... But Things Have Changed!",
-      "url": "https://www.youtube.com/watch?v=u4kEz0DAyIU",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-24T15:00:06.000Z",
-      "durationSeconds": 1127,
-      "viewCount": 96789,
-      "kind": "video"
-    },
-    {
-      "id": "qliKlXe7wE4",
-      "videoId": "qliKlXe7wE4",
-      "title": "my first race on norwegian singles method - NSM W3",
-      "url": "https://www.youtube.com/watch?v=qliKlXe7wE4",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-18T15:49:47.000Z",
-      "durationSeconds": 1388,
-      "viewCount": 32324,
+      "viewCount": 29207,
       "kind": "video"
     },
     {
@@ -3207,26 +3245,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T10:16:48.000Z",
       "durationSeconds": 1450,
-      "viewCount": 7959,
-      "kind": "video"
-    },
-    {
-      "id": "5XhiIkEnrzk",
-      "videoId": "5XhiIkEnrzk",
-      "title": "Honest Review of Every Nike Running Shoe! (2026 line up)",
-      "url": "https://www.youtube.com/watch?v=5XhiIkEnrzk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-08T17:00:31.000Z",
-      "durationSeconds": 1231,
-      "viewCount": 190619,
+      "viewCount": 7969,
       "kind": "video"
     },
     {
@@ -3264,7 +3283,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T18:00:26.000Z",
       "durationSeconds": 1576,
-      "viewCount": 137113,
+      "viewCount": 137303,
       "kind": "video"
     },
     {
@@ -3283,7 +3302,7 @@
       "athlete": null,
       "publishedAt": "2026-09-03T01:00:30.000Z",
       "durationSeconds": 1759,
-      "viewCount": 163790,
+      "viewCount": 163853,
       "kind": "video"
     },
     {
@@ -3302,7 +3321,7 @@
       "athlete": null,
       "publishedAt": "2026-08-14T15:00:06.000Z",
       "durationSeconds": 1175,
-      "viewCount": 553059,
+      "viewCount": 556395,
       "kind": "video"
     },
     {
@@ -3321,7 +3340,7 @@
       "athlete": null,
       "publishedAt": "2026-03-20T16:00:06.000Z",
       "durationSeconds": 677,
-      "viewCount": 24018,
+      "viewCount": 24043,
       "kind": "video"
     },
     {
@@ -3340,7 +3359,7 @@
       "athlete": null,
       "publishedAt": "2026-09-12T22:23:02.000Z",
       "durationSeconds": 1002,
-      "viewCount": 40458,
+      "viewCount": 40549,
       "kind": "video"
     },
     {
@@ -3359,7 +3378,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T13:00:40.000Z",
       "durationSeconds": 1327,
-      "viewCount": 44807,
+      "viewCount": 44835,
       "kind": "video"
     },
     {
@@ -3378,26 +3397,7 @@
       "athlete": null,
       "publishedAt": "2026-07-13T16:00:25.000Z",
       "durationSeconds": 746,
-      "viewCount": 79647,
-      "kind": "video"
-    },
-    {
-      "id": "PAlXfA-AkjA",
-      "videoId": "PAlXfA-AkjA",
-      "title": "Bestie in town, Alltag & Training bei 40 Grad ❤️‍🔥 | Vlog Alica Schmidt",
-      "url": "https://www.youtube.com/watch?v=PAlXfA-AkjA",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-07-12T07:59:54.000Z",
-      "durationSeconds": 1067,
-      "viewCount": 37993,
+      "viewCount": 80034,
       "kind": "video"
     },
     {
@@ -3416,7 +3416,7 @@
       "athlete": null,
       "publishedAt": "2026-07-20T21:48:31.000Z",
       "durationSeconds": 888,
-      "viewCount": 8834,
+      "viewCount": 8847,
       "kind": "video"
     },
     {
@@ -3435,7 +3435,7 @@
       "athlete": null,
       "publishedAt": "2026-04-25T15:39:20.000Z",
       "durationSeconds": 1376,
-      "viewCount": 60633,
+      "viewCount": 60696,
       "kind": "video"
     },
     {
@@ -3454,7 +3454,7 @@
       "athlete": null,
       "publishedAt": "2025-08-08T23:25:12.000Z",
       "durationSeconds": 592,
-      "viewCount": 23310,
+      "viewCount": 23323,
       "kind": "video"
     },
     {
@@ -3473,7 +3473,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:20:10.000Z",
       "durationSeconds": 1017,
-      "viewCount": 9582,
+      "viewCount": 9584,
       "kind": "video"
     },
     {
@@ -3496,29 +3496,48 @@
       "kind": "video"
     },
     {
-      "id": "vkCDbseU6Xs",
-      "videoId": "vkCDbseU6Xs",
-      "title": "I Wish I Knew THIS Before My FIRST Half Marathon- 7 BEGINNER TIPS!",
-      "url": "https://www.youtube.com/watch?v=vkCDbseU6Xs",
+      "id": "5XhiIkEnrzk",
+      "videoId": "5XhiIkEnrzk",
+      "title": "Honest Review of Every Nike Running Shoe! (2026 line up)",
+      "url": "https://www.youtube.com/watch?v=5XhiIkEnrzk",
       "discipline": "Distance",
       "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-10-18T16:01:46.000Z",
-      "durationSeconds": 1057,
-      "viewCount": 80065,
+      "publishedAt": "2026-11-08T17:00:31.000Z",
+      "durationSeconds": 1231,
+      "viewCount": 193444,
       "kind": "video"
     },
     {
-      "id": "6Z5Jo1D-pGI",
-      "videoId": "6Z5Jo1D-pGI",
-      "title": "adidas adios pro evo 3",
-      "url": "https://www.youtube.com/watch?v=6Z5Jo1D-pGI",
+      "id": "PAlXfA-AkjA",
+      "videoId": "PAlXfA-AkjA",
+      "title": "Bestie in town, Alltag & Training bei 40 Grad ❤️‍🔥 | Vlog Alica Schmidt",
+      "url": "https://www.youtube.com/watch?v=PAlXfA-AkjA",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-07-12T07:59:54.000Z",
+      "durationSeconds": 1067,
+      "viewCount": 38101,
+      "kind": "video"
+    },
+    {
+      "id": "qliKlXe7wE4",
+      "videoId": "qliKlXe7wE4",
+      "title": "my first race on norwegian singles method - NSM W3",
+      "url": "https://www.youtube.com/watch?v=qliKlXe7wE4",
       "discipline": "Distance",
       "creator": {
         "name": "kofuzi",
@@ -3528,9 +3547,28 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-11-16T16:53:37.000Z",
-      "durationSeconds": 1113,
-      "viewCount": 72788,
+      "publishedAt": "2026-11-18T15:49:47.000Z",
+      "durationSeconds": 1388,
+      "viewCount": 32501,
+      "kind": "video"
+    },
+    {
+      "id": "u4kEz0DAyIU",
+      "videoId": "u4kEz0DAyIU",
+      "title": "I'm Finally Running Again... But Things Have Changed!",
+      "url": "https://www.youtube.com/watch?v=u4kEz0DAyIU",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-24T15:00:06.000Z",
+      "durationSeconds": 1127,
+      "viewCount": 96868,
       "kind": "video"
     },
     {
@@ -3549,26 +3587,7 @@
       "athlete": null,
       "publishedAt": "2026-07-03T00:44:43.000Z",
       "durationSeconds": 1528,
-      "viewCount": 9001,
-      "kind": "video"
-    },
-    {
-      "id": "iR63J-KOw3s",
-      "videoId": "iR63J-KOw3s",
-      "title": "This Could Be The Fastest Shoe of 2026 - Nike Alphafly 4 Review",
-      "url": "https://www.youtube.com/watch?v=iR63J-KOw3s",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-04T17:00:21.000Z",
-      "durationSeconds": 792,
-      "viewCount": 219951,
+      "viewCount": 9004,
       "kind": "video"
     },
     {
@@ -3606,7 +3625,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T18:00:30.000Z",
       "durationSeconds": 1184,
-      "viewCount": 133943,
+      "viewCount": 134063,
       "kind": "video"
     },
     {
@@ -3625,7 +3644,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T00:45:34.000Z",
       "durationSeconds": 1629,
-      "viewCount": 94145,
+      "viewCount": 94191,
       "kind": "video"
     },
     {
@@ -3644,7 +3663,7 @@
       "athlete": null,
       "publishedAt": "2026-07-17T20:00:25.000Z",
       "durationSeconds": 262,
-      "viewCount": 212354,
+      "viewCount": 215592,
       "kind": "video"
     },
     {
@@ -3663,7 +3682,7 @@
       "athlete": null,
       "publishedAt": "2026-02-26T19:00:06.000Z",
       "durationSeconds": 551,
-      "viewCount": 47208,
+      "viewCount": 47370,
       "kind": "video"
     },
     {
@@ -3682,7 +3701,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T08:09:35.000Z",
       "durationSeconds": 1546,
-      "viewCount": 43623,
+      "viewCount": 43810,
       "kind": "video"
     },
     {
@@ -3701,26 +3720,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T12:45:15.000Z",
       "durationSeconds": 2221,
-      "viewCount": 47524,
-      "kind": "video"
-    },
-    {
-      "id": "XDswlCQdWEY",
-      "videoId": "XDswlCQdWEY",
-      "title": "Season opener in Stockholm  / Vlog Alica Schmidt",
-      "url": "https://www.youtube.com/watch?v=XDswlCQdWEY",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-06-28T15:51:06.000Z",
-      "durationSeconds": 1041,
-      "viewCount": 36345,
+      "viewCount": 47558,
       "kind": "video"
     },
     {
@@ -3739,7 +3739,7 @@
       "athlete": null,
       "publishedAt": "2026-04-19T20:24:26.000Z",
       "durationSeconds": 571,
-      "viewCount": 6010,
+      "viewCount": 6014,
       "kind": "video"
     },
     {
@@ -3758,7 +3758,7 @@
       "athlete": null,
       "publishedAt": "2026-04-18T15:42:32.000Z",
       "durationSeconds": 1163,
-      "viewCount": 78871,
+      "viewCount": 78974,
       "kind": "video"
     },
     {
@@ -3777,7 +3777,7 @@
       "athlete": null,
       "publishedAt": "2025-07-25T22:28:28.000Z",
       "durationSeconds": 668,
-      "viewCount": 24911,
+      "viewCount": 24915,
       "kind": "video"
     },
     {
@@ -3796,7 +3796,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:12:22.000Z",
       "durationSeconds": 897,
-      "viewCount": 9287,
+      "viewCount": 9288,
       "kind": "video"
     },
     {
@@ -3819,29 +3819,48 @@
       "kind": "video"
     },
     {
-      "id": "va_zwpGSU-I",
-      "videoId": "va_zwpGSU-I",
-      "title": "How much Fitness did I Gain in 365 days (One Year Of Cycling)",
-      "url": "https://www.youtube.com/watch?v=va_zwpGSU-I",
+      "id": "iR63J-KOw3s",
+      "videoId": "iR63J-KOw3s",
+      "title": "This Could Be The Fastest Shoe of 2026 - Nike Alphafly 4 Review",
+      "url": "https://www.youtube.com/watch?v=iR63J-KOw3s",
       "discipline": "Distance",
       "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
+        "name": "Ben Parkes",
+        "slug": "ben-parkes",
+        "handle": "benparkes",
+        "url": "https://www.youtube.com/@benparkes",
+        "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-10-11T15:00:07.000Z",
-      "durationSeconds": 980,
-      "viewCount": 275376,
+      "publishedAt": "2026-11-04T17:00:21.000Z",
+      "durationSeconds": 792,
+      "viewCount": 221899,
       "kind": "video"
     },
     {
-      "id": "ELpwRqMOd-M",
-      "videoId": "ELpwRqMOd-M",
-      "title": "Is Norwegian Singles Method Boring - NSM Week 2",
-      "url": "https://www.youtube.com/watch?v=ELpwRqMOd-M",
+      "id": "XDswlCQdWEY",
+      "videoId": "XDswlCQdWEY",
+      "title": "Season opener in Stockholm  / Vlog Alica Schmidt",
+      "url": "https://www.youtube.com/watch?v=XDswlCQdWEY",
+      "discipline": "Sprints",
+      "creator": {
+        "name": "Alica Schmidt",
+        "slug": "alica-schmidt",
+        "handle": "alicaschmidt4882",
+        "url": "https://www.youtube.com/@alicaschmidt4882",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-06-28T15:51:06.000Z",
+      "durationSeconds": 1041,
+      "viewCount": 36442,
+      "kind": "video"
+    },
+    {
+      "id": "6Z5Jo1D-pGI",
+      "videoId": "6Z5Jo1D-pGI",
+      "title": "adidas adios pro evo 3",
+      "url": "https://www.youtube.com/watch?v=6Z5Jo1D-pGI",
       "discipline": "Distance",
       "creator": {
         "name": "kofuzi",
@@ -3851,9 +3870,28 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-11-14T12:00:09.000Z",
-      "durationSeconds": 1293,
-      "viewCount": 36312,
+      "publishedAt": "2026-11-16T16:53:37.000Z",
+      "durationSeconds": 1113,
+      "viewCount": 73209,
+      "kind": "video"
+    },
+    {
+      "id": "vkCDbseU6Xs",
+      "videoId": "vkCDbseU6Xs",
+      "title": "I Wish I Knew THIS Before My FIRST Half Marathon- 7 BEGINNER TIPS!",
+      "url": "https://www.youtube.com/watch?v=vkCDbseU6Xs",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-18T16:01:46.000Z",
+      "durationSeconds": 1057,
+      "viewCount": 80957,
       "kind": "video"
     },
     {
@@ -3872,26 +3910,7 @@
       "athlete": null,
       "publishedAt": "2026-05-29T05:53:40.000Z",
       "durationSeconds": 929,
-      "viewCount": 11228,
-      "kind": "video"
-    },
-    {
-      "id": "RRN0p7vDb5w",
-      "videoId": "RRN0p7vDb5w",
-      "title": "I Trained So Hard For This Moment (Dublin Marathon was incredible!)",
-      "url": "https://www.youtube.com/watch?v=RRN0p7vDb5w",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Parkes",
-        "slug": "ben-parkes",
-        "handle": "benparkes",
-        "url": "https://www.youtube.com/@benparkes",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-01T17:00:22.000Z",
-      "durationSeconds": 891,
-      "viewCount": 163094,
+      "viewCount": 11234,
       "kind": "video"
     },
     {
@@ -3910,7 +3929,7 @@
       "athlete": null,
       "publishedAt": "2026-09-06T16:38:47.000Z",
       "durationSeconds": 865,
-      "viewCount": 6967,
+      "viewCount": 6969,
       "kind": "video"
     },
     {
@@ -3929,7 +3948,7 @@
       "athlete": null,
       "publishedAt": "2026-08-07T02:21:01.000Z",
       "durationSeconds": 1305,
-      "viewCount": 48578,
+      "viewCount": 48616,
       "kind": "video"
     },
     {
@@ -3948,7 +3967,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T21:30:06.000Z",
       "durationSeconds": 273,
-      "viewCount": 34947,
+      "viewCount": 35015,
       "kind": "video"
     },
     {
@@ -3967,7 +3986,7 @@
       "athlete": null,
       "publishedAt": "2026-02-22T01:00:06.000Z",
       "durationSeconds": 605,
-      "viewCount": 33702,
+      "viewCount": 33906,
       "kind": "video"
     },
     {
@@ -3986,7 +4005,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T15:21:01.000Z",
       "durationSeconds": 1980,
-      "viewCount": 28386,
+      "viewCount": 28488,
       "kind": "video"
     },
     {
@@ -4005,26 +4024,7 @@
       "athlete": null,
       "publishedAt": "2026-08-17T16:15:39.000Z",
       "durationSeconds": 146,
-      "viewCount": 51945,
-      "kind": "video"
-    },
-    {
-      "id": "lnyDgNqhD-U",
-      "videoId": "lnyDgNqhD-U",
-      "title": "Erstes mal Rennstrecke und von 0 auf 100 in unter 3sek | vlog Alica Schmidt",
-      "url": "https://www.youtube.com/watch?v=lnyDgNqhD-U",
-      "discipline": "Sprints",
-      "creator": {
-        "name": "Alica Schmidt",
-        "slug": "alica-schmidt",
-        "handle": "alicaschmidt4882",
-        "url": "https://www.youtube.com/@alicaschmidt4882",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-06-03T15:16:23.000Z",
-      "durationSeconds": 1018,
-      "viewCount": 29454,
+      "viewCount": 52024,
       "kind": "video"
     },
     {
@@ -4043,7 +4043,7 @@
       "athlete": null,
       "publishedAt": "2026-04-15T15:54:48.000Z",
       "durationSeconds": 507,
-      "viewCount": 11643,
+      "viewCount": 11655,
       "kind": "video"
     },
     {
@@ -4062,7 +4062,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T18:10:11.000Z",
       "durationSeconds": 1215,
-      "viewCount": 94066,
+      "viewCount": 94118,
       "kind": "video"
     },
     {
@@ -4081,7 +4081,7 @@
       "athlete": null,
       "publishedAt": "2025-07-11T21:14:58.000Z",
       "durationSeconds": 641,
-      "viewCount": 21943,
+      "viewCount": 21957,
       "kind": "video"
     },
     {
@@ -4100,52 +4100,14 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:04:55.000Z",
       "durationSeconds": 185,
-      "viewCount": 2105,
+      "viewCount": 2107,
       "kind": "video"
     },
     {
-      "id": "r6O_URVcrsk",
-      "videoId": "r6O_URVcrsk",
-      "title": "I Ran a 5K in JAKOB'S Hometown | Return to Running After INJURY!",
-      "url": "https://www.youtube.com/watch?v=r6O_URVcrsk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-07T15:00:10.000Z",
-      "durationSeconds": 1563,
-      "viewCount": 68733,
-      "kind": "video"
-    },
-    {
-      "id": "2tffR_bGyiU",
-      "videoId": "2tffR_bGyiU",
-      "title": "Puma Fast RB2",
-      "url": "https://www.youtube.com/watch?v=2tffR_bGyiU",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-12T17:54:04.000Z",
-      "durationSeconds": 941,
-      "viewCount": 157181,
-      "kind": "video"
-    },
-    {
-      "id": "lLvB3I-_bIk",
-      "videoId": "lLvB3I-_bIk",
-      "title": "I Spent £800 Testing EVERY WINTER RUNNING SHOE - one clear WINNER!",
-      "url": "https://www.youtube.com/watch?v=lLvB3I-_bIk",
+      "id": "RRN0p7vDb5w",
+      "videoId": "RRN0p7vDb5w",
+      "title": "I Trained So Hard For This Moment (Dublin Marathon was incredible!)",
+      "url": "https://www.youtube.com/watch?v=RRN0p7vDb5w",
       "discipline": "Distance",
       "creator": {
         "name": "Ben Parkes",
@@ -4155,9 +4117,47 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-10-25T17:00:10.000Z",
-      "durationSeconds": 892,
-      "viewCount": 173623,
+      "publishedAt": "2026-11-01T17:00:22.000Z",
+      "durationSeconds": 891,
+      "viewCount": 163642,
+      "kind": "video"
+    },
+    {
+      "id": "ELpwRqMOd-M",
+      "videoId": "ELpwRqMOd-M",
+      "title": "Is Norwegian Singles Method Boring - NSM Week 2",
+      "url": "https://www.youtube.com/watch?v=ELpwRqMOd-M",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-14T12:00:09.000Z",
+      "durationSeconds": 1293,
+      "viewCount": 36490,
+      "kind": "video"
+    },
+    {
+      "id": "va_zwpGSU-I",
+      "videoId": "va_zwpGSU-I",
+      "title": "How much Fitness did I Gain in 365 days (One Year Of Cycling)",
+      "url": "https://www.youtube.com/watch?v=va_zwpGSU-I",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-11T15:00:07.000Z",
+      "durationSeconds": 980,
+      "viewCount": 278413,
       "kind": "video"
     },
     {
@@ -4176,7 +4176,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T15:04:10.000Z",
       "durationSeconds": 377,
-      "viewCount": 12344,
+      "viewCount": 12345,
       "kind": "video"
     },
     {
@@ -4195,7 +4195,7 @@
       "athlete": null,
       "publishedAt": "2026-07-31T18:00:17.000Z",
       "durationSeconds": 1458,
-      "viewCount": 52956,
+      "viewCount": 52997,
       "kind": "video"
     },
     {
@@ -4214,7 +4214,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T18:15:06.000Z",
       "durationSeconds": 422,
-      "viewCount": 77000,
+      "viewCount": 77246,
       "kind": "video"
     },
     {
@@ -4233,7 +4233,7 @@
       "athlete": null,
       "publishedAt": "2026-02-05T21:15:06.000Z",
       "durationSeconds": 576,
-      "viewCount": 56191,
+      "viewCount": 56401,
       "kind": "video"
     },
     {
@@ -4252,7 +4252,7 @@
       "athlete": null,
       "publishedAt": "2026-06-06T09:00:17.000Z",
       "durationSeconds": 1144,
-      "viewCount": 16908,
+      "viewCount": 16940,
       "kind": "video"
     },
     {
@@ -4271,7 +4271,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T13:28:02.000Z",
       "durationSeconds": 1442,
-      "viewCount": 26913,
+      "viewCount": 26934,
       "kind": "video"
     },
     {
@@ -4290,7 +4290,7 @@
       "athlete": null,
       "publishedAt": "2026-04-11T14:04:37.000Z",
       "durationSeconds": 791,
-      "viewCount": 4811,
+      "viewCount": 4814,
       "kind": "video"
     },
     {
@@ -4309,7 +4309,7 @@
       "athlete": null,
       "publishedAt": "2026-03-21T17:11:32.000Z",
       "durationSeconds": 934,
-      "viewCount": 109825,
+      "viewCount": 109900,
       "kind": "video"
     },
     {
@@ -4328,7 +4328,7 @@
       "athlete": null,
       "publishedAt": "2025-06-27T21:29:23.000Z",
       "durationSeconds": 683,
-      "viewCount": 45750,
+      "viewCount": 45784,
       "kind": "video"
     },
     {
@@ -4351,48 +4351,10 @@
       "kind": "video"
     },
     {
-      "id": "hqwXx_I8bmw",
-      "videoId": "hqwXx_I8bmw",
-      "title": "A 2:23 Marathon Runner Takes On Mallorca's Hardest Climb!",
-      "url": "https://www.youtube.com/watch?v=hqwXx_I8bmw",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Ben Is Running",
-        "slug": "ben-is-running",
-        "handle": "benisrunning",
-        "url": "https://www.youtube.com/@benisrunning",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-27T15:00:16.000Z",
-      "durationSeconds": 2024,
-      "viewCount": 37602,
-      "kind": "video"
-    },
-    {
-      "id": "JZA0_uPxYYU",
-      "videoId": "JZA0_uPxYYU",
-      "title": "Norwegian Singles Method, Week 1",
-      "url": "https://www.youtube.com/watch?v=JZA0_uPxYYU",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-10T13:08:11.000Z",
-      "durationSeconds": 1760,
-      "viewCount": 53900,
-      "kind": "video"
-    },
-    {
-      "id": "QXnBLYVJxSs",
-      "videoId": "QXnBLYVJxSs",
-      "title": "How To Run The Perfect Marathon!",
-      "url": "https://www.youtube.com/watch?v=QXnBLYVJxSs",
+      "id": "lLvB3I-_bIk",
+      "videoId": "lLvB3I-_bIk",
+      "title": "I Spent £800 Testing EVERY WINTER RUNNING SHOE - one clear WINNER!",
+      "url": "https://www.youtube.com/watch?v=lLvB3I-_bIk",
       "discipline": "Distance",
       "creator": {
         "name": "Ben Parkes",
@@ -4402,9 +4364,47 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-10-18T18:10:30.000Z",
-      "durationSeconds": 1134,
-      "viewCount": 116961,
+      "publishedAt": "2026-10-25T17:00:10.000Z",
+      "durationSeconds": 892,
+      "viewCount": 175518,
+      "kind": "video"
+    },
+    {
+      "id": "2tffR_bGyiU",
+      "videoId": "2tffR_bGyiU",
+      "title": "Puma Fast RB2",
+      "url": "https://www.youtube.com/watch?v=2tffR_bGyiU",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-12T17:54:04.000Z",
+      "durationSeconds": 941,
+      "viewCount": 157506,
+      "kind": "video"
+    },
+    {
+      "id": "r6O_URVcrsk",
+      "videoId": "r6O_URVcrsk",
+      "title": "I Ran a 5K in JAKOB'S Hometown | Return to Running After INJURY!",
+      "url": "https://www.youtube.com/watch?v=r6O_URVcrsk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Ben Is Running",
+        "slug": "ben-is-running",
+        "handle": "benisrunning",
+        "url": "https://www.youtube.com/@benisrunning",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-07T15:00:10.000Z",
+      "durationSeconds": 1563,
+      "viewCount": 68809,
       "kind": "video"
     },
     {
@@ -4423,7 +4423,7 @@
       "athlete": null,
       "publishedAt": "2026-08-23T21:53:29.000Z",
       "durationSeconds": 1762,
-      "viewCount": 3027,
+      "viewCount": 3029,
       "kind": "video"
     },
     {
@@ -4442,7 +4442,7 @@
       "athlete": null,
       "publishedAt": "2026-07-24T01:30:21.000Z",
       "durationSeconds": 1090,
-      "viewCount": 48978,
+      "viewCount": 49019,
       "kind": "video"
     },
     {
@@ -4461,7 +4461,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T18:00:06.000Z",
       "durationSeconds": 812,
-      "viewCount": 78768,
+      "viewCount": 79081,
       "kind": "video"
     },
     {
@@ -4480,7 +4480,7 @@
       "athlete": null,
       "publishedAt": "2026-01-12T17:15:06.000Z",
       "durationSeconds": 618,
-      "viewCount": 24022,
+      "viewCount": 24036,
       "kind": "video"
     },
     {
@@ -4499,7 +4499,7 @@
       "athlete": null,
       "publishedAt": "2026-03-15T13:57:48.000Z",
       "durationSeconds": 715,
-      "viewCount": 46375,
+      "viewCount": 46575,
       "kind": "video"
     },
     {
@@ -4518,7 +4518,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T16:46:39.000Z",
       "durationSeconds": 1112,
-      "viewCount": 33368,
+      "viewCount": 33423,
       "kind": "video"
     },
     {
@@ -4537,7 +4537,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T15:38:34.000Z",
       "durationSeconds": 882,
-      "viewCount": 6865,
+      "viewCount": 6868,
       "kind": "video"
     },
     {
@@ -4556,7 +4556,7 @@
       "athlete": null,
       "publishedAt": "2025-11-15T18:46:02.000Z",
       "durationSeconds": 1060,
-      "viewCount": 60848,
+      "viewCount": 60856,
       "kind": "video"
     },
     {
@@ -4575,7 +4575,7 @@
       "athlete": null,
       "publishedAt": "2025-06-13T19:51:09.000Z",
       "durationSeconds": 642,
-      "viewCount": 28059,
+      "viewCount": 28067,
       "kind": "video"
     },
     {
@@ -4598,29 +4598,10 @@
       "kind": "video"
     },
     {
-      "id": "j6QjJogSyrw",
-      "videoId": "j6QjJogSyrw",
-      "title": "Diadora Corsa",
-      "url": "https://www.youtube.com/watch?v=j6QjJogSyrw",
-      "discipline": "Distance",
-      "creator": {
-        "name": "kofuzi",
-        "slug": "kofuzi",
-        "handle": "kofuzi",
-        "url": "https://www.youtube.com/@kofuzi",
-        "kind": "creative"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-06T12:30:34.000Z",
-      "durationSeconds": 848,
-      "viewCount": 21558,
-      "kind": "video"
-    },
-    {
-      "id": "rxPhCVg6dlo",
-      "videoId": "rxPhCVg6dlo",
-      "title": "The Most Comfortable Shoe I’ve Ever Bought - ASICS Gel Slowcush Review!",
-      "url": "https://www.youtube.com/watch?v=rxPhCVg6dlo",
+      "id": "QXnBLYVJxSs",
+      "videoId": "QXnBLYVJxSs",
+      "title": "How To Run The Perfect Marathon!",
+      "url": "https://www.youtube.com/watch?v=QXnBLYVJxSs",
       "discipline": "Distance",
       "creator": {
         "name": "Ben Parkes",
@@ -4630,9 +4611,28 @@
         "kind": "creative"
       },
       "athlete": null,
-      "publishedAt": "2026-10-15T16:30:31.000Z",
-      "durationSeconds": 587,
-      "viewCount": 178610,
+      "publishedAt": "2026-10-18T18:10:30.000Z",
+      "durationSeconds": 1134,
+      "viewCount": 117640,
+      "kind": "video"
+    },
+    {
+      "id": "JZA0_uPxYYU",
+      "videoId": "JZA0_uPxYYU",
+      "title": "Norwegian Singles Method, Week 1",
+      "url": "https://www.youtube.com/watch?v=JZA0_uPxYYU",
+      "discipline": "Distance",
+      "creator": {
+        "name": "kofuzi",
+        "slug": "kofuzi",
+        "handle": "kofuzi",
+        "url": "https://www.youtube.com/@kofuzi",
+        "kind": "creative"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-10T13:08:11.000Z",
+      "durationSeconds": 1760,
+      "viewCount": 54168,
       "kind": "video"
     },
     {
@@ -4651,7 +4651,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T18:00:06.000Z",
       "durationSeconds": 567,
-      "viewCount": 43222,
+      "viewCount": 43314,
       "kind": "video"
     },
     {
@@ -4670,7 +4670,7 @@
       "athlete": null,
       "publishedAt": "2026-03-07T13:19:45.000Z",
       "durationSeconds": 834,
-      "viewCount": 14804,
+      "viewCount": 14847,
       "kind": "video"
     },
     {
@@ -4689,7 +4689,7 @@
       "athlete": null,
       "publishedAt": "2026-07-29T19:45:27.000Z",
       "durationSeconds": 2131,
-      "viewCount": 32692,
+      "viewCount": 32735,
       "kind": "video"
     },
     {
@@ -4708,7 +4708,7 @@
       "athlete": null,
       "publishedAt": "2025-09-20T16:46:24.000Z",
       "durationSeconds": 1074,
-      "viewCount": 67132,
+      "viewCount": 67150,
       "kind": "video"
     },
     {
@@ -4727,7 +4727,7 @@
       "athlete": null,
       "publishedAt": "2025-05-30T21:15:01.000Z",
       "durationSeconds": 528,
-      "viewCount": 19310,
+      "viewCount": 19317,
       "kind": "video"
     },
     {
