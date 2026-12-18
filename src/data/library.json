@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:42:23.112Z",
+  "generatedAt": "2026-12-18T12:19:58.326Z",
   "source": "youtube:data-api-v3",
   "runId": null,
   "quotaUnits": 80,
@@ -28,7 +28,7 @@
       "description": "Welcome to the Official YouTube Channel of Nick Bare.\n\nNick founded Bare Performance Nutrition in 2012 out of his small college apartment in Pennsylvania. During this time, he was studying nutrition and on the path of joining the military upon graduation. After graduating college, Nick commissioned into the US Army as an Infantry Officer, where he spent the next four years completing various milit",
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_mVx6fQ8UNrMx2sjhQ5JwJyQTCfSXAoznqRdRSZLoxmGqQ=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 1540000,
-      "videoCount": 1128,
+      "videoCount": 1129,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -42,7 +42,7 @@
       "description": "Just running around the world. ",
       "avatar": "https://yt3.ggpht.com/PHy-OUtm6Sznye8_V-XEDcXooiDP-IS391OqG8MsEH_dNfQ8pBSwy6DppZQR9HQDOgbsnXIfUA=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 917000,
-      "videoCount": 769,
+      "videoCount": 770,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -126,7 +126,7 @@
       "description": "I'm making videos about my journey as a professional marathon runner, with my partner in crime and partner in life, otherwise known as @DanielMoves\n\nI keep it 100% real on here, what you see is what you get, and I'm here to take you on the ride wherever it takes me: highs, lows and parts not mentionable at the dinner table all included.\n\n@lululemon Athlete\n\nLOVE THE GRIND!\n",
       "avatar": "https://yt3.ggpht.com/2DbXzcidcP1Edmz9hxFCSN8eXOwI51hSYMrY31i-RErhXKqOTASWMOIijVEsRgpJhIO8VMWA=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 231000,
-      "videoCount": 415,
+      "videoCount": 416,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -153,7 +153,7 @@
       "url": "https://www.youtube.com/@jeffpelletier",
       "description": "Trail runner & filmmaker, based in Vancouver, Canada.\n\nSubscribe to my newsletter or get in touch: http://jeffpelletier.com\n",
       "avatar": "https://yt3.ggpht.com/YLRllcd7Q0iPYDIkJjXGEiOiJStz4KK7iepwcfTVK0yveHKqFSaLVzTvvZ0anO-SeUlXs1jNCIE=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 176000,
+      "subscriberCount": 177000,
       "videoCount": 215,
       "kind": "creative",
       "claimState": "unclaimed"
@@ -209,8 +209,8 @@
       "url": "https://www.youtube.com/@allie_ostrander",
       "description": "Welcome to the life of an elite runner. Through all the highs and lows of running, I have kept coming back to the sport because I love it so much. This channel is my way of sharing that passion with the world and providing inspiration for working through tough workouts, injuries, mental health struggles, and anything else life throws our way. \n\nAbout me: Hi! I'm Allie O, a runner from Alaska who l",
       "avatar": "https://yt3.ggpht.com/lzNU5OJHIWWXNoEblw-oKWGZ23jr2OVMNEeN0p7pilSjLWZjk0rr91nsynjPZGZ7KaX7RpfDPJM=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 146000,
-      "videoCount": 808,
+      "subscriberCount": 147000,
+      "videoCount": 809,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -335,7 +335,7 @@
       "url": "https://www.youtube.com/@JimmyWhelan",
       "description": "🇦🇺 Pro Runner for Salomon \nFormer Pro Cyclist",
       "avatar": "https://yt3.ggpht.com/4juj9eG34dkPrU4bYvL2Hnc3dotKTrO-izuNBZy16xWdGIzTSHx0cIRUbx0FeK5lIc6sbNpd=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 13800,
+      "subscriberCount": 13900,
       "videoCount": 25,
       "kind": "athlete",
       "claimState": "unclaimed"
@@ -363,7 +363,7 @@
       "url": "https://www.youtube.com/@joe_klecker",
       "description": "",
       "avatar": "https://yt3.ggpht.com/AUduKpkuG1yqYpKHH3V_0t6x-J2leWP-GcdQlsl5xD73eW1kv_OL3CtUgAV97McQoVHQ8q-AWw=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 2320,
+      "subscriberCount": 2330,
       "videoCount": 5,
       "kind": "athlete",
       "claimState": "unclaimed"
@@ -385,6 +385,44 @@
   ],
   "items": [
     {
+      "id": "mxNO0TYX54M",
+      "videoId": "mxNO0TYX54M",
+      "title": "Pro Marathoner Brutally Ranks 2026 Running Trends",
+      "url": "https://www.youtube.com/watch?v=mxNO0TYX54M",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Phily Bowden",
+        "slug": "phily-bowden",
+        "handle": "philybowden",
+        "url": "https://www.youtube.com/@philybowden",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-17T19:00:19.000Z",
+      "durationSeconds": 1435,
+      "viewCount": 82052,
+      "kind": "video"
+    },
+    {
+      "id": "9UZqu7r3mhQ",
+      "videoId": "9UZqu7r3mhQ",
+      "title": "This is...THE HYBRID BUILD | Lift Heavy, Run Far",
+      "url": "https://www.youtube.com/watch?v=9UZqu7r3mhQ",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Nick Bare",
+        "slug": "nick-bare",
+        "handle": "NickBareFitness",
+        "url": "https://www.youtube.com/@NickBareFitness",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-17T13:50:30.000Z",
+      "durationSeconds": 667,
+      "viewCount": 87500,
+      "kind": "video"
+    },
+    {
       "id": "xIzbfYjNK1M",
       "videoId": "xIzbfYjNK1M",
       "title": "adidas evo SL 2",
@@ -400,7 +438,7 @@
       "athlete": null,
       "publishedAt": "2026-12-17T12:30:37.000Z",
       "durationSeconds": 880,
-      "viewCount": 283,
+      "viewCount": 48326,
       "kind": "video"
     },
     {
@@ -419,7 +457,7 @@
       "athlete": null,
       "publishedAt": "2026-12-16T17:37:54.000Z",
       "durationSeconds": 1318,
-      "viewCount": 13459,
+      "viewCount": 19719,
       "kind": "video"
     },
     {
@@ -438,7 +476,7 @@
       "athlete": null,
       "publishedAt": "2026-12-15T19:00:23.000Z",
       "durationSeconds": 833,
-      "viewCount": 138990,
+      "viewCount": 164744,
       "kind": "video"
     },
     {
@@ -457,7 +495,7 @@
       "athlete": null,
       "publishedAt": "2026-12-15T01:00:07.000Z",
       "durationSeconds": 2458,
-      "viewCount": 58410,
+      "viewCount": 63061,
       "kind": "video"
     },
     {
@@ -476,7 +514,7 @@
       "athlete": null,
       "publishedAt": "2026-12-13T21:14:46.000Z",
       "durationSeconds": 827,
-      "viewCount": 37339,
+      "viewCount": 42370,
       "kind": "video"
     },
     {
@@ -495,7 +533,7 @@
       "athlete": null,
       "publishedAt": "2026-12-13T16:00:25.000Z",
       "durationSeconds": 1199,
-      "viewCount": 109474,
+      "viewCount": 112524,
       "kind": "video"
     },
     {
@@ -514,7 +552,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T19:01:44.000Z",
       "durationSeconds": 2105,
-      "viewCount": 93067,
+      "viewCount": 98355,
       "kind": "video"
     },
     {
@@ -533,26 +571,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T14:27:46.000Z",
       "durationSeconds": 916,
-      "viewCount": 33919,
-      "kind": "video"
-    },
-    {
-      "id": "WAFqUxLI8kY",
-      "videoId": "WAFqUxLI8kY",
-      "title": "Doing My Next Marathon VERY Differently",
-      "url": "https://www.youtube.com/watch?v=WAFqUxLI8kY",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-12-10T19:00:02.000Z",
-      "durationSeconds": 1308,
-      "viewCount": 183604,
+      "viewCount": 34794,
       "kind": "video"
     },
     {
@@ -571,7 +590,7 @@
       "athlete": null,
       "publishedAt": "2026-12-09T21:48:24.000Z",
       "durationSeconds": 359,
-      "viewCount": 2032,
+      "viewCount": 2071,
       "kind": "video"
     },
     {
@@ -590,7 +609,7 @@
       "athlete": null,
       "publishedAt": "2026-12-09T16:50:44.000Z",
       "durationSeconds": 899,
-      "viewCount": 12734,
+      "viewCount": 12843,
       "kind": "video"
     },
     {
@@ -609,7 +628,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T17:27:50.000Z",
       "durationSeconds": 519,
-      "viewCount": 94612,
+      "viewCount": 95593,
       "kind": "video"
     },
     {
@@ -628,7 +647,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T17:01:04.000Z",
       "durationSeconds": 1177,
-      "viewCount": 43306,
+      "viewCount": 43945,
       "kind": "video"
     },
     {
@@ -647,26 +666,7 @@
       "athlete": null,
       "publishedAt": "2026-12-04T21:32:43.000Z",
       "durationSeconds": 893,
-      "viewCount": 7072,
-      "kind": "video"
-    },
-    {
-      "id": "F09DAcpxHhY",
-      "videoId": "F09DAcpxHhY",
-      "title": "RACE DAY | HYROX DALLAS 2026",
-      "url": "https://www.youtube.com/watch?v=F09DAcpxHhY",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Nick Bare",
-        "slug": "nick-bare",
-        "handle": "NickBareFitness",
-        "url": "https://www.youtube.com/@NickBareFitness",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-30T13:30:38.000Z",
-      "durationSeconds": 1140,
-      "viewCount": 346011,
+      "viewCount": 7115,
       "kind": "video"
     },
     {
@@ -685,7 +685,7 @@
       "athlete": null,
       "publishedAt": "2026-11-28T13:00:08.000Z",
       "durationSeconds": 1050,
-      "viewCount": 86552,
+      "viewCount": 86860,
       "kind": "video"
     },
     {
@@ -704,7 +704,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T21:05:05.000Z",
       "durationSeconds": 1207,
-      "viewCount": 41222,
+      "viewCount": 41339,
       "kind": "video"
     },
     {
@@ -723,7 +723,7 @@
       "athlete": null,
       "publishedAt": "2026-11-10T13:17:54.000Z",
       "durationSeconds": 844,
-      "viewCount": 36153,
+      "viewCount": 36190,
       "kind": "video"
     },
     {
@@ -742,7 +742,7 @@
       "athlete": null,
       "publishedAt": "2026-11-05T12:00:01.000Z",
       "durationSeconds": 801,
-      "viewCount": 10097,
+      "viewCount": 10123,
       "kind": "video"
     },
     {
@@ -761,7 +761,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T17:07:17.000Z",
       "durationSeconds": 1014,
-      "viewCount": 64375,
+      "viewCount": 64441,
       "kind": "video"
     },
     {
@@ -780,7 +780,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T16:07:23.000Z",
       "durationSeconds": 7387,
-      "viewCount": 3521,
+      "viewCount": 3524,
       "kind": "video"
     },
     {
@@ -818,7 +818,7 @@
       "athlete": null,
       "publishedAt": "2026-03-06T16:10:58.000Z",
       "durationSeconds": 1168,
-      "viewCount": 20537,
+      "viewCount": 20551,
       "kind": "video"
     },
     {
@@ -837,7 +837,7 @@
       "athlete": null,
       "publishedAt": "2026-02-22T15:08:07.000Z",
       "durationSeconds": 875,
-      "viewCount": 127476,
+      "viewCount": 127534,
       "kind": "video"
     },
     {
@@ -856,7 +856,45 @@
       "athlete": null,
       "publishedAt": "2025-10-17T13:00:55.000Z",
       "durationSeconds": 1110,
-      "viewCount": 743073,
+      "viewCount": 743793,
+      "kind": "video"
+    },
+    {
+      "id": "WAFqUxLI8kY",
+      "videoId": "WAFqUxLI8kY",
+      "title": "Doing My Next Marathon VERY Differently",
+      "url": "https://www.youtube.com/watch?v=WAFqUxLI8kY",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Phily Bowden",
+        "slug": "phily-bowden",
+        "handle": "philybowden",
+        "url": "https://www.youtube.com/@philybowden",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-10T19:00:02.000Z",
+      "durationSeconds": 1308,
+      "viewCount": 186592,
+      "kind": "video"
+    },
+    {
+      "id": "F09DAcpxHhY",
+      "videoId": "F09DAcpxHhY",
+      "title": "RACE DAY | HYROX DALLAS 2026",
+      "url": "https://www.youtube.com/watch?v=F09DAcpxHhY",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Nick Bare",
+        "slug": "nick-bare",
+        "handle": "NickBareFitness",
+        "url": "https://www.youtube.com/@NickBareFitness",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-30T13:30:38.000Z",
+      "durationSeconds": 1140,
+      "viewCount": 348813,
       "kind": "video"
     },
     {
@@ -875,7 +913,7 @@
       "athlete": null,
       "publishedAt": "2026-12-15T12:30:39.000Z",
       "durationSeconds": 819,
-      "viewCount": 23265,
+      "viewCount": 24893,
       "kind": "video"
     },
     {
@@ -894,7 +932,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T18:06:57.000Z",
       "durationSeconds": 1167,
-      "viewCount": 38548,
+      "viewCount": 38669,
       "kind": "video"
     },
     {
@@ -913,7 +951,7 @@
       "athlete": null,
       "publishedAt": "2026-12-09T19:00:17.000Z",
       "durationSeconds": 988,
-      "viewCount": 326011,
+      "viewCount": 329609,
       "kind": "video"
     },
     {
@@ -932,7 +970,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:24:39.000Z",
       "durationSeconds": 2017,
-      "viewCount": 119500,
+      "viewCount": 119773,
       "kind": "video"
     },
     {
@@ -951,7 +989,7 @@
       "athlete": null,
       "publishedAt": "2026-10-09T20:29:01.000Z",
       "durationSeconds": 3032,
-      "viewCount": 206771,
+      "viewCount": 207493,
       "kind": "video"
     },
     {
@@ -970,7 +1008,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T16:00:10.000Z",
       "durationSeconds": 876,
-      "viewCount": 32540,
+      "viewCount": 32726,
       "kind": "video"
     },
     {
@@ -989,7 +1027,7 @@
       "athlete": null,
       "publishedAt": "2026-11-17T18:16:33.000Z",
       "durationSeconds": 1903,
-      "viewCount": 360400,
+      "viewCount": 363246,
       "kind": "video"
     },
     {
@@ -1008,26 +1046,7 @@
       "athlete": null,
       "publishedAt": "2026-12-04T15:00:02.000Z",
       "durationSeconds": 531,
-      "viewCount": 30060,
-      "kind": "video"
-    },
-    {
-      "id": "b1q4x4TET00",
-      "videoId": "b1q4x4TET00",
-      "title": "I nearly didn’t upload this.",
-      "url": "https://www.youtube.com/watch?v=b1q4x4TET00",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-29T19:00:24.000Z",
-      "durationSeconds": 923,
-      "viewCount": 261759,
+      "viewCount": 30095,
       "kind": "video"
     },
     {
@@ -1046,7 +1065,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:26:50.000Z",
       "durationSeconds": 1525,
-      "viewCount": 2481,
+      "viewCount": 2487,
       "kind": "video"
     },
     {
@@ -1065,7 +1084,7 @@
       "athlete": null,
       "publishedAt": "2026-12-02T05:56:20.000Z",
       "durationSeconds": 585,
-      "viewCount": 10627,
+      "viewCount": 10638,
       "kind": "video"
     },
     {
@@ -1084,7 +1103,7 @@
       "athlete": null,
       "publishedAt": "2026-12-01T20:00:19.000Z",
       "durationSeconds": 709,
-      "viewCount": 394295,
+      "viewCount": 398039,
       "kind": "video"
     },
     {
@@ -1103,7 +1122,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T19:59:10.000Z",
       "durationSeconds": 1452,
-      "viewCount": 85578,
+      "viewCount": 85745,
       "kind": "video"
     },
     {
@@ -1122,26 +1141,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T09:18:23.000Z",
       "durationSeconds": 597,
-      "viewCount": 5593,
-      "kind": "video"
-    },
-    {
-      "id": "BMu4DO3jlIs",
-      "videoId": "BMu4DO3jlIs",
-      "title": "A Full Day of Hybrid Training | LIFT, RUN, SHOOT",
-      "url": "https://www.youtube.com/watch?v=BMu4DO3jlIs",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Nick Bare",
-        "slug": "nick-bare",
-        "handle": "NickBareFitness",
-        "url": "https://www.youtube.com/@NickBareFitness",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-07T13:58:01.000Z",
-      "durationSeconds": 1686,
-      "viewCount": 634742,
+      "viewCount": 5605,
       "kind": "video"
     },
     {
@@ -1160,7 +1160,7 @@
       "athlete": null,
       "publishedAt": "2026-11-14T21:30:10.000Z",
       "durationSeconds": 513,
-      "viewCount": 25498,
+      "viewCount": 25540,
       "kind": "video"
     },
     {
@@ -1179,7 +1179,7 @@
       "athlete": null,
       "publishedAt": "2026-10-13T22:39:29.000Z",
       "durationSeconds": 1723,
-      "viewCount": 570562,
+      "viewCount": 571816,
       "kind": "video"
     },
     {
@@ -1198,7 +1198,7 @@
       "athlete": null,
       "publishedAt": "2026-10-28T00:06:40.000Z",
       "durationSeconds": 818,
-      "viewCount": 21832,
+      "viewCount": 21842,
       "kind": "video"
     },
     {
@@ -1217,7 +1217,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T00:05:49.000Z",
       "durationSeconds": 734,
-      "viewCount": 12506,
+      "viewCount": 12514,
       "kind": "video"
     },
     {
@@ -1236,7 +1236,7 @@
       "athlete": null,
       "publishedAt": "2026-10-03T15:31:22.000Z",
       "durationSeconds": 923,
-      "viewCount": 74122,
+      "viewCount": 74151,
       "kind": "video"
     },
     {
@@ -1255,7 +1255,7 @@
       "athlete": null,
       "publishedAt": "2026-06-22T04:27:00.000Z",
       "durationSeconds": 22221,
-      "viewCount": 11102,
+      "viewCount": 11103,
       "kind": "video"
     },
     {
@@ -1293,7 +1293,7 @@
       "athlete": null,
       "publishedAt": "2025-09-19T15:05:04.000Z",
       "durationSeconds": 1303,
-      "viewCount": 48041,
+      "viewCount": 48055,
       "kind": "video"
     },
     {
@@ -1312,7 +1312,7 @@
       "athlete": null,
       "publishedAt": "2025-10-23T20:43:51.000Z",
       "durationSeconds": 1208,
-      "viewCount": 126172,
+      "viewCount": 126243,
       "kind": "video"
     },
     {
@@ -1331,7 +1331,45 @@
       "athlete": null,
       "publishedAt": "2025-08-08T21:00:29.000Z",
       "durationSeconds": 1244,
-      "viewCount": 342300,
+      "viewCount": 342754,
+      "kind": "video"
+    },
+    {
+      "id": "b1q4x4TET00",
+      "videoId": "b1q4x4TET00",
+      "title": "I nearly didn’t upload this.",
+      "url": "https://www.youtube.com/watch?v=b1q4x4TET00",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Phily Bowden",
+        "slug": "phily-bowden",
+        "handle": "philybowden",
+        "url": "https://www.youtube.com/@philybowden",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-29T19:00:24.000Z",
+      "durationSeconds": 923,
+      "viewCount": 262222,
+      "kind": "video"
+    },
+    {
+      "id": "BMu4DO3jlIs",
+      "videoId": "BMu4DO3jlIs",
+      "title": "A Full Day of Hybrid Training | LIFT, RUN, SHOOT",
+      "url": "https://www.youtube.com/watch?v=BMu4DO3jlIs",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Nick Bare",
+        "slug": "nick-bare",
+        "handle": "NickBareFitness",
+        "url": "https://www.youtube.com/@NickBareFitness",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-07T13:58:01.000Z",
+      "durationSeconds": 1686,
+      "viewCount": 639929,
       "kind": "video"
     },
     {
@@ -1350,7 +1388,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T20:02:17.000Z",
       "durationSeconds": 4436,
-      "viewCount": 48912,
+      "viewCount": 50944,
       "kind": "video"
     },
     {
@@ -1369,7 +1407,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T20:08:03.000Z",
       "durationSeconds": 1425,
-      "viewCount": 68912,
+      "viewCount": 69017,
       "kind": "video"
     },
     {
@@ -1388,7 +1426,7 @@
       "athlete": null,
       "publishedAt": "2026-12-03T19:00:14.000Z",
       "durationSeconds": 970,
-      "viewCount": 151650,
+      "viewCount": 151881,
       "kind": "video"
     },
     {
@@ -1407,7 +1445,7 @@
       "athlete": null,
       "publishedAt": "2026-11-13T01:01:04.000Z",
       "durationSeconds": 1466,
-      "viewCount": 97252,
+      "viewCount": 97363,
       "kind": "video"
     },
     {
@@ -1426,7 +1464,7 @@
       "athlete": null,
       "publishedAt": "2026-05-29T15:42:53.000Z",
       "durationSeconds": 903,
-      "viewCount": 23354,
+      "viewCount": 23396,
       "kind": "video"
     },
     {
@@ -1445,7 +1483,7 @@
       "athlete": null,
       "publishedAt": "2026-12-03T16:00:09.000Z",
       "durationSeconds": 854,
-      "viewCount": 93716,
+      "viewCount": 94612,
       "kind": "video"
     },
     {
@@ -1464,7 +1502,7 @@
       "athlete": null,
       "publishedAt": "2026-10-26T19:53:20.000Z",
       "durationSeconds": 3650,
-      "viewCount": 114828,
+      "viewCount": 115214,
       "kind": "video"
     },
     {
@@ -1483,26 +1521,7 @@
       "athlete": null,
       "publishedAt": "2026-11-26T14:23:10.000Z",
       "durationSeconds": 935,
-      "viewCount": 40584,
-      "kind": "video"
-    },
-    {
-      "id": "D0wX8h5Y4oo",
-      "videoId": "D0wX8h5Y4oo",
-      "title": "17th at New York City Marathon: What You Didn’t See",
-      "url": "https://www.youtube.com/watch?v=D0wX8h5Y4oo",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-22T19:00:02.000Z",
-      "durationSeconds": 1837,
-      "viewCount": 256304,
+      "viewCount": 40607,
       "kind": "video"
     },
     {
@@ -1521,7 +1540,7 @@
       "athlete": null,
       "publishedAt": "2026-11-16T01:27:37.000Z",
       "durationSeconds": 1143,
-      "viewCount": 2762,
+      "viewCount": 2764,
       "kind": "video"
     },
     {
@@ -1540,7 +1559,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T17:19:35.000Z",
       "durationSeconds": 773,
-      "viewCount": 12730,
+      "viewCount": 12737,
       "kind": "video"
     },
     {
@@ -1559,7 +1578,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:11:04.000Z",
       "durationSeconds": 831,
-      "viewCount": 236253,
+      "viewCount": 242838,
       "kind": "video"
     },
     {
@@ -1578,7 +1597,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T14:05:02.000Z",
       "durationSeconds": 1314,
-      "viewCount": 46313,
+      "viewCount": 46380,
       "kind": "video"
     },
     {
@@ -1597,26 +1616,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T16:27:51.000Z",
       "durationSeconds": 671,
-      "viewCount": 9966,
-      "kind": "video"
-    },
-    {
-      "id": "A-SwQe38nng",
-      "videoId": "A-SwQe38nng",
-      "title": "I Invited 200 People To Run My Ultra Course At Bare Ranch",
-      "url": "https://www.youtube.com/watch?v=A-SwQe38nng",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Nick Bare",
-        "slug": "nick-bare",
-        "handle": "NickBareFitness",
-        "url": "https://www.youtube.com/@NickBareFitness",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-30T13:00:33.000Z",
-      "durationSeconds": 1313,
-      "viewCount": 105559,
+      "viewCount": 9971,
       "kind": "video"
     },
     {
@@ -1635,7 +1635,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T22:00:13.000Z",
       "durationSeconds": 345,
-      "viewCount": 94952,
+      "viewCount": 95001,
       "kind": "video"
     },
     {
@@ -1654,7 +1654,7 @@
       "athlete": null,
       "publishedAt": "2026-10-10T07:44:26.000Z",
       "durationSeconds": 2054,
-      "viewCount": 38921,
+      "viewCount": 38959,
       "kind": "video"
     },
     {
@@ -1673,7 +1673,7 @@
       "athlete": null,
       "publishedAt": "2026-09-14T17:01:16.000Z",
       "durationSeconds": 894,
-      "viewCount": 24186,
+      "viewCount": 24196,
       "kind": "video"
     },
     {
@@ -1692,7 +1692,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T02:05:20.000Z",
       "durationSeconds": 670,
-      "viewCount": 11993,
+      "viewCount": 12000,
       "kind": "video"
     },
     {
@@ -1711,7 +1711,7 @@
       "athlete": null,
       "publishedAt": "2026-09-26T18:27:47.000Z",
       "durationSeconds": 633,
-      "viewCount": 59691,
+      "viewCount": 59706,
       "kind": "video"
     },
     {
@@ -1730,7 +1730,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T04:44:58.000Z",
       "durationSeconds": 16082,
-      "viewCount": 5437,
+      "viewCount": 5438,
       "kind": "video"
     },
     {
@@ -1768,7 +1768,7 @@
       "athlete": null,
       "publishedAt": "2025-06-28T00:42:42.000Z",
       "durationSeconds": 426,
-      "viewCount": 29141,
+      "viewCount": 29144,
       "kind": "video"
     },
     {
@@ -1787,7 +1787,45 @@
       "athlete": null,
       "publishedAt": "2025-09-03T17:13:31.000Z",
       "durationSeconds": 934,
-      "viewCount": 268452,
+      "viewCount": 268607,
+      "kind": "video"
+    },
+    {
+      "id": "D0wX8h5Y4oo",
+      "videoId": "D0wX8h5Y4oo",
+      "title": "17th at New York City Marathon: What You Didn’t See",
+      "url": "https://www.youtube.com/watch?v=D0wX8h5Y4oo",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Phily Bowden",
+        "slug": "phily-bowden",
+        "handle": "philybowden",
+        "url": "https://www.youtube.com/@philybowden",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-22T19:00:02.000Z",
+      "durationSeconds": 1837,
+      "viewCount": 256751,
+      "kind": "video"
+    },
+    {
+      "id": "A-SwQe38nng",
+      "videoId": "A-SwQe38nng",
+      "title": "I Invited 200 People To Run My Ultra Course At Bare Ranch",
+      "url": "https://www.youtube.com/watch?v=A-SwQe38nng",
+      "discipline": "Trail",
+      "creator": {
+        "name": "Nick Bare",
+        "slug": "nick-bare",
+        "handle": "NickBareFitness",
+        "url": "https://www.youtube.com/@NickBareFitness",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-30T13:00:33.000Z",
+      "durationSeconds": 1313,
+      "viewCount": 105712,
       "kind": "video"
     },
     {
@@ -1806,7 +1844,7 @@
       "athlete": null,
       "publishedAt": "2026-12-08T15:29:25.000Z",
       "durationSeconds": 758,
-      "viewCount": 49739,
+      "viewCount": 50322,
       "kind": "video"
     },
     {
@@ -1825,7 +1863,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T16:36:15.000Z",
       "durationSeconds": 1521,
-      "viewCount": 356866,
+      "viewCount": 357476,
       "kind": "video"
     },
     {
@@ -1844,7 +1882,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T19:30:00.000Z",
       "durationSeconds": 925,
-      "viewCount": 120556,
+      "viewCount": 120720,
       "kind": "video"
     },
     {
@@ -1863,7 +1901,7 @@
       "athlete": null,
       "publishedAt": "2026-10-31T20:00:32.000Z",
       "durationSeconds": 1867,
-      "viewCount": 133114,
+      "viewCount": 133210,
       "kind": "video"
     },
     {
@@ -1882,7 +1920,7 @@
       "athlete": null,
       "publishedAt": "2026-01-23T19:01:28.000Z",
       "durationSeconds": 735,
-      "viewCount": 61453,
+      "viewCount": 61526,
       "kind": "video"
     },
     {
@@ -1901,7 +1939,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:00:08.000Z",
       "durationSeconds": 1098,
-      "viewCount": 41200,
+      "viewCount": 41283,
       "kind": "video"
     },
     {
@@ -1920,7 +1958,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T02:46:42.000Z",
       "durationSeconds": 1622,
-      "viewCount": 289602,
+      "viewCount": 290545,
       "kind": "video"
     },
     {
@@ -1939,26 +1977,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T14:00:29.000Z",
       "durationSeconds": 952,
-      "viewCount": 54416,
-      "kind": "video"
-    },
-    {
-      "id": "cU8qlyYGj6c",
-      "videoId": "cU8qlyYGj6c",
-      "title": "The Most Emotional Race of My Life - The New York City Marathon",
-      "url": "https://www.youtube.com/watch?v=cU8qlyYGj6c",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-12T18:00:07.000Z",
-      "durationSeconds": 2122,
-      "viewCount": 355416,
+      "viewCount": 54454,
       "kind": "video"
     },
     {
@@ -1977,7 +1996,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T16:01:17.000Z",
       "durationSeconds": 383,
-      "viewCount": 7277,
+      "viewCount": 7279,
       "kind": "video"
     },
     {
@@ -1996,7 +2015,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T04:50:41.000Z",
       "durationSeconds": 803,
-      "viewCount": 33975,
+      "viewCount": 33981,
       "kind": "video"
     },
     {
@@ -2015,7 +2034,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T06:00:03.000Z",
       "durationSeconds": 1979,
-      "viewCount": 357950,
+      "viewCount": 362398,
       "kind": "video"
     },
     {
@@ -2034,7 +2053,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T16:26:49.000Z",
       "durationSeconds": 1590,
-      "viewCount": 70252,
+      "viewCount": 70314,
       "kind": "video"
     },
     {
@@ -2053,26 +2072,7 @@
       "athlete": null,
       "publishedAt": "2026-11-06T06:24:56.000Z",
       "durationSeconds": 397,
-      "viewCount": 3340,
-      "kind": "video"
-    },
-    {
-      "id": "ccK4jJaMjUk",
-      "videoId": "ccK4jJaMjUk",
-      "title": "A Full Hybrid Training Workout | 4 Weeks Out From Hyrox Dallas",
-      "url": "https://www.youtube.com/watch?v=ccK4jJaMjUk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Nick Bare",
-        "slug": "nick-bare",
-        "handle": "NickBareFitness",
-        "url": "https://www.youtube.com/@NickBareFitness",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-23T13:00:06.000Z",
-      "durationSeconds": 1579,
-      "viewCount": 203431,
+      "viewCount": 3343,
       "kind": "video"
     },
     {
@@ -2091,7 +2091,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T20:45:11.000Z",
       "durationSeconds": 747,
-      "viewCount": 88702,
+      "viewCount": 88750,
       "kind": "video"
     },
     {
@@ -2110,7 +2110,7 @@
       "athlete": null,
       "publishedAt": "2026-10-07T05:36:13.000Z",
       "durationSeconds": 1454,
-      "viewCount": 37484,
+      "viewCount": 37532,
       "kind": "video"
     },
     {
@@ -2129,7 +2129,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T21:06:57.000Z",
       "durationSeconds": 950,
-      "viewCount": 10866,
+      "viewCount": 10869,
       "kind": "video"
     },
     {
@@ -2148,7 +2148,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T03:03:04.000Z",
       "durationSeconds": 1100,
-      "viewCount": 15718,
+      "viewCount": 15734,
       "kind": "video"
     },
     {
@@ -2167,7 +2167,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T17:28:18.000Z",
       "durationSeconds": 1124,
-      "viewCount": 92224,
+      "viewCount": 92242,
       "kind": "video"
     },
     {
@@ -2224,7 +2224,7 @@
       "athlete": null,
       "publishedAt": "2025-02-26T15:14:48.000Z",
       "durationSeconds": 517,
-      "viewCount": 18821,
+      "viewCount": 18823,
       "kind": "video"
     },
     {
@@ -2243,7 +2243,45 @@
       "athlete": null,
       "publishedAt": "2025-06-13T16:41:11.000Z",
       "durationSeconds": 860,
-      "viewCount": 121365,
+      "viewCount": 121408,
+      "kind": "video"
+    },
+    {
+      "id": "cU8qlyYGj6c",
+      "videoId": "cU8qlyYGj6c",
+      "title": "The Most Emotional Race of My Life - The New York City Marathon",
+      "url": "https://www.youtube.com/watch?v=cU8qlyYGj6c",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Phily Bowden",
+        "slug": "phily-bowden",
+        "handle": "philybowden",
+        "url": "https://www.youtube.com/@philybowden",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-12T18:00:07.000Z",
+      "durationSeconds": 2122,
+      "viewCount": 355735,
+      "kind": "video"
+    },
+    {
+      "id": "ccK4jJaMjUk",
+      "videoId": "ccK4jJaMjUk",
+      "title": "A Full Hybrid Training Workout | 4 Weeks Out From Hyrox Dallas",
+      "url": "https://www.youtube.com/watch?v=ccK4jJaMjUk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Nick Bare",
+        "slug": "nick-bare",
+        "handle": "NickBareFitness",
+        "url": "https://www.youtube.com/@NickBareFitness",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-23T13:00:06.000Z",
+      "durationSeconds": 1579,
+      "viewCount": 203843,
       "kind": "video"
     },
     {
@@ -2262,7 +2300,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T16:43:17.000Z",
       "durationSeconds": 2056,
-      "viewCount": 26430,
+      "viewCount": 26585,
       "kind": "video"
     },
     {
@@ -2281,7 +2319,7 @@
       "athlete": null,
       "publishedAt": "2026-10-06T12:00:47.000Z",
       "durationSeconds": 1954,
-      "viewCount": 74527,
+      "viewCount": 74592,
       "kind": "video"
     },
     {
@@ -2300,7 +2338,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T00:54:43.000Z",
       "durationSeconds": 1886,
-      "viewCount": 259023,
+      "viewCount": 259111,
       "kind": "video"
     },
     {
@@ -2319,7 +2357,7 @@
       "athlete": null,
       "publishedAt": "2025-10-07T23:55:07.000Z",
       "durationSeconds": 773,
-      "viewCount": 14919,
+      "viewCount": 14926,
       "kind": "video"
     },
     {
@@ -2338,7 +2376,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T16:00:30.000Z",
       "durationSeconds": 1195,
-      "viewCount": 59466,
+      "viewCount": 59545,
       "kind": "video"
     },
     {
@@ -2357,7 +2395,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T19:14:55.000Z",
       "durationSeconds": 3717,
-      "viewCount": 156733,
+      "viewCount": 156987,
       "kind": "video"
     },
     {
@@ -2376,26 +2414,7 @@
       "athlete": null,
       "publishedAt": "2026-11-02T01:00:06.000Z",
       "durationSeconds": 1644,
-      "viewCount": 39893,
-      "kind": "video"
-    },
-    {
-      "id": "RKYcssfPOEY",
-      "videoId": "RKYcssfPOEY",
-      "title": "My New York City Marathon Goals",
-      "url": "https://www.youtube.com/watch?v=RKYcssfPOEY",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-31T17:00:13.000Z",
-      "durationSeconds": 659,
-      "viewCount": 186565,
+      "viewCount": 39906,
       "kind": "video"
     },
     {
@@ -2414,7 +2433,7 @@
       "athlete": null,
       "publishedAt": "2026-10-04T20:14:18.000Z",
       "durationSeconds": 605,
-      "viewCount": 6270,
+      "viewCount": 6271,
       "kind": "video"
     },
     {
@@ -2433,7 +2452,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T06:59:46.000Z",
       "durationSeconds": 662,
-      "viewCount": 21351,
+      "viewCount": 21352,
       "kind": "video"
     },
     {
@@ -2452,7 +2471,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T17:00:26.000Z",
       "durationSeconds": 724,
-      "viewCount": 151520,
+      "viewCount": 152367,
       "kind": "video"
     },
     {
@@ -2471,7 +2490,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:41:18.000Z",
       "durationSeconds": 1702,
-      "viewCount": 45633,
+      "viewCount": 45661,
       "kind": "video"
     },
     {
@@ -2490,7 +2509,7 @@
       "athlete": null,
       "publishedAt": "2026-11-03T21:34:03.000Z",
       "durationSeconds": 694,
-      "viewCount": 15819,
+      "viewCount": 15821,
       "kind": "video"
     },
     {
@@ -2509,7 +2528,7 @@
       "athlete": null,
       "publishedAt": "2026-09-25T22:30:06.000Z",
       "durationSeconds": 309,
-      "viewCount": 894928,
+      "viewCount": 896047,
       "kind": "video"
     },
     {
@@ -2528,7 +2547,7 @@
       "athlete": null,
       "publishedAt": "2026-09-30T07:08:32.000Z",
       "durationSeconds": 979,
-      "viewCount": 33174,
+      "viewCount": 33215,
       "kind": "video"
     },
     {
@@ -2547,7 +2566,7 @@
       "athlete": null,
       "publishedAt": "2026-07-25T19:57:10.000Z",
       "durationSeconds": 957,
-      "viewCount": 12442,
+      "viewCount": 12451,
       "kind": "video"
     },
     {
@@ -2566,7 +2585,7 @@
       "athlete": null,
       "publishedAt": "2026-08-21T21:59:57.000Z",
       "durationSeconds": 583,
-      "viewCount": 8899,
+      "viewCount": 8901,
       "kind": "video"
     },
     {
@@ -2585,7 +2604,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T16:44:30.000Z",
       "durationSeconds": 1110,
-      "viewCount": 66914,
+      "viewCount": 66946,
       "kind": "video"
     },
     {
@@ -2604,7 +2623,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:35:39.000Z",
       "durationSeconds": 348,
-      "viewCount": 1537,
+      "viewCount": 1543,
       "kind": "video"
     },
     {
@@ -2642,7 +2661,26 @@
       "athlete": null,
       "publishedAt": "2025-04-21T16:39:16.000Z",
       "durationSeconds": 947,
-      "viewCount": 313629,
+      "viewCount": 313843,
+      "kind": "video"
+    },
+    {
+      "id": "RKYcssfPOEY",
+      "videoId": "RKYcssfPOEY",
+      "title": "My New York City Marathon Goals",
+      "url": "https://www.youtube.com/watch?v=RKYcssfPOEY",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Phily Bowden",
+        "slug": "phily-bowden",
+        "handle": "philybowden",
+        "url": "https://www.youtube.com/@philybowden",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-31T17:00:13.000Z",
+      "durationSeconds": 659,
+      "viewCount": 186609,
       "kind": "video"
     },
     {
@@ -2661,7 +2699,7 @@
       "athlete": null,
       "publishedAt": "2026-12-02T14:00:05.000Z",
       "durationSeconds": 732,
-      "viewCount": 53325,
+      "viewCount": 53524,
       "kind": "video"
     },
     {
@@ -2680,7 +2718,7 @@
       "athlete": null,
       "publishedAt": "2026-09-16T16:53:34.000Z",
       "durationSeconds": 1396,
-      "viewCount": 46692,
+      "viewCount": 46724,
       "kind": "video"
     },
     {
@@ -2699,7 +2737,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T00:30:08.000Z",
       "durationSeconds": 2204,
-      "viewCount": 118177,
+      "viewCount": 118208,
       "kind": "video"
     },
     {
@@ -2718,7 +2756,7 @@
       "athlete": null,
       "publishedAt": "2025-09-05T21:51:40.000Z",
       "durationSeconds": 519,
-      "viewCount": 28057,
+      "viewCount": 28092,
       "kind": "video"
     },
     {
@@ -2737,7 +2775,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T16:00:20.000Z",
       "durationSeconds": 1205,
-      "viewCount": 49029,
+      "viewCount": 49052,
       "kind": "video"
     },
     {
@@ -2756,7 +2794,7 @@
       "athlete": null,
       "publishedAt": "2026-07-28T16:01:07.000Z",
       "durationSeconds": 364,
-      "viewCount": 25383,
+      "viewCount": 25524,
       "kind": "video"
     },
     {
@@ -2775,26 +2813,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T16:00:10.000Z",
       "durationSeconds": 1810,
-      "viewCount": 33966,
-      "kind": "video"
-    },
-    {
-      "id": "9VWI46vWMSg",
-      "videoId": "9VWI46vWMSg",
-      "title": "This Week Decides My New York Marathon",
-      "url": "https://www.youtube.com/watch?v=9VWI46vWMSg",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-25T19:00:20.000Z",
-      "durationSeconds": 1930,
-      "viewCount": 154136,
+      "viewCount": 33979,
       "kind": "video"
     },
     {
@@ -2832,7 +2851,7 @@
       "athlete": null,
       "publishedAt": "2026-08-27T02:11:28.000Z",
       "durationSeconds": 1191,
-      "viewCount": 47074,
+      "viewCount": 47098,
       "kind": "video"
     },
     {
@@ -2851,7 +2870,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T17:00:04.000Z",
       "durationSeconds": 924,
-      "viewCount": 200281,
+      "viewCount": 201327,
       "kind": "video"
     },
     {
@@ -2870,7 +2889,7 @@
       "athlete": null,
       "publishedAt": "2026-09-01T12:54:41.000Z",
       "durationSeconds": 940,
-      "viewCount": 80330,
+      "viewCount": 80375,
       "kind": "video"
     },
     {
@@ -2908,7 +2927,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T21:45:06.000Z",
       "durationSeconds": 739,
-      "viewCount": 116553,
+      "viewCount": 116618,
       "kind": "video"
     },
     {
@@ -2927,7 +2946,7 @@
       "athlete": null,
       "publishedAt": "2026-09-22T16:29:33.000Z",
       "durationSeconds": 706,
-      "viewCount": 31333,
+      "viewCount": 31361,
       "kind": "video"
     },
     {
@@ -2946,7 +2965,7 @@
       "athlete": null,
       "publishedAt": "2026-08-12T19:14:44.000Z",
       "durationSeconds": 509,
-      "viewCount": 6538,
+      "viewCount": 6540,
       "kind": "video"
     },
     {
@@ -2965,7 +2984,7 @@
       "athlete": null,
       "publishedAt": "2026-08-08T19:23:08.000Z",
       "durationSeconds": 1092,
-      "viewCount": 74784,
+      "viewCount": 74809,
       "kind": "video"
     },
     {
@@ -2984,7 +3003,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:26:44.000Z",
       "durationSeconds": 316,
-      "viewCount": 2480,
+      "viewCount": 2481,
       "kind": "video"
     },
     {
@@ -3022,7 +3041,26 @@
       "athlete": null,
       "publishedAt": "2025-03-21T16:00:06.000Z",
       "durationSeconds": 3149,
-      "viewCount": 2262586,
+      "viewCount": 2264918,
+      "kind": "video"
+    },
+    {
+      "id": "9VWI46vWMSg",
+      "videoId": "9VWI46vWMSg",
+      "title": "This Week Decides My New York Marathon",
+      "url": "https://www.youtube.com/watch?v=9VWI46vWMSg",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Phily Bowden",
+        "slug": "phily-bowden",
+        "handle": "philybowden",
+        "url": "https://www.youtube.com/@philybowden",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-25T19:00:20.000Z",
+      "durationSeconds": 1930,
+      "viewCount": 154207,
       "kind": "video"
     },
     {
@@ -3041,7 +3079,7 @@
       "athlete": null,
       "publishedAt": "2026-12-01T14:00:27.000Z",
       "durationSeconds": 881,
-      "viewCount": 88547,
+      "viewCount": 88918,
       "kind": "video"
     },
     {
@@ -3060,7 +3098,7 @@
       "athlete": null,
       "publishedAt": "2026-09-11T13:00:09.000Z",
       "durationSeconds": 1191,
-      "viewCount": 35125,
+      "viewCount": 35139,
       "kind": "video"
     },
     {
@@ -3079,7 +3117,7 @@
       "athlete": null,
       "publishedAt": "2026-09-17T01:30:25.000Z",
       "durationSeconds": 2018,
-      "viewCount": 103864,
+      "viewCount": 103889,
       "kind": "video"
     },
     {
@@ -3098,7 +3136,7 @@
       "athlete": null,
       "publishedAt": "2025-08-23T01:01:58.000Z",
       "durationSeconds": 496,
-      "viewCount": 22848,
+      "viewCount": 22856,
       "kind": "video"
     },
     {
@@ -3117,7 +3155,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T16:00:04.000Z",
       "durationSeconds": 1196,
-      "viewCount": 71636,
+      "viewCount": 71709,
       "kind": "video"
     },
     {
@@ -3136,7 +3174,7 @@
       "athlete": null,
       "publishedAt": "2026-07-18T15:45:00.000Z",
       "durationSeconds": 3212,
-      "viewCount": 97411,
+      "viewCount": 97696,
       "kind": "video"
     },
     {
@@ -3155,7 +3193,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T18:00:28.000Z",
       "durationSeconds": 1876,
-      "viewCount": 44822,
+      "viewCount": 44830,
       "kind": "video"
     },
     {
@@ -3174,7 +3212,7 @@
       "athlete": null,
       "publishedAt": "2026-09-20T18:21:24.000Z",
       "durationSeconds": 948,
-      "viewCount": 6996,
+      "viewCount": 7001,
       "kind": "video"
     },
     {
@@ -3193,7 +3231,7 @@
       "athlete": null,
       "publishedAt": "2026-08-20T03:19:14.000Z",
       "durationSeconds": 1245,
-      "viewCount": 27540,
+      "viewCount": 27568,
       "kind": "video"
     },
     {
@@ -3212,7 +3250,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T17:00:07.000Z",
       "durationSeconds": 605,
-      "viewCount": 1018344,
+      "viewCount": 1028937,
       "kind": "video"
     },
     {
@@ -3231,7 +3269,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T17:39:16.000Z",
       "durationSeconds": 1222,
-      "viewCount": 51149,
+      "viewCount": 51213,
       "kind": "video"
     },
     {
@@ -3250,7 +3288,7 @@
       "athlete": null,
       "publishedAt": "2026-08-14T15:00:06.000Z",
       "durationSeconds": 1175,
-      "viewCount": 568418,
+      "viewCount": 569432,
       "kind": "video"
     },
     {
@@ -3269,7 +3307,7 @@
       "athlete": null,
       "publishedAt": "2026-09-12T22:23:02.000Z",
       "durationSeconds": 1002,
-      "viewCount": 40849,
+      "viewCount": 40872,
       "kind": "video"
     },
     {
@@ -3288,7 +3326,7 @@
       "athlete": null,
       "publishedAt": "2026-07-20T21:48:31.000Z",
       "durationSeconds": 888,
-      "viewCount": 8905,
+      "viewCount": 8913,
       "kind": "video"
     },
     {
@@ -3307,7 +3345,7 @@
       "athlete": null,
       "publishedAt": "2026-04-25T15:39:20.000Z",
       "durationSeconds": 1376,
-      "viewCount": 60945,
+      "viewCount": 60967,
       "kind": "video"
     },
     {
@@ -3364,7 +3402,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T21:17:40.000Z",
       "durationSeconds": 1374,
-      "viewCount": 32658,
+      "viewCount": 32682,
       "kind": "video"
     },
     {
@@ -3383,7 +3421,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T13:00:40.000Z",
       "durationSeconds": 1327,
-      "viewCount": 44951,
+      "viewCount": 44965,
       "kind": "video"
     },
     {
@@ -3402,7 +3440,7 @@
       "athlete": null,
       "publishedAt": "2026-09-03T01:00:30.000Z",
       "durationSeconds": 1759,
-      "viewCount": 164089,
+      "viewCount": 164104,
       "kind": "video"
     },
     {
@@ -3421,7 +3459,7 @@
       "athlete": null,
       "publishedAt": "2025-08-08T23:25:12.000Z",
       "durationSeconds": 592,
-      "viewCount": 23394,
+      "viewCount": 23403,
       "kind": "video"
     },
     {
@@ -3440,7 +3478,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T16:00:04.000Z",
       "durationSeconds": 909,
-      "viewCount": 74631,
+      "viewCount": 74682,
       "kind": "video"
     },
     {
@@ -3459,7 +3497,7 @@
       "athlete": null,
       "publishedAt": "2026-07-13T16:00:25.000Z",
       "durationSeconds": 746,
-      "viewCount": 81754,
+      "viewCount": 81918,
       "kind": "video"
     },
     {
@@ -3478,7 +3516,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:51:38.000Z",
       "durationSeconds": 526,
-      "viewCount": 6021,
+      "viewCount": 6022,
       "kind": "video"
     },
     {
@@ -3497,7 +3535,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T10:16:48.000Z",
       "durationSeconds": 1450,
-      "viewCount": 8010,
+      "viewCount": 8012,
       "kind": "video"
     },
     {
@@ -3516,7 +3554,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T17:00:31.000Z",
       "durationSeconds": 1231,
-      "viewCount": 205298,
+      "viewCount": 206687,
       "kind": "video"
     },
     {
@@ -3535,7 +3573,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T07:59:54.000Z",
       "durationSeconds": 1067,
-      "viewCount": 38508,
+      "viewCount": 38534,
       "kind": "video"
     },
     {
@@ -3554,7 +3592,7 @@
       "athlete": null,
       "publishedAt": "2026-07-17T20:00:25.000Z",
       "durationSeconds": 262,
-      "viewCount": 224645,
+      "viewCount": 225230,
       "kind": "video"
     },
     {
@@ -3573,7 +3611,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T08:09:35.000Z",
       "durationSeconds": 1546,
-      "viewCount": 44498,
+      "viewCount": 44558,
       "kind": "video"
     },
     {
@@ -3611,7 +3649,7 @@
       "athlete": null,
       "publishedAt": "2026-04-18T15:42:32.000Z",
       "durationSeconds": 1163,
-      "viewCount": 79301,
+      "viewCount": 79350,
       "kind": "video"
     },
     {
@@ -3630,7 +3668,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:12:22.000Z",
       "durationSeconds": 897,
-      "viewCount": 9299,
+      "viewCount": 9302,
       "kind": "video"
     },
     {
@@ -3668,7 +3706,7 @@
       "athlete": null,
       "publishedAt": "2026-11-25T12:56:55.000Z",
       "durationSeconds": 890,
-      "viewCount": 63056,
+      "viewCount": 63512,
       "kind": "video"
     },
     {
@@ -3687,7 +3725,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T12:45:15.000Z",
       "durationSeconds": 2221,
-      "viewCount": 47701,
+      "viewCount": 47716,
       "kind": "video"
     },
     {
@@ -3706,7 +3744,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T00:45:34.000Z",
       "durationSeconds": 1629,
-      "viewCount": 94366,
+      "viewCount": 94386,
       "kind": "video"
     },
     {
@@ -3725,7 +3763,7 @@
       "athlete": null,
       "publishedAt": "2025-07-25T22:28:28.000Z",
       "durationSeconds": 668,
-      "viewCount": 24987,
+      "viewCount": 25006,
       "kind": "video"
     },
     {
@@ -3744,7 +3782,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T15:00:06.000Z",
       "durationSeconds": 1127,
-      "viewCount": 97121,
+      "viewCount": 97150,
       "kind": "video"
     },
     {
@@ -3782,7 +3820,7 @@
       "athlete": null,
       "publishedAt": "2026-07-03T00:44:43.000Z",
       "durationSeconds": 1528,
-      "viewCount": 9022,
+      "viewCount": 9024,
       "kind": "video"
     },
     {
@@ -3801,7 +3839,7 @@
       "athlete": null,
       "publishedAt": "2026-11-04T17:00:21.000Z",
       "durationSeconds": 792,
-      "viewCount": 229616,
+      "viewCount": 230311,
       "kind": "video"
     },
     {
@@ -3820,7 +3858,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T15:51:06.000Z",
       "durationSeconds": 1041,
-      "viewCount": 36801,
+      "viewCount": 36822,
       "kind": "video"
     },
     {
@@ -3839,7 +3877,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T21:30:06.000Z",
       "durationSeconds": 273,
-      "viewCount": 35268,
+      "viewCount": 35290,
       "kind": "video"
     },
     {
@@ -3858,7 +3896,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T15:21:01.000Z",
       "durationSeconds": 1980,
-      "viewCount": 28873,
+      "viewCount": 28910,
       "kind": "video"
     },
     {
@@ -3896,7 +3934,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T18:10:11.000Z",
       "durationSeconds": 1215,
-      "viewCount": 94383,
+      "viewCount": 94411,
       "kind": "video"
     },
     {
@@ -3934,7 +3972,7 @@
       "athlete": null,
       "publishedAt": "2026-11-23T12:00:34.000Z",
       "durationSeconds": 1357,
-      "viewCount": 29818,
+      "viewCount": 29879,
       "kind": "video"
     },
     {
@@ -3953,7 +3991,7 @@
       "athlete": null,
       "publishedAt": "2026-08-17T16:15:39.000Z",
       "durationSeconds": 146,
-      "viewCount": 52357,
+      "viewCount": 52382,
       "kind": "video"
     },
     {
@@ -3972,7 +4010,7 @@
       "athlete": null,
       "publishedAt": "2026-08-07T02:21:01.000Z",
       "durationSeconds": 1305,
-      "viewCount": 48818,
+      "viewCount": 48828,
       "kind": "video"
     },
     {
@@ -3991,7 +4029,7 @@
       "athlete": null,
       "publishedAt": "2025-07-11T21:14:58.000Z",
       "durationSeconds": 641,
-      "viewCount": 21991,
+      "viewCount": 21996,
       "kind": "video"
     },
     {
@@ -4010,7 +4048,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T16:01:46.000Z",
       "durationSeconds": 1057,
-      "viewCount": 85465,
+      "viewCount": 85774,
       "kind": "video"
     },
     {
@@ -4029,7 +4067,7 @@
       "athlete": null,
       "publishedAt": "2026-09-06T16:38:47.000Z",
       "durationSeconds": 865,
-      "viewCount": 7004,
+      "viewCount": 7006,
       "kind": "video"
     },
     {
@@ -4048,7 +4086,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T17:00:22.000Z",
       "durationSeconds": 891,
-      "viewCount": 165219,
+      "viewCount": 165373,
       "kind": "video"
     },
     {
@@ -4067,7 +4105,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T18:15:06.000Z",
       "durationSeconds": 422,
-      "viewCount": 78083,
+      "viewCount": 78168,
       "kind": "video"
     },
     {
@@ -4086,7 +4124,7 @@
       "athlete": null,
       "publishedAt": "2026-06-06T09:00:17.000Z",
       "durationSeconds": 1144,
-      "viewCount": 17049,
+      "viewCount": 17061,
       "kind": "video"
     },
     {
@@ -4105,7 +4143,7 @@
       "athlete": null,
       "publishedAt": "2026-04-11T14:04:37.000Z",
       "durationSeconds": 791,
-      "viewCount": 4825,
+      "viewCount": 4827,
       "kind": "video"
     },
     {
@@ -4124,7 +4162,7 @@
       "athlete": null,
       "publishedAt": "2026-03-21T17:11:32.000Z",
       "durationSeconds": 934,
-      "viewCount": 110165,
+      "viewCount": 110205,
       "kind": "video"
     },
     {
@@ -4162,7 +4200,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T16:04:26.000Z",
       "durationSeconds": 802,
-      "viewCount": 112121,
+      "viewCount": 112231,
       "kind": "video"
     },
     {
@@ -4181,7 +4219,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T13:28:02.000Z",
       "durationSeconds": 1442,
-      "viewCount": 27070,
+      "viewCount": 27085,
       "kind": "video"
     },
     {
@@ -4200,7 +4238,7 @@
       "athlete": null,
       "publishedAt": "2025-06-27T21:29:23.000Z",
       "durationSeconds": 683,
-      "viewCount": 46065,
+      "viewCount": 46105,
       "kind": "video"
     },
     {
@@ -4219,7 +4257,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T15:00:07.000Z",
       "durationSeconds": 980,
-      "viewCount": 290559,
+      "viewCount": 292384,
       "kind": "video"
     },
     {
@@ -4238,7 +4276,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T15:04:10.000Z",
       "durationSeconds": 377,
-      "viewCount": 12352,
+      "viewCount": 12354,
       "kind": "video"
     },
     {
@@ -4257,7 +4295,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T17:00:10.000Z",
       "durationSeconds": 892,
-      "viewCount": 182422,
+      "viewCount": 183155,
       "kind": "video"
     },
     {
@@ -4276,7 +4314,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T18:00:06.000Z",
       "durationSeconds": 812,
-      "viewCount": 80220,
+      "viewCount": 80309,
       "kind": "video"
     },
     {
@@ -4295,7 +4333,7 @@
       "athlete": null,
       "publishedAt": "2026-03-15T13:57:48.000Z",
       "durationSeconds": 715,
-      "viewCount": 47507,
+      "viewCount": 47599,
       "kind": "video"
     },
     {
@@ -4314,7 +4352,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T15:38:34.000Z",
       "durationSeconds": 882,
-      "viewCount": 6890,
+      "viewCount": 6896,
       "kind": "video"
     },
     {
@@ -4333,7 +4371,7 @@
       "athlete": null,
       "publishedAt": "2025-11-15T18:46:02.000Z",
       "durationSeconds": 1060,
-      "viewCount": 60912,
+      "viewCount": 60913,
       "kind": "video"
     },
     {
@@ -4371,7 +4409,7 @@
       "athlete": null,
       "publishedAt": "2026-11-18T15:49:47.000Z",
       "durationSeconds": 1388,
-      "viewCount": 32977,
+      "viewCount": 32998,
       "kind": "video"
     },
     {
@@ -4390,7 +4428,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T16:46:39.000Z",
       "durationSeconds": 1112,
-      "viewCount": 33681,
+      "viewCount": 33713,
       "kind": "video"
     },
     {
@@ -4409,7 +4447,7 @@
       "athlete": null,
       "publishedAt": "2025-06-13T19:51:09.000Z",
       "durationSeconds": 642,
-      "viewCount": 28096,
+      "viewCount": 28099,
       "kind": "video"
     },
     {
@@ -4428,7 +4466,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T18:10:30.000Z",
       "durationSeconds": 1134,
-      "viewCount": 119997,
+      "viewCount": 120159,
       "kind": "video"
     },
     {
@@ -4447,7 +4485,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T18:00:06.000Z",
       "durationSeconds": 567,
-      "viewCount": 43611,
+      "viewCount": 43630,
       "kind": "video"
     },
     {
@@ -4466,7 +4504,7 @@
       "athlete": null,
       "publishedAt": "2026-03-07T13:19:45.000Z",
       "durationSeconds": 834,
-      "viewCount": 15023,
+      "viewCount": 15040,
       "kind": "video"
     },
     {
@@ -4485,7 +4523,7 @@
       "athlete": null,
       "publishedAt": "2025-09-20T16:46:24.000Z",
       "durationSeconds": 1074,
-      "viewCount": 67215,
+      "viewCount": 67224,
       "kind": "video"
     },
     {
