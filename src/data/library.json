@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:27:12.875Z",
+  "generatedAt": "2026-12-25T13:24:55.781Z",
   "source": "youtube:data-api-v3",
   "runId": null,
   "quotaUnits": 80,
@@ -42,7 +42,7 @@
       "description": "Just running around the world. ",
       "avatar": "https://yt3.ggpht.com/PHy-OUtm6Sznye8_V-XEDcXooiDP-IS391OqG8MsEH_dNfQ8pBSwy6DppZQR9HQDOgbsnXIfUA=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 918000,
-      "videoCount": 773,
+      "videoCount": 774,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -125,8 +125,8 @@
       "url": "https://www.youtube.com/@philybowden",
       "description": "I'm making videos about my journey as a professional marathon runner, with my partner in crime and partner in life, otherwise known as @DanielMoves\n\nI keep it 100% real on here, what you see is what you get, and I'm here to take you on the ride wherever it takes me: highs, lows and parts not mentionable at the dinner table all included.\n\n@lululemon Athlete\n\nLOVE THE GRIND!\n",
       "avatar": "https://yt3.ggpht.com/2DbXzcidcP1Edmz9hxFCSN8eXOwI51hSYMrY31i-RErhXKqOTASWMOIijVEsRgpJhIO8VMWA=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 231000,
-      "videoCount": 418,
+      "subscriberCount": 232000,
+      "videoCount": 419,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -307,7 +307,7 @@
       "url": "https://www.youtube.com/channel/UCm3ERqka5Tzpzdki3RAmKiQ",
       "description": "Mile World Record Holder | 222\nWorld Champion & Olympic Medalist",
       "avatar": "https://yt3.ggpht.com/k0VaGSjJwQfANf-bwiWh386WDHqjgrZZ0kM91wVaJTFQJrC9FCUyQIlaB4AQdKmbfd6UYfIc0A=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 34500,
+      "subscriberCount": 34600,
       "videoCount": 155,
       "kind": "athlete",
       "claimState": "unclaimed"
@@ -400,7 +400,7 @@
       "athlete": null,
       "publishedAt": "2026-12-23T12:30:25.000Z",
       "durationSeconds": 821,
-      "viewCount": 1302,
+      "viewCount": 43334,
       "kind": "video"
     },
     {
@@ -419,7 +419,7 @@
       "athlete": null,
       "publishedAt": "2026-12-23T09:05:23.000Z",
       "durationSeconds": 1159,
-      "viewCount": 4652,
+      "viewCount": 32344,
       "kind": "video"
     },
     {
@@ -438,7 +438,7 @@
       "athlete": null,
       "publishedAt": "2026-12-21T19:00:05.000Z",
       "durationSeconds": 828,
-      "viewCount": 129121,
+      "viewCount": 162010,
       "kind": "video"
     },
     {
@@ -457,7 +457,7 @@
       "athlete": null,
       "publishedAt": "2026-12-20T19:00:01.000Z",
       "durationSeconds": 863,
-      "viewCount": 136978,
+      "viewCount": 159757,
       "kind": "video"
     },
     {
@@ -476,7 +476,7 @@
       "athlete": null,
       "publishedAt": "2026-12-20T16:00:22.000Z",
       "durationSeconds": 1265,
-      "viewCount": 41156,
+      "viewCount": 45377,
       "kind": "video"
     },
     {
@@ -495,7 +495,7 @@
       "athlete": null,
       "publishedAt": "2026-12-20T15:14:46.000Z",
       "durationSeconds": 987,
-      "viewCount": 282866,
+      "viewCount": 387461,
       "kind": "video"
     },
     {
@@ -514,7 +514,7 @@
       "athlete": null,
       "publishedAt": "2026-12-17T13:50:30.000Z",
       "durationSeconds": 667,
-      "viewCount": 219202,
+      "viewCount": 237651,
       "kind": "video"
     },
     {
@@ -533,7 +533,7 @@
       "athlete": null,
       "publishedAt": "2026-12-16T17:37:54.000Z",
       "durationSeconds": 1318,
-      "viewCount": 27940,
+      "viewCount": 29138,
       "kind": "video"
     },
     {
@@ -552,7 +552,7 @@
       "athlete": null,
       "publishedAt": "2026-12-15T01:00:07.000Z",
       "durationSeconds": 2458,
-      "viewCount": 74753,
+      "viewCount": 77092,
       "kind": "video"
     },
     {
@@ -571,7 +571,7 @@
       "athlete": null,
       "publishedAt": "2026-12-13T21:14:46.000Z",
       "durationSeconds": 827,
-      "viewCount": 58269,
+      "viewCount": 60863,
       "kind": "video"
     },
     {
@@ -590,7 +590,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T19:01:44.000Z",
       "durationSeconds": 2105,
-      "viewCount": 116949,
+      "viewCount": 122626,
       "kind": "video"
     },
     {
@@ -609,7 +609,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T14:27:46.000Z",
       "durationSeconds": 916,
-      "viewCount": 36994,
+      "viewCount": 37286,
       "kind": "video"
     },
     {
@@ -628,7 +628,7 @@
       "athlete": null,
       "publishedAt": "2026-12-09T21:48:24.000Z",
       "durationSeconds": 359,
-      "viewCount": 2314,
+      "viewCount": 2398,
       "kind": "video"
     },
     {
@@ -647,7 +647,7 @@
       "athlete": null,
       "publishedAt": "2026-12-09T16:50:44.000Z",
       "durationSeconds": 899,
-      "viewCount": 13099,
+      "viewCount": 13166,
       "kind": "video"
     },
     {
@@ -666,7 +666,7 @@
       "athlete": null,
       "publishedAt": "2026-12-04T21:32:43.000Z",
       "durationSeconds": 893,
-      "viewCount": 7301,
+      "viewCount": 7346,
       "kind": "video"
     },
     {
@@ -685,7 +685,7 @@
       "athlete": null,
       "publishedAt": "2026-11-28T13:00:08.000Z",
       "durationSeconds": 1050,
-      "viewCount": 87956,
+      "viewCount": 88419,
       "kind": "video"
     },
     {
@@ -704,7 +704,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T21:05:05.000Z",
       "durationSeconds": 1207,
-      "viewCount": 41970,
+      "viewCount": 42169,
       "kind": "video"
     },
     {
@@ -723,7 +723,7 @@
       "athlete": null,
       "publishedAt": "2026-11-10T13:17:54.000Z",
       "durationSeconds": 844,
-      "viewCount": 36318,
+      "viewCount": 36367,
       "kind": "video"
     },
     {
@@ -742,7 +742,7 @@
       "athlete": null,
       "publishedAt": "2026-11-05T12:00:01.000Z",
       "durationSeconds": 801,
-      "viewCount": 10238,
+      "viewCount": 10274,
       "kind": "video"
     },
     {
@@ -761,7 +761,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T17:07:17.000Z",
       "durationSeconds": 1014,
-      "viewCount": 64889,
+      "viewCount": 65056,
       "kind": "video"
     },
     {
@@ -780,7 +780,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T16:07:23.000Z",
       "durationSeconds": 7387,
-      "viewCount": 3528,
+      "viewCount": 3530,
       "kind": "video"
     },
     {
@@ -818,7 +818,7 @@
       "athlete": null,
       "publishedAt": "2026-03-06T16:10:58.000Z",
       "durationSeconds": 1168,
-      "viewCount": 20599,
+      "viewCount": 20615,
       "kind": "video"
     },
     {
@@ -837,7 +837,7 @@
       "athlete": null,
       "publishedAt": "2026-02-22T15:08:07.000Z",
       "durationSeconds": 875,
-      "viewCount": 127909,
+      "viewCount": 128051,
       "kind": "video"
     },
     {
@@ -856,7 +856,7 @@
       "athlete": null,
       "publishedAt": "2025-10-17T13:00:55.000Z",
       "durationSeconds": 1110,
-      "viewCount": 746691,
+      "viewCount": 747833,
       "kind": "video"
     },
     {
@@ -875,7 +875,7 @@
       "athlete": null,
       "publishedAt": "2026-12-21T12:30:30.000Z",
       "durationSeconds": 707,
-      "viewCount": 14854,
+      "viewCount": 15910,
       "kind": "video"
     },
     {
@@ -894,7 +894,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T17:01:04.000Z",
       "durationSeconds": 1177,
-      "viewCount": 46719,
+      "viewCount": 47238,
       "kind": "video"
     },
     {
@@ -913,7 +913,7 @@
       "athlete": null,
       "publishedAt": "2026-12-15T19:00:23.000Z",
       "durationSeconds": 833,
-      "viewCount": 200186,
+      "viewCount": 203520,
       "kind": "video"
     },
     {
@@ -932,7 +932,7 @@
       "athlete": null,
       "publishedAt": "2026-12-17T19:00:19.000Z",
       "durationSeconds": 1435,
-      "viewCount": 265308,
+      "viewCount": 281941,
       "kind": "video"
     },
     {
@@ -951,7 +951,7 @@
       "athlete": null,
       "publishedAt": "2026-12-13T16:00:25.000Z",
       "durationSeconds": 1199,
-      "viewCount": 120397,
+      "viewCount": 122065,
       "kind": "video"
     },
     {
@@ -970,7 +970,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T17:27:50.000Z",
       "durationSeconds": 519,
-      "viewCount": 99714,
+      "viewCount": 100647,
       "kind": "video"
     },
     {
@@ -989,7 +989,7 @@
       "athlete": null,
       "publishedAt": "2026-11-30T13:30:38.000Z",
       "durationSeconds": 1140,
-      "viewCount": 360480,
+      "viewCount": 363899,
       "kind": "video"
     },
     {
@@ -1008,7 +1008,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T18:06:57.000Z",
       "durationSeconds": 1167,
-      "viewCount": 39145,
+      "viewCount": 39311,
       "kind": "video"
     },
     {
@@ -1027,7 +1027,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:24:39.000Z",
       "durationSeconds": 2017,
-      "viewCount": 120799,
+      "viewCount": 121067,
       "kind": "video"
     },
     {
@@ -1046,7 +1046,7 @@
       "athlete": null,
       "publishedAt": "2026-10-09T20:29:01.000Z",
       "durationSeconds": 3032,
-      "viewCount": 210771,
+      "viewCount": 212035,
       "kind": "video"
     },
     {
@@ -1065,7 +1065,7 @@
       "athlete": null,
       "publishedAt": "2026-11-17T18:16:33.000Z",
       "durationSeconds": 1903,
-      "viewCount": 378379,
+      "viewCount": 384468,
       "kind": "video"
     },
     {
@@ -1084,7 +1084,7 @@
       "athlete": null,
       "publishedAt": "2026-12-04T15:00:02.000Z",
       "durationSeconds": 531,
-      "viewCount": 30247,
+      "viewCount": 30288,
       "kind": "video"
     },
     {
@@ -1103,7 +1103,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:26:50.000Z",
       "durationSeconds": 1525,
-      "viewCount": 2532,
+      "viewCount": 2538,
       "kind": "video"
     },
     {
@@ -1122,7 +1122,7 @@
       "athlete": null,
       "publishedAt": "2026-12-02T05:56:20.000Z",
       "durationSeconds": 585,
-      "viewCount": 10678,
+      "viewCount": 10686,
       "kind": "video"
     },
     {
@@ -1141,7 +1141,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T09:18:23.000Z",
       "durationSeconds": 597,
-      "viewCount": 5705,
+      "viewCount": 5727,
       "kind": "video"
     },
     {
@@ -1160,7 +1160,7 @@
       "athlete": null,
       "publishedAt": "2026-11-14T21:30:10.000Z",
       "durationSeconds": 513,
-      "viewCount": 25807,
+      "viewCount": 25880,
       "kind": "video"
     },
     {
@@ -1179,7 +1179,7 @@
       "athlete": null,
       "publishedAt": "2026-10-13T22:39:29.000Z",
       "durationSeconds": 1723,
-      "viewCount": 576526,
+      "viewCount": 578231,
       "kind": "video"
     },
     {
@@ -1198,7 +1198,7 @@
       "athlete": null,
       "publishedAt": "2026-10-28T00:06:40.000Z",
       "durationSeconds": 818,
-      "viewCount": 21894,
+      "viewCount": 21910,
       "kind": "video"
     },
     {
@@ -1217,7 +1217,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T00:05:49.000Z",
       "durationSeconds": 734,
-      "viewCount": 12567,
+      "viewCount": 12582,
       "kind": "video"
     },
     {
@@ -1236,7 +1236,7 @@
       "athlete": null,
       "publishedAt": "2026-10-03T15:31:22.000Z",
       "durationSeconds": 923,
-      "viewCount": 74277,
+      "viewCount": 74324,
       "kind": "video"
     },
     {
@@ -1255,7 +1255,7 @@
       "athlete": null,
       "publishedAt": "2026-06-22T04:27:00.000Z",
       "durationSeconds": 22221,
-      "viewCount": 11114,
+      "viewCount": 11122,
       "kind": "video"
     },
     {
@@ -1293,7 +1293,7 @@
       "athlete": null,
       "publishedAt": "2025-09-19T15:05:04.000Z",
       "durationSeconds": 1303,
-      "viewCount": 48149,
+      "viewCount": 48188,
       "kind": "video"
     },
     {
@@ -1312,7 +1312,7 @@
       "athlete": null,
       "publishedAt": "2025-10-23T20:43:51.000Z",
       "durationSeconds": 1208,
-      "viewCount": 126687,
+      "viewCount": 126905,
       "kind": "video"
     },
     {
@@ -1331,7 +1331,7 @@
       "athlete": null,
       "publishedAt": "2025-08-08T21:00:29.000Z",
       "durationSeconds": 1244,
-      "viewCount": 344382,
+      "viewCount": 345001,
       "kind": "video"
     },
     {
@@ -1350,7 +1350,7 @@
       "athlete": null,
       "publishedAt": "2026-12-19T12:30:14.000Z",
       "durationSeconds": 1605,
-      "viewCount": 49504,
+      "viewCount": 52692,
       "kind": "video"
     },
     {
@@ -1369,7 +1369,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T19:59:10.000Z",
       "durationSeconds": 1452,
-      "viewCount": 86591,
+      "viewCount": 86885,
       "kind": "video"
     },
     {
@@ -1388,7 +1388,7 @@
       "athlete": null,
       "publishedAt": "2026-12-09T19:00:17.000Z",
       "durationSeconds": 988,
-      "viewCount": 341771,
+      "viewCount": 344629,
       "kind": "video"
     },
     {
@@ -1407,7 +1407,7 @@
       "athlete": null,
       "publishedAt": "2026-12-10T19:00:02.000Z",
       "durationSeconds": 1308,
-      "viewCount": 193999,
+      "viewCount": 195883,
       "kind": "video"
     },
     {
@@ -1426,7 +1426,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T16:00:10.000Z",
       "durationSeconds": 876,
-      "viewCount": 33311,
+      "viewCount": 33403,
       "kind": "video"
     },
     {
@@ -1445,7 +1445,7 @@
       "athlete": null,
       "publishedAt": "2026-12-01T20:00:19.000Z",
       "durationSeconds": 709,
-      "viewCount": 417183,
+      "viewCount": 425001,
       "kind": "video"
     },
     {
@@ -1464,7 +1464,7 @@
       "athlete": null,
       "publishedAt": "2026-11-07T13:58:01.000Z",
       "durationSeconds": 1686,
-      "viewCount": 663546,
+      "viewCount": 671114,
       "kind": "video"
     },
     {
@@ -1483,7 +1483,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T20:08:03.000Z",
       "durationSeconds": 1425,
-      "viewCount": 69488,
+      "viewCount": 69638,
       "kind": "video"
     },
     {
@@ -1502,7 +1502,7 @@
       "athlete": null,
       "publishedAt": "2026-11-13T01:01:04.000Z",
       "durationSeconds": 1466,
-      "viewCount": 97746,
+      "viewCount": 97916,
       "kind": "video"
     },
     {
@@ -1521,7 +1521,7 @@
       "athlete": null,
       "publishedAt": "2026-05-29T15:42:53.000Z",
       "durationSeconds": 903,
-      "viewCount": 23531,
+      "viewCount": 23592,
       "kind": "video"
     },
     {
@@ -1540,7 +1540,7 @@
       "athlete": null,
       "publishedAt": "2026-10-26T19:53:20.000Z",
       "durationSeconds": 3650,
-      "viewCount": 117353,
+      "viewCount": 118064,
       "kind": "video"
     },
     {
@@ -1559,7 +1559,7 @@
       "athlete": null,
       "publishedAt": "2026-11-26T14:23:10.000Z",
       "durationSeconds": 935,
-      "viewCount": 40742,
+      "viewCount": 40771,
       "kind": "video"
     },
     {
@@ -1578,7 +1578,7 @@
       "athlete": null,
       "publishedAt": "2026-11-16T01:27:37.000Z",
       "durationSeconds": 1143,
-      "viewCount": 2778,
+      "viewCount": 2782,
       "kind": "video"
     },
     {
@@ -1597,7 +1597,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T17:19:35.000Z",
       "durationSeconds": 773,
-      "viewCount": 12761,
+      "viewCount": 12773,
       "kind": "video"
     },
     {
@@ -1616,7 +1616,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T16:27:51.000Z",
       "durationSeconds": 671,
-      "viewCount": 10011,
+      "viewCount": 10017,
       "kind": "video"
     },
     {
@@ -1635,7 +1635,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T22:00:13.000Z",
       "durationSeconds": 345,
-      "viewCount": 95237,
+      "viewCount": 95355,
       "kind": "video"
     },
     {
@@ -1654,7 +1654,7 @@
       "athlete": null,
       "publishedAt": "2026-10-10T07:44:26.000Z",
       "durationSeconds": 2054,
-      "viewCount": 39127,
+      "viewCount": 39187,
       "kind": "video"
     },
     {
@@ -1673,7 +1673,7 @@
       "athlete": null,
       "publishedAt": "2026-09-14T17:01:16.000Z",
       "durationSeconds": 894,
-      "viewCount": 24221,
+      "viewCount": 24257,
       "kind": "video"
     },
     {
@@ -1692,7 +1692,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T02:05:20.000Z",
       "durationSeconds": 670,
-      "viewCount": 12032,
+      "viewCount": 12039,
       "kind": "video"
     },
     {
@@ -1711,7 +1711,7 @@
       "athlete": null,
       "publishedAt": "2026-09-26T18:27:47.000Z",
       "durationSeconds": 633,
-      "viewCount": 59783,
+      "viewCount": 59822,
       "kind": "video"
     },
     {
@@ -1730,7 +1730,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T04:44:58.000Z",
       "durationSeconds": 16082,
-      "viewCount": 5444,
+      "viewCount": 5447,
       "kind": "video"
     },
     {
@@ -1768,7 +1768,7 @@
       "athlete": null,
       "publishedAt": "2025-06-28T00:42:42.000Z",
       "durationSeconds": 426,
-      "viewCount": 29172,
+      "viewCount": 29175,
       "kind": "video"
     },
     {
@@ -1787,7 +1787,7 @@
       "athlete": null,
       "publishedAt": "2025-09-03T17:13:31.000Z",
       "durationSeconds": 934,
-      "viewCount": 269773,
+      "viewCount": 270331,
       "kind": "video"
     },
     {
@@ -1806,7 +1806,7 @@
       "athlete": null,
       "publishedAt": "2026-12-17T12:30:37.000Z",
       "durationSeconds": 880,
-      "viewCount": 95858,
+      "viewCount": 102608,
       "kind": "video"
     },
     {
@@ -1825,7 +1825,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T14:05:02.000Z",
       "durationSeconds": 1314,
-      "viewCount": 46805,
+      "viewCount": 47032,
       "kind": "video"
     },
     {
@@ -1844,7 +1844,7 @@
       "athlete": null,
       "publishedAt": "2026-12-03T19:00:14.000Z",
       "durationSeconds": 970,
-      "viewCount": 152675,
+      "viewCount": 152924,
       "kind": "video"
     },
     {
@@ -1863,7 +1863,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:00:24.000Z",
       "durationSeconds": 923,
-      "viewCount": 264647,
+      "viewCount": 265241,
       "kind": "video"
     },
     {
@@ -1882,7 +1882,7 @@
       "athlete": null,
       "publishedAt": "2026-12-03T16:00:09.000Z",
       "durationSeconds": 854,
-      "viewCount": 98668,
+      "viewCount": 99946,
       "kind": "video"
     },
     {
@@ -1901,7 +1901,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:11:04.000Z",
       "durationSeconds": 831,
-      "viewCount": 264596,
+      "viewCount": 271566,
       "kind": "video"
     },
     {
@@ -1920,7 +1920,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T13:00:33.000Z",
       "durationSeconds": 1313,
-      "viewCount": 106270,
+      "viewCount": 106536,
       "kind": "video"
     },
     {
@@ -1939,7 +1939,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T16:36:15.000Z",
       "durationSeconds": 1521,
-      "viewCount": 360439,
+      "viewCount": 361697,
       "kind": "video"
     },
     {
@@ -1958,7 +1958,7 @@
       "athlete": null,
       "publishedAt": "2026-10-31T20:00:32.000Z",
       "durationSeconds": 1867,
-      "viewCount": 133524,
+      "viewCount": 133636,
       "kind": "video"
     },
     {
@@ -1977,7 +1977,7 @@
       "athlete": null,
       "publishedAt": "2026-01-23T19:01:28.000Z",
       "durationSeconds": 735,
-      "viewCount": 61777,
+      "viewCount": 61857,
       "kind": "video"
     },
     {
@@ -1996,7 +1996,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T02:46:42.000Z",
       "durationSeconds": 1622,
-      "viewCount": 294079,
+      "viewCount": 295354,
       "kind": "video"
     },
     {
@@ -2015,7 +2015,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T14:00:29.000Z",
       "durationSeconds": 952,
-      "viewCount": 54582,
+      "viewCount": 54617,
       "kind": "video"
     },
     {
@@ -2034,7 +2034,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T16:01:17.000Z",
       "durationSeconds": 383,
-      "viewCount": 7298,
+      "viewCount": 7303,
       "kind": "video"
     },
     {
@@ -2053,7 +2053,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T04:50:41.000Z",
       "durationSeconds": 803,
-      "viewCount": 34003,
+      "viewCount": 34010,
       "kind": "video"
     },
     {
@@ -2072,7 +2072,7 @@
       "athlete": null,
       "publishedAt": "2026-11-06T06:24:56.000Z",
       "durationSeconds": 397,
-      "viewCount": 3352,
+      "viewCount": 3357,
       "kind": "video"
     },
     {
@@ -2091,7 +2091,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T20:45:11.000Z",
       "durationSeconds": 747,
-      "viewCount": 89086,
+      "viewCount": 89223,
       "kind": "video"
     },
     {
@@ -2110,7 +2110,7 @@
       "athlete": null,
       "publishedAt": "2026-10-07T05:36:13.000Z",
       "durationSeconds": 1454,
-      "viewCount": 37689,
+      "viewCount": 37736,
       "kind": "video"
     },
     {
@@ -2129,7 +2129,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T21:06:57.000Z",
       "durationSeconds": 950,
-      "viewCount": 10878,
+      "viewCount": 10882,
       "kind": "video"
     },
     {
@@ -2148,7 +2148,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T03:03:04.000Z",
       "durationSeconds": 1100,
-      "viewCount": 15805,
+      "viewCount": 15843,
       "kind": "video"
     },
     {
@@ -2167,7 +2167,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T17:28:18.000Z",
       "durationSeconds": 1124,
-      "viewCount": 92367,
+      "viewCount": 92420,
       "kind": "video"
     },
     {
@@ -2186,7 +2186,7 @@
       "athlete": null,
       "publishedAt": "2025-07-20T18:01:32.000Z",
       "durationSeconds": 9354,
-      "viewCount": 27623,
+      "viewCount": 27624,
       "kind": "video"
     },
     {
@@ -2224,7 +2224,7 @@
       "athlete": null,
       "publishedAt": "2025-02-26T15:14:48.000Z",
       "durationSeconds": 517,
-      "viewCount": 18844,
+      "viewCount": 18849,
       "kind": "video"
     },
     {
@@ -2243,7 +2243,7 @@
       "athlete": null,
       "publishedAt": "2025-06-13T16:41:11.000Z",
       "durationSeconds": 860,
-      "viewCount": 121670,
+      "viewCount": 121763,
       "kind": "video"
     },
     {
@@ -2262,7 +2262,7 @@
       "athlete": null,
       "publishedAt": "2026-12-15T12:30:39.000Z",
       "durationSeconds": 819,
-      "viewCount": 28673,
+      "viewCount": 29585,
       "kind": "video"
     },
     {
@@ -2281,7 +2281,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T16:26:49.000Z",
       "durationSeconds": 1590,
-      "viewCount": 70827,
+      "viewCount": 71020,
       "kind": "video"
     },
     {
@@ -2300,7 +2300,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T19:00:02.000Z",
       "durationSeconds": 1837,
-      "viewCount": 259693,
+      "viewCount": 260788,
       "kind": "video"
     },
     {
@@ -2319,7 +2319,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:00:08.000Z",
       "durationSeconds": 1098,
-      "viewCount": 41580,
+      "viewCount": 41665,
       "kind": "video"
     },
     {
@@ -2338,7 +2338,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T06:00:03.000Z",
       "durationSeconds": 1979,
-      "viewCount": 378449,
+      "viewCount": 383708,
       "kind": "video"
     },
     {
@@ -2357,7 +2357,7 @@
       "athlete": null,
       "publishedAt": "2026-10-23T13:00:06.000Z",
       "durationSeconds": 1579,
-      "viewCount": 205216,
+      "viewCount": 205574,
       "kind": "video"
     },
     {
@@ -2376,7 +2376,7 @@
       "athlete": null,
       "publishedAt": "2026-10-06T12:00:47.000Z",
       "durationSeconds": 1954,
-      "viewCount": 74882,
+      "viewCount": 74974,
       "kind": "video"
     },
     {
@@ -2395,7 +2395,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T00:54:43.000Z",
       "durationSeconds": 1886,
-      "viewCount": 259646,
+      "viewCount": 259886,
       "kind": "video"
     },
     {
@@ -2414,7 +2414,7 @@
       "athlete": null,
       "publishedAt": "2025-10-07T23:55:07.000Z",
       "durationSeconds": 773,
-      "viewCount": 14951,
+      "viewCount": 14956,
       "kind": "video"
     },
     {
@@ -2433,7 +2433,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T19:14:55.000Z",
       "durationSeconds": 3717,
-      "viewCount": 158152,
+      "viewCount": 158617,
       "kind": "video"
     },
     {
@@ -2452,7 +2452,7 @@
       "athlete": null,
       "publishedAt": "2026-11-02T01:00:06.000Z",
       "durationSeconds": 1644,
-      "viewCount": 40036,
+      "viewCount": 40048,
       "kind": "video"
     },
     {
@@ -2471,7 +2471,7 @@
       "athlete": null,
       "publishedAt": "2026-10-04T20:14:18.000Z",
       "durationSeconds": 605,
-      "viewCount": 6281,
+      "viewCount": 6284,
       "kind": "video"
     },
     {
@@ -2490,7 +2490,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T06:59:46.000Z",
       "durationSeconds": 662,
-      "viewCount": 21367,
+      "viewCount": 21372,
       "kind": "video"
     },
     {
@@ -2509,7 +2509,7 @@
       "athlete": null,
       "publishedAt": "2026-11-03T21:34:03.000Z",
       "durationSeconds": 694,
-      "viewCount": 15839,
+      "viewCount": 15846,
       "kind": "video"
     },
     {
@@ -2528,7 +2528,7 @@
       "athlete": null,
       "publishedAt": "2026-09-25T22:30:06.000Z",
       "durationSeconds": 309,
-      "viewCount": 901834,
+      "viewCount": 904495,
       "kind": "video"
     },
     {
@@ -2547,7 +2547,7 @@
       "athlete": null,
       "publishedAt": "2026-09-30T07:08:32.000Z",
       "durationSeconds": 979,
-      "viewCount": 33388,
+      "viewCount": 33480,
       "kind": "video"
     },
     {
@@ -2566,7 +2566,7 @@
       "athlete": null,
       "publishedAt": "2026-07-25T19:57:10.000Z",
       "durationSeconds": 957,
-      "viewCount": 12487,
+      "viewCount": 12496,
       "kind": "video"
     },
     {
@@ -2585,7 +2585,7 @@
       "athlete": null,
       "publishedAt": "2026-08-21T21:59:57.000Z",
       "durationSeconds": 583,
-      "viewCount": 8912,
+      "viewCount": 8915,
       "kind": "video"
     },
     {
@@ -2604,7 +2604,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T16:44:30.000Z",
       "durationSeconds": 1110,
-      "viewCount": 67092,
+      "viewCount": 67137,
       "kind": "video"
     },
     {
@@ -2623,7 +2623,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:35:39.000Z",
       "durationSeconds": 348,
-      "viewCount": 1574,
+      "viewCount": 1578,
       "kind": "video"
     },
     {
@@ -2661,7 +2661,7 @@
       "athlete": null,
       "publishedAt": "2025-04-21T16:39:16.000Z",
       "durationSeconds": 947,
-      "viewCount": 314951,
+      "viewCount": 315537,
       "kind": "video"
     },
     {
@@ -2680,7 +2680,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T20:02:17.000Z",
       "durationSeconds": 4436,
-      "viewCount": 56532,
+      "viewCount": 57651,
       "kind": "video"
     },
     {
@@ -2699,7 +2699,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:41:18.000Z",
       "durationSeconds": 1702,
-      "viewCount": 45899,
+      "viewCount": 45993,
       "kind": "video"
     },
     {
@@ -2718,7 +2718,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T18:00:07.000Z",
       "durationSeconds": 2122,
-      "viewCount": 358180,
+      "viewCount": 359101,
       "kind": "video"
     },
     {
@@ -2737,7 +2737,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T16:00:30.000Z",
       "durationSeconds": 1195,
-      "viewCount": 59929,
+      "viewCount": 60023,
       "kind": "video"
     },
     {
@@ -2756,7 +2756,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T17:00:26.000Z",
       "durationSeconds": 724,
-      "viewCount": 155871,
+      "viewCount": 157221,
       "kind": "video"
     },
     {
@@ -2775,7 +2775,7 @@
       "athlete": null,
       "publishedAt": "2026-09-16T16:53:34.000Z",
       "durationSeconds": 1396,
-      "viewCount": 46819,
+      "viewCount": 46876,
       "kind": "video"
     },
     {
@@ -2794,7 +2794,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T00:30:08.000Z",
       "durationSeconds": 2204,
-      "viewCount": 118342,
+      "viewCount": 118392,
       "kind": "video"
     },
     {
@@ -2813,7 +2813,7 @@
       "athlete": null,
       "publishedAt": "2025-09-05T21:51:40.000Z",
       "durationSeconds": 519,
-      "viewCount": 28243,
+      "viewCount": 28286,
       "kind": "video"
     },
     {
@@ -2832,7 +2832,7 @@
       "athlete": null,
       "publishedAt": "2026-07-28T16:01:07.000Z",
       "durationSeconds": 364,
-      "viewCount": 25992,
+      "viewCount": 26148,
       "kind": "video"
     },
     {
@@ -2851,7 +2851,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T16:00:10.000Z",
       "durationSeconds": 1810,
-      "viewCount": 34025,
+      "viewCount": 34028,
       "kind": "video"
     },
     {
@@ -2870,7 +2870,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T21:39:04.000Z",
       "durationSeconds": 1161,
-      "viewCount": 5437,
+      "viewCount": 5441,
       "kind": "video"
     },
     {
@@ -2889,7 +2889,7 @@
       "athlete": null,
       "publishedAt": "2026-08-27T02:11:28.000Z",
       "durationSeconds": 1191,
-      "viewCount": 47197,
+      "viewCount": 47228,
       "kind": "video"
     },
     {
@@ -2908,7 +2908,7 @@
       "athlete": null,
       "publishedAt": "2026-10-23T08:29:07.000Z",
       "durationSeconds": 744,
-      "viewCount": 10107,
+      "viewCount": 10110,
       "kind": "video"
     },
     {
@@ -2927,7 +2927,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T21:45:06.000Z",
       "durationSeconds": 739,
-      "viewCount": 117024,
+      "viewCount": 117218,
       "kind": "video"
     },
     {
@@ -2946,7 +2946,7 @@
       "athlete": null,
       "publishedAt": "2026-09-22T16:29:33.000Z",
       "durationSeconds": 706,
-      "viewCount": 31549,
+      "viewCount": 31610,
       "kind": "video"
     },
     {
@@ -2965,7 +2965,7 @@
       "athlete": null,
       "publishedAt": "2026-08-12T19:14:44.000Z",
       "durationSeconds": 509,
-      "viewCount": 6552,
+      "viewCount": 6553,
       "kind": "video"
     },
     {
@@ -2984,7 +2984,7 @@
       "athlete": null,
       "publishedAt": "2026-08-08T19:23:08.000Z",
       "durationSeconds": 1092,
-      "viewCount": 74958,
+      "viewCount": 75003,
       "kind": "video"
     },
     {
@@ -3003,7 +3003,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:26:44.000Z",
       "durationSeconds": 316,
-      "viewCount": 2484,
+      "viewCount": 2487,
       "kind": "video"
     },
     {
@@ -3041,7 +3041,7 @@
       "athlete": null,
       "publishedAt": "2025-03-21T16:00:06.000Z",
       "durationSeconds": 3149,
-      "viewCount": 2277236,
+      "viewCount": 2283067,
       "kind": "video"
     },
     {
@@ -3060,7 +3060,7 @@
       "athlete": null,
       "publishedAt": "2026-12-08T15:29:25.000Z",
       "durationSeconds": 758,
-      "viewCount": 53006,
+      "viewCount": 53890,
       "kind": "video"
     },
     {
@@ -3079,26 +3079,7 @@
       "athlete": null,
       "publishedAt": "2026-09-01T12:54:41.000Z",
       "durationSeconds": 940,
-      "viewCount": 80624,
-      "kind": "video"
-    },
-    {
-      "id": "RKYcssfPOEY",
-      "videoId": "RKYcssfPOEY",
-      "title": "My New York City Marathon Goals",
-      "url": "https://www.youtube.com/watch?v=RKYcssfPOEY",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Phily Bowden",
-        "slug": "phily-bowden",
-        "handle": "philybowden",
-        "url": "https://www.youtube.com/@philybowden",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-31T17:00:13.000Z",
-      "durationSeconds": 659,
-      "viewCount": 186787,
+      "viewCount": 80768,
       "kind": "video"
     },
     {
@@ -3117,7 +3098,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T16:00:20.000Z",
       "durationSeconds": 1205,
-      "viewCount": 49144,
+      "viewCount": 49196,
       "kind": "video"
     },
     {
@@ -3136,7 +3117,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T17:00:04.000Z",
       "durationSeconds": 924,
-      "viewCount": 206996,
+      "viewCount": 209305,
       "kind": "video"
     },
     {
@@ -3155,7 +3136,7 @@
       "athlete": null,
       "publishedAt": "2026-09-11T13:00:09.000Z",
       "durationSeconds": 1191,
-      "viewCount": 35182,
+      "viewCount": 35204,
       "kind": "video"
     },
     {
@@ -3174,7 +3155,7 @@
       "athlete": null,
       "publishedAt": "2026-09-17T01:30:25.000Z",
       "durationSeconds": 2018,
-      "viewCount": 104009,
+      "viewCount": 104070,
       "kind": "video"
     },
     {
@@ -3193,7 +3174,7 @@
       "athlete": null,
       "publishedAt": "2025-08-23T01:01:58.000Z",
       "durationSeconds": 496,
-      "viewCount": 22881,
+      "viewCount": 22886,
       "kind": "video"
     },
     {
@@ -3212,7 +3193,7 @@
       "athlete": null,
       "publishedAt": "2026-07-18T15:45:00.000Z",
       "durationSeconds": 3212,
-      "viewCount": 98958,
+      "viewCount": 99379,
       "kind": "video"
     },
     {
@@ -3231,7 +3212,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T18:00:28.000Z",
       "durationSeconds": 1876,
-      "viewCount": 44868,
+      "viewCount": 44880,
       "kind": "video"
     },
     {
@@ -3250,7 +3231,7 @@
       "athlete": null,
       "publishedAt": "2026-09-20T18:21:24.000Z",
       "durationSeconds": 948,
-      "viewCount": 7017,
+      "viewCount": 7027,
       "kind": "video"
     },
     {
@@ -3269,7 +3250,7 @@
       "athlete": null,
       "publishedAt": "2026-08-20T03:19:14.000Z",
       "durationSeconds": 1245,
-      "viewCount": 27702,
+      "viewCount": 27744,
       "kind": "video"
     },
     {
@@ -3288,7 +3269,7 @@
       "athlete": null,
       "publishedAt": "2026-08-14T15:00:06.000Z",
       "durationSeconds": 1175,
-      "viewCount": 574360,
+      "viewCount": 576315,
       "kind": "video"
     },
     {
@@ -3307,7 +3288,7 @@
       "athlete": null,
       "publishedAt": "2026-09-12T22:23:02.000Z",
       "durationSeconds": 1002,
-      "viewCount": 41036,
+      "viewCount": 41105,
       "kind": "video"
     },
     {
@@ -3326,7 +3307,7 @@
       "athlete": null,
       "publishedAt": "2026-07-20T21:48:31.000Z",
       "durationSeconds": 888,
-      "viewCount": 8943,
+      "viewCount": 8957,
       "kind": "video"
     },
     {
@@ -3345,7 +3326,7 @@
       "athlete": null,
       "publishedAt": "2026-04-25T15:39:20.000Z",
       "durationSeconds": 1376,
-      "viewCount": 61094,
+      "viewCount": 61136,
       "kind": "video"
     },
     {
@@ -3364,7 +3345,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:20:10.000Z",
       "durationSeconds": 1017,
-      "viewCount": 9604,
+      "viewCount": 9605,
       "kind": "video"
     },
     {
@@ -3402,7 +3383,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T16:43:17.000Z",
       "durationSeconds": 2056,
-      "viewCount": 27249,
+      "viewCount": 27428,
       "kind": "video"
     },
     {
@@ -3421,7 +3402,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T17:39:16.000Z",
       "durationSeconds": 1222,
-      "viewCount": 51436,
+      "viewCount": 51544,
       "kind": "video"
     },
     {
@@ -3440,7 +3421,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T16:00:04.000Z",
       "durationSeconds": 1196,
-      "viewCount": 72007,
+      "viewCount": 72094,
       "kind": "video"
     },
     {
@@ -3459,7 +3440,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T17:00:07.000Z",
       "durationSeconds": 605,
-      "viewCount": 1069132,
+      "viewCount": 1076330,
       "kind": "video"
     },
     {
@@ -3478,7 +3459,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T13:00:40.000Z",
       "durationSeconds": 1327,
-      "viewCount": 44997,
+      "viewCount": 45010,
       "kind": "video"
     },
     {
@@ -3497,7 +3478,7 @@
       "athlete": null,
       "publishedAt": "2026-09-03T01:00:30.000Z",
       "durationSeconds": 1759,
-      "viewCount": 164198,
+      "viewCount": 164227,
       "kind": "video"
     },
     {
@@ -3516,7 +3497,7 @@
       "athlete": null,
       "publishedAt": "2025-08-08T23:25:12.000Z",
       "durationSeconds": 592,
-      "viewCount": 23428,
+      "viewCount": 23438,
       "kind": "video"
     },
     {
@@ -3535,7 +3516,7 @@
       "athlete": null,
       "publishedAt": "2026-07-13T16:00:25.000Z",
       "durationSeconds": 746,
-      "viewCount": 82654,
+      "viewCount": 82987,
       "kind": "video"
     },
     {
@@ -3554,7 +3535,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:51:38.000Z",
       "durationSeconds": 526,
-      "viewCount": 6033,
+      "viewCount": 6035,
       "kind": "video"
     },
     {
@@ -3573,7 +3554,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T10:16:48.000Z",
       "durationSeconds": 1450,
-      "viewCount": 8022,
+      "viewCount": 8034,
       "kind": "video"
     },
     {
@@ -3592,7 +3573,7 @@
       "athlete": null,
       "publishedAt": "2026-07-17T20:00:25.000Z",
       "durationSeconds": 262,
-      "viewCount": 227041,
+      "viewCount": 227698,
       "kind": "video"
     },
     {
@@ -3611,7 +3592,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T08:09:35.000Z",
       "durationSeconds": 1546,
-      "viewCount": 44924,
+      "viewCount": 45064,
       "kind": "video"
     },
     {
@@ -3630,7 +3611,7 @@
       "athlete": null,
       "publishedAt": "2026-04-19T20:24:26.000Z",
       "durationSeconds": 571,
-      "viewCount": 6026,
+      "viewCount": 6027,
       "kind": "video"
     },
     {
@@ -3649,7 +3630,7 @@
       "athlete": null,
       "publishedAt": "2026-04-18T15:42:32.000Z",
       "durationSeconds": 1163,
-      "viewCount": 79493,
+      "viewCount": 79548,
       "kind": "video"
     },
     {
@@ -3668,7 +3649,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:12:22.000Z",
       "durationSeconds": 897,
-      "viewCount": 9303,
+      "viewCount": 9307,
       "kind": "video"
     },
     {
@@ -3706,7 +3687,7 @@
       "athlete": null,
       "publishedAt": "2026-12-02T14:00:05.000Z",
       "durationSeconds": 732,
-      "viewCount": 54216,
+      "viewCount": 54519,
       "kind": "video"
     },
     {
@@ -3725,7 +3706,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T07:59:54.000Z",
       "durationSeconds": 1067,
-      "viewCount": 38717,
+      "viewCount": 38787,
       "kind": "video"
     },
     {
@@ -3744,7 +3725,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T16:00:04.000Z",
       "durationSeconds": 909,
-      "viewCount": 75081,
+      "viewCount": 75262,
       "kind": "video"
     },
     {
@@ -3763,7 +3744,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T17:00:31.000Z",
       "durationSeconds": 1231,
-      "viewCount": 213387,
+      "viewCount": 216020,
       "kind": "video"
     },
     {
@@ -3782,7 +3763,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T12:45:15.000Z",
       "durationSeconds": 2221,
-      "viewCount": 47834,
+      "viewCount": 47856,
       "kind": "video"
     },
     {
@@ -3801,7 +3782,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T00:45:34.000Z",
       "durationSeconds": 1629,
-      "viewCount": 94478,
+      "viewCount": 94503,
       "kind": "video"
     },
     {
@@ -3820,7 +3801,7 @@
       "athlete": null,
       "publishedAt": "2025-07-25T22:28:28.000Z",
       "durationSeconds": 668,
-      "viewCount": 25055,
+      "viewCount": 25067,
       "kind": "video"
     },
     {
@@ -3839,7 +3820,7 @@
       "athlete": null,
       "publishedAt": "2026-09-06T18:20:10.000Z",
       "durationSeconds": 809,
-      "viewCount": 11233,
+      "viewCount": 11235,
       "kind": "video"
     },
     {
@@ -3858,7 +3839,7 @@
       "athlete": null,
       "publishedAt": "2026-07-03T00:44:43.000Z",
       "durationSeconds": 1528,
-      "viewCount": 9031,
+      "viewCount": 9033,
       "kind": "video"
     },
     {
@@ -3877,7 +3858,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T21:30:06.000Z",
       "durationSeconds": 273,
-      "viewCount": 35406,
+      "viewCount": 35433,
       "kind": "video"
     },
     {
@@ -3896,7 +3877,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T15:21:01.000Z",
       "durationSeconds": 1980,
-      "viewCount": 29065,
+      "viewCount": 29137,
       "kind": "video"
     },
     {
@@ -3915,7 +3896,7 @@
       "athlete": null,
       "publishedAt": "2026-04-15T15:54:48.000Z",
       "durationSeconds": 507,
-      "viewCount": 11739,
+      "viewCount": 11747,
       "kind": "video"
     },
     {
@@ -3934,7 +3915,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T18:10:11.000Z",
       "durationSeconds": 1215,
-      "viewCount": 94525,
+      "viewCount": 94557,
       "kind": "video"
     },
     {
@@ -3953,7 +3934,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T22:04:55.000Z",
       "durationSeconds": 185,
-      "viewCount": 2113,
+      "viewCount": 2114,
       "kind": "video"
     },
     {
@@ -3972,7 +3953,7 @@
       "athlete": null,
       "publishedAt": "2026-12-01T14:00:27.000Z",
       "durationSeconds": 881,
-      "viewCount": 90426,
+      "viewCount": 91021,
       "kind": "video"
     },
     {
@@ -3991,7 +3972,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T15:51:06.000Z",
       "durationSeconds": 1041,
-      "viewCount": 36956,
+      "viewCount": 37010,
       "kind": "video"
     },
     {
@@ -4010,7 +3991,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T15:00:06.000Z",
       "durationSeconds": 1127,
-      "viewCount": 97250,
+      "viewCount": 97291,
       "kind": "video"
     },
     {
@@ -4029,7 +4010,7 @@
       "athlete": null,
       "publishedAt": "2026-11-04T17:00:21.000Z",
       "durationSeconds": 792,
-      "viewCount": 233196,
+      "viewCount": 234285,
       "kind": "video"
     },
     {
@@ -4048,7 +4029,7 @@
       "athlete": null,
       "publishedAt": "2026-08-17T16:15:39.000Z",
       "durationSeconds": 146,
-      "viewCount": 52487,
+      "viewCount": 52555,
       "kind": "video"
     },
     {
@@ -4067,7 +4048,7 @@
       "athlete": null,
       "publishedAt": "2026-08-07T02:21:01.000Z",
       "durationSeconds": 1305,
-      "viewCount": 48924,
+      "viewCount": 48952,
       "kind": "video"
     },
     {
@@ -4086,7 +4067,7 @@
       "athlete": null,
       "publishedAt": "2025-07-11T21:14:58.000Z",
       "durationSeconds": 641,
-      "viewCount": 22014,
+      "viewCount": 22022,
       "kind": "video"
     },
     {
@@ -4124,7 +4105,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T18:15:06.000Z",
       "durationSeconds": 422,
-      "viewCount": 78631,
+      "viewCount": 78790,
       "kind": "video"
     },
     {
@@ -4143,7 +4124,7 @@
       "athlete": null,
       "publishedAt": "2026-06-06T09:00:17.000Z",
       "durationSeconds": 1144,
-      "viewCount": 17169,
+      "viewCount": 17204,
       "kind": "video"
     },
     {
@@ -4162,7 +4143,7 @@
       "athlete": null,
       "publishedAt": "2026-04-11T14:04:37.000Z",
       "durationSeconds": 791,
-      "viewCount": 4828,
+      "viewCount": 4839,
       "kind": "video"
     },
     {
@@ -4181,7 +4162,7 @@
       "athlete": null,
       "publishedAt": "2026-03-21T17:11:32.000Z",
       "durationSeconds": 934,
-      "viewCount": 110350,
+      "viewCount": 110386,
       "kind": "video"
     },
     {
@@ -4219,7 +4200,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T21:17:40.000Z",
       "durationSeconds": 1374,
-      "viewCount": 32867,
+      "viewCount": 32933,
       "kind": "video"
     },
     {
@@ -4238,7 +4219,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T16:01:46.000Z",
       "durationSeconds": 1057,
-      "viewCount": 86980,
+      "viewCount": 87313,
       "kind": "video"
     },
     {
@@ -4257,7 +4238,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T17:00:22.000Z",
       "durationSeconds": 891,
-      "viewCount": 166031,
+      "viewCount": 166295,
       "kind": "video"
     },
     {
@@ -4276,7 +4257,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T13:28:02.000Z",
       "durationSeconds": 1442,
-      "viewCount": 27148,
+      "viewCount": 27163,
       "kind": "video"
     },
     {
@@ -4295,7 +4276,7 @@
       "athlete": null,
       "publishedAt": "2025-06-27T21:29:23.000Z",
       "durationSeconds": 683,
-      "viewCount": 46243,
+      "viewCount": 46266,
       "kind": "video"
     },
     {
@@ -4314,7 +4295,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T15:04:10.000Z",
       "durationSeconds": 377,
-      "viewCount": 12359,
+      "viewCount": 12361,
       "kind": "video"
     },
     {
@@ -4333,7 +4314,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T18:00:06.000Z",
       "durationSeconds": 812,
-      "viewCount": 80726,
+      "viewCount": 80890,
       "kind": "video"
     },
     {
@@ -4352,7 +4333,7 @@
       "athlete": null,
       "publishedAt": "2026-03-15T13:57:48.000Z",
       "durationSeconds": 715,
-      "viewCount": 47927,
+      "viewCount": 48039,
       "kind": "video"
     },
     {
@@ -4371,7 +4352,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T15:38:34.000Z",
       "durationSeconds": 882,
-      "viewCount": 6906,
+      "viewCount": 6910,
       "kind": "video"
     },
     {
@@ -4390,7 +4371,7 @@
       "athlete": null,
       "publishedAt": "2025-11-15T18:46:02.000Z",
       "durationSeconds": 1060,
-      "viewCount": 60926,
+      "viewCount": 60931,
       "kind": "video"
     },
     {
@@ -4428,7 +4409,7 @@
       "athlete": null,
       "publishedAt": "2026-11-25T12:56:55.000Z",
       "durationSeconds": 890,
-      "viewCount": 65128,
+      "viewCount": 65753,
       "kind": "video"
     },
     {
@@ -4447,7 +4428,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T17:00:10.000Z",
       "durationSeconds": 892,
-      "viewCount": 186779,
+      "viewCount": 188104,
       "kind": "video"
     },
     {
@@ -4466,7 +4447,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T16:46:39.000Z",
       "durationSeconds": 1112,
-      "viewCount": 33807,
+      "viewCount": 33863,
       "kind": "video"
     },
     {
@@ -4485,7 +4466,7 @@
       "athlete": null,
       "publishedAt": "2025-06-13T19:51:09.000Z",
       "durationSeconds": 642,
-      "viewCount": 28116,
+      "viewCount": 28125,
       "kind": "video"
     },
     {
@@ -4504,7 +4485,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T18:00:06.000Z",
       "durationSeconds": 567,
-      "viewCount": 43787,
+      "viewCount": 43855,
       "kind": "video"
     },
     {
@@ -4523,7 +4504,7 @@
       "athlete": null,
       "publishedAt": "2026-03-07T13:19:45.000Z",
       "durationSeconds": 834,
-      "viewCount": 15128,
+      "viewCount": 15158,
       "kind": "video"
     },
     {
@@ -4542,7 +4523,7 @@
       "athlete": null,
       "publishedAt": "2025-09-20T16:46:24.000Z",
       "durationSeconds": 1074,
-      "viewCount": 67263,
+      "viewCount": 67286,
       "kind": "video"
     },
     {
@@ -4561,7 +4542,7 @@
       "athlete": null,
       "publishedAt": "2025-06-30T21:34:44.000Z",
       "durationSeconds": 289,
-      "viewCount": 10556,
+      "viewCount": 10557,
       "kind": "video"
     }
   ]
