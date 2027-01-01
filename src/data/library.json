@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:09:37.090Z",
+  "generatedAt": "2027-01-01T14:45:30.499Z",
   "source": "youtube:data-api-v3",
   "runId": null,
   "quotaUnits": 80,
@@ -42,7 +42,7 @@
       "description": "Just running around the world. ",
       "avatar": "https://yt3.ggpht.com/PHy-OUtm6Sznye8_V-XEDcXooiDP-IS391OqG8MsEH_dNfQ8pBSwy6DppZQR9HQDOgbsnXIfUA=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 918000,
-      "videoCount": 777,
+      "videoCount": 778,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -98,7 +98,7 @@
       "description": "Pro Distance Running Tips and Advice from 2:16 Marathoner (16th place at Boston Marathon), 2-time US Olympic Marathon Trials Qualifier and Mountain-Ultra-Trail runner Sage Canaday. Best running form tips and run technique videos on Youtube as well as nutrition for runners, marathon and half marathon training advice as well as trail running, strength training, long runs, 5k training, ultramarathons",
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkZOYCRFSvUO-YsygJG6GUFac3XAAJM12iHul63_YVTg=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 253000,
-      "videoCount": 1459,
+      "videoCount": 1460,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -140,7 +140,7 @@
       "description": "It’s just pain, baby",
       "avatar": "https://yt3.ggpht.com/2cPTM26jwX_QhDO8n4njN5hYRoweRy0xz6a7vH5chmawZUc9bjj6brbWAAC6Zcv5B6rW5HuhxQ=s800-c-k-c0x00ffffff-no-rj",
       "subscriberCount": 218000,
-      "videoCount": 152,
+      "videoCount": 153,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -251,8 +251,8 @@
       "url": "https://www.youtube.com/@woah_max",
       "description": "",
       "avatar": "https://yt3.ggpht.com/XXJGUOqS8MJ9UBFNIWBVNv6nZ6QgUproa2h0tFOBfALbaBF2KGID5u8QHcqfbit8l3CW5t4rrg=s800-c-k-c0x00ffffff-no-rj",
-      "subscriberCount": 74100,
-      "videoCount": 18,
+      "subscriberCount": 74300,
+      "videoCount": 20,
       "kind": "athlete",
       "claimState": "unclaimed"
     },
@@ -385,6 +385,44 @@
   ],
   "items": [
     {
+      "id": "o10kcUQswU8",
+      "videoId": "o10kcUQswU8",
+      "title": "EPISODE 36 - HALFWAY DONE, HALFWAY THERE",
+      "url": "https://www.youtube.com/watch?v=o10kcUQswU8",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-31T21:22:31.000Z",
+      "durationSeconds": 1687,
+      "viewCount": 26022,
+      "kind": "video"
+    },
+    {
+      "id": "TrimI-cQY-A",
+      "videoId": "TrimI-cQY-A",
+      "title": "The Biggest Year of My Life | 2026 Recap",
+      "url": "https://www.youtube.com/watch?v=TrimI-cQY-A",
+      "discipline": "Trail",
+      "creator": {
+        "name": "Max Jolliffe",
+        "slug": "max-jolliffe",
+        "handle": "woah_max",
+        "url": "https://www.youtube.com/@woah_max",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-31T16:00:32.000Z",
+      "durationSeconds": 1034,
+      "viewCount": 36512,
+      "kind": "video"
+    },
+    {
       "id": "9SMuqbtTCpI",
       "videoId": "9SMuqbtTCpI",
       "title": "Best Running Shoes of 2026",
@@ -400,7 +438,7 @@
       "athlete": null,
       "publishedAt": "2026-12-31T11:30:31.000Z",
       "durationSeconds": 1603,
-      "viewCount": 5147,
+      "viewCount": 75635,
       "kind": "video"
     },
     {
@@ -419,7 +457,7 @@
       "athlete": null,
       "publishedAt": "2026-12-30T18:58:08.000Z",
       "durationSeconds": 1167,
-      "viewCount": 9786,
+      "viewCount": 13698,
       "kind": "video"
     },
     {
@@ -438,7 +476,7 @@
       "athlete": null,
       "publishedAt": "2026-12-30T18:18:45.000Z",
       "durationSeconds": 1674,
-      "viewCount": 14576,
+      "viewCount": 22613,
       "kind": "video"
     },
     {
@@ -457,7 +495,7 @@
       "athlete": null,
       "publishedAt": "2026-12-29T23:51:11.000Z",
       "durationSeconds": 698,
-      "viewCount": 12538,
+      "viewCount": 15216,
       "kind": "video"
     },
     {
@@ -476,7 +514,7 @@
       "athlete": null,
       "publishedAt": "2026-12-28T19:00:39.000Z",
       "durationSeconds": 721,
-      "viewCount": 118640,
+      "viewCount": 127378,
       "kind": "video"
     },
     {
@@ -495,7 +533,7 @@
       "athlete": null,
       "publishedAt": "2026-12-27T19:00:38.000Z",
       "durationSeconds": 1460,
-      "viewCount": 147537,
+      "viewCount": 154781,
       "kind": "video"
     },
     {
@@ -514,7 +552,7 @@
       "athlete": null,
       "publishedAt": "2026-12-27T15:29:45.000Z",
       "durationSeconds": 670,
-      "viewCount": 2876,
+      "viewCount": 2979,
       "kind": "video"
     },
     {
@@ -533,7 +571,7 @@
       "athlete": null,
       "publishedAt": "2026-12-23T09:05:23.000Z",
       "durationSeconds": 1159,
-      "viewCount": 50685,
+      "viewCount": 51681,
       "kind": "video"
     },
     {
@@ -552,7 +590,7 @@
       "athlete": null,
       "publishedAt": "2026-12-20T16:00:22.000Z",
       "durationSeconds": 1265,
-      "viewCount": 53966,
+      "viewCount": 54676,
       "kind": "video"
     },
     {
@@ -571,7 +609,7 @@
       "athlete": null,
       "publishedAt": "2026-12-20T15:14:46.000Z",
       "durationSeconds": 987,
-      "viewCount": 654711,
+      "viewCount": 677654,
       "kind": "video"
     },
     {
@@ -590,26 +628,7 @@
       "athlete": null,
       "publishedAt": "2026-12-17T13:50:30.000Z",
       "durationSeconds": 667,
-      "viewCount": 275099,
-      "kind": "video"
-    },
-    {
-      "id": "_7zDXchT7-0",
-      "videoId": "_7zDXchT7-0",
-      "title": "EPISODE 35 - IT'S JUST PAIN/PUKE",
-      "url": "https://www.youtube.com/watch?v=_7zDXchT7-0",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-12-15T01:00:07.000Z",
-      "durationSeconds": 2458,
-      "viewCount": 81981,
+      "viewCount": 279944,
       "kind": "video"
     },
     {
@@ -628,7 +647,7 @@
       "athlete": null,
       "publishedAt": "2026-12-13T21:14:46.000Z",
       "durationSeconds": 827,
-      "viewCount": 67909,
+      "viewCount": 68707,
       "kind": "video"
     },
     {
@@ -647,7 +666,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T19:01:44.000Z",
       "durationSeconds": 2105,
-      "viewCount": 143434,
+      "viewCount": 146488,
       "kind": "video"
     },
     {
@@ -666,7 +685,7 @@
       "athlete": null,
       "publishedAt": "2026-12-09T21:48:24.000Z",
       "durationSeconds": 359,
-      "viewCount": 2564,
+      "viewCount": 2600,
       "kind": "video"
     },
     {
@@ -685,7 +704,7 @@
       "athlete": null,
       "publishedAt": "2026-12-09T16:50:44.000Z",
       "durationSeconds": 899,
-      "viewCount": 13303,
+      "viewCount": 13335,
       "kind": "video"
     },
     {
@@ -704,7 +723,7 @@
       "athlete": null,
       "publishedAt": "2026-11-28T13:00:08.000Z",
       "durationSeconds": 1050,
-      "viewCount": 89862,
+      "viewCount": 90075,
       "kind": "video"
     },
     {
@@ -723,7 +742,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T21:05:05.000Z",
       "durationSeconds": 1207,
-      "viewCount": 42946,
+      "viewCount": 43029,
       "kind": "video"
     },
     {
@@ -742,7 +761,7 @@
       "athlete": null,
       "publishedAt": "2026-11-10T13:17:54.000Z",
       "durationSeconds": 844,
-      "viewCount": 36502,
+      "viewCount": 36509,
       "kind": "video"
     },
     {
@@ -761,7 +780,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T17:07:17.000Z",
       "durationSeconds": 1014,
-      "viewCount": 65606,
+      "viewCount": 65702,
       "kind": "video"
     },
     {
@@ -818,26 +837,7 @@
       "athlete": null,
       "publishedAt": "2026-03-06T16:10:58.000Z",
       "durationSeconds": 1168,
-      "viewCount": 20686,
-      "kind": "video"
-    },
-    {
-      "id": "3nB3X4gF9W0",
-      "videoId": "3nB3X4gF9W0",
-      "title": "2026 IS HEATING UP",
-      "url": "https://www.youtube.com/watch?v=3nB3X4gF9W0",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Max Jolliffe",
-        "slug": "max-jolliffe",
-        "handle": "woah_max",
-        "url": "https://www.youtube.com/@woah_max",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-02-22T15:08:07.000Z",
-      "durationSeconds": 875,
-      "viewCount": 128658,
+      "viewCount": 20699,
       "kind": "video"
     },
     {
@@ -856,7 +856,45 @@
       "athlete": null,
       "publishedAt": "2025-10-17T13:00:55.000Z",
       "durationSeconds": 1110,
-      "viewCount": 751523,
+      "viewCount": 752229,
+      "kind": "video"
+    },
+    {
+      "id": "_7zDXchT7-0",
+      "videoId": "_7zDXchT7-0",
+      "title": "EPISODE 35 - IT'S JUST PAIN/PUKE",
+      "url": "https://www.youtube.com/watch?v=_7zDXchT7-0",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-12-15T01:00:07.000Z",
+      "durationSeconds": 2458,
+      "viewCount": 82490,
+      "kind": "video"
+    },
+    {
+      "id": "3nB3X4gF9W0",
+      "videoId": "3nB3X4gF9W0",
+      "title": "2026 IS HEATING UP",
+      "url": "https://www.youtube.com/watch?v=3nB3X4gF9W0",
+      "discipline": "Trail",
+      "creator": {
+        "name": "Max Jolliffe",
+        "slug": "max-jolliffe",
+        "handle": "woah_max",
+        "url": "https://www.youtube.com/@woah_max",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-02-22T15:08:07.000Z",
+      "durationSeconds": 875,
+      "viewCount": 128757,
       "kind": "video"
     },
     {
@@ -875,7 +913,7 @@
       "athlete": null,
       "publishedAt": "2026-12-30T12:30:35.000Z",
       "durationSeconds": 1003,
-      "viewCount": 31253,
+      "viewCount": 39209,
       "kind": "video"
     },
     {
@@ -894,7 +932,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T14:27:46.000Z",
       "durationSeconds": 916,
-      "viewCount": 38108,
+      "viewCount": 38184,
       "kind": "video"
     },
     {
@@ -913,7 +951,7 @@
       "athlete": null,
       "publishedAt": "2026-12-16T17:37:54.000Z",
       "durationSeconds": 1318,
-      "viewCount": 31504,
+      "viewCount": 31673,
       "kind": "video"
     },
     {
@@ -932,7 +970,7 @@
       "athlete": null,
       "publishedAt": "2026-11-05T12:00:01.000Z",
       "durationSeconds": 801,
-      "viewCount": 10470,
+      "viewCount": 10491,
       "kind": "video"
     },
     {
@@ -951,7 +989,7 @@
       "athlete": null,
       "publishedAt": "2026-12-21T19:00:05.000Z",
       "durationSeconds": 828,
-      "viewCount": 197083,
+      "viewCount": 198784,
       "kind": "video"
     },
     {
@@ -970,7 +1008,7 @@
       "athlete": null,
       "publishedAt": "2026-12-20T19:00:01.000Z",
       "durationSeconds": 863,
-      "viewCount": 194195,
+      "viewCount": 197218,
       "kind": "video"
     },
     {
@@ -989,7 +1027,7 @@
       "athlete": null,
       "publishedAt": "2026-12-04T21:32:43.000Z",
       "durationSeconds": 893,
-      "viewCount": 7473,
+      "viewCount": 7506,
       "kind": "video"
     },
     {
@@ -1008,7 +1046,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T17:01:04.000Z",
       "durationSeconds": 1177,
-      "viewCount": 49128,
+      "viewCount": 49264,
       "kind": "video"
     },
     {
@@ -1027,7 +1065,7 @@
       "athlete": null,
       "publishedAt": "2026-12-13T16:00:25.000Z",
       "durationSeconds": 1199,
-      "viewCount": 125655,
+      "viewCount": 126031,
       "kind": "video"
     },
     {
@@ -1046,7 +1084,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T17:27:50.000Z",
       "durationSeconds": 519,
-      "viewCount": 103444,
+      "viewCount": 103735,
       "kind": "video"
     },
     {
@@ -1065,26 +1103,7 @@
       "athlete": null,
       "publishedAt": "2026-11-30T13:30:38.000Z",
       "durationSeconds": 1140,
-      "viewCount": 376068,
-      "kind": "video"
-    },
-    {
-      "id": "ge2eoBFZxwg",
-      "videoId": "ge2eoBFZxwg",
-      "title": "EPISODE 34 - Dexa Scan, 5K PR Attempt, Discipline",
-      "url": "https://www.youtube.com/watch?v=ge2eoBFZxwg",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-29T16:24:39.000Z",
-      "durationSeconds": 2017,
-      "viewCount": 122086,
+      "viewCount": 378243,
       "kind": "video"
     },
     {
@@ -1103,7 +1122,7 @@
       "athlete": null,
       "publishedAt": "2026-10-09T20:29:01.000Z",
       "durationSeconds": 3032,
-      "viewCount": 215377,
+      "viewCount": 216014,
       "kind": "video"
     },
     {
@@ -1122,7 +1141,7 @@
       "athlete": null,
       "publishedAt": "2026-11-17T18:16:33.000Z",
       "durationSeconds": 1903,
-      "viewCount": 406796,
+      "viewCount": 411486,
       "kind": "video"
     },
     {
@@ -1141,7 +1160,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:26:50.000Z",
       "durationSeconds": 1525,
-      "viewCount": 2572,
+      "viewCount": 2576,
       "kind": "video"
     },
     {
@@ -1160,7 +1179,7 @@
       "athlete": null,
       "publishedAt": "2026-12-02T05:56:20.000Z",
       "durationSeconds": 585,
-      "viewCount": 10719,
+      "viewCount": 10729,
       "kind": "video"
     },
     {
@@ -1179,7 +1198,7 @@
       "athlete": null,
       "publishedAt": "2026-11-14T21:30:10.000Z",
       "durationSeconds": 513,
-      "viewCount": 26129,
+      "viewCount": 26160,
       "kind": "video"
     },
     {
@@ -1198,7 +1217,7 @@
       "athlete": null,
       "publishedAt": "2026-10-13T22:39:29.000Z",
       "durationSeconds": 1723,
-      "viewCount": 584032,
+      "viewCount": 585067,
       "kind": "video"
     },
     {
@@ -1217,7 +1236,7 @@
       "athlete": null,
       "publishedAt": "2026-10-28T00:06:40.000Z",
       "durationSeconds": 818,
-      "viewCount": 21999,
+      "viewCount": 22017,
       "kind": "video"
     },
     {
@@ -1236,7 +1255,7 @@
       "athlete": null,
       "publishedAt": "2026-10-03T15:31:22.000Z",
       "durationSeconds": 923,
-      "viewCount": 74535,
+      "viewCount": 74559,
       "kind": "video"
     },
     {
@@ -1255,7 +1274,7 @@
       "athlete": null,
       "publishedAt": "2026-06-22T04:27:00.000Z",
       "durationSeconds": 22221,
-      "viewCount": 11135,
+      "viewCount": 11140,
       "kind": "video"
     },
     {
@@ -1293,26 +1312,7 @@
       "athlete": null,
       "publishedAt": "2025-09-19T15:05:04.000Z",
       "durationSeconds": 1303,
-      "viewCount": 48346,
-      "kind": "video"
-    },
-    {
-      "id": "-wyXfLgy7fQ",
-      "videoId": "-wyXfLgy7fQ",
-      "title": "MAMMOTH 200 GEAR BREAKDOWN",
-      "url": "https://www.youtube.com/watch?v=-wyXfLgy7fQ",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Max Jolliffe",
-        "slug": "max-jolliffe",
-        "handle": "woah_max",
-        "url": "https://www.youtube.com/@woah_max",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2025-10-23T20:43:51.000Z",
-      "durationSeconds": 1208,
-      "viewCount": 127696,
+      "viewCount": 48382,
       "kind": "video"
     },
     {
@@ -1331,7 +1331,45 @@
       "athlete": null,
       "publishedAt": "2025-08-08T21:00:29.000Z",
       "durationSeconds": 1244,
-      "viewCount": 346861,
+      "viewCount": 347300,
+      "kind": "video"
+    },
+    {
+      "id": "ge2eoBFZxwg",
+      "videoId": "ge2eoBFZxwg",
+      "title": "EPISODE 34 - Dexa Scan, 5K PR Attempt, Discipline",
+      "url": "https://www.youtube.com/watch?v=ge2eoBFZxwg",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-29T16:24:39.000Z",
+      "durationSeconds": 2017,
+      "viewCount": 122269,
+      "kind": "video"
+    },
+    {
+      "id": "-wyXfLgy7fQ",
+      "videoId": "-wyXfLgy7fQ",
+      "title": "MAMMOTH 200 GEAR BREAKDOWN",
+      "url": "https://www.youtube.com/watch?v=-wyXfLgy7fQ",
+      "discipline": "Trail",
+      "creator": {
+        "name": "Max Jolliffe",
+        "slug": "max-jolliffe",
+        "handle": "woah_max",
+        "url": "https://www.youtube.com/@woah_max",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2025-10-23T20:43:51.000Z",
+      "durationSeconds": 1208,
+      "viewCount": 127838,
       "kind": "video"
     },
     {
@@ -1350,7 +1388,7 @@
       "athlete": null,
       "publishedAt": "2026-12-28T16:16:06.000Z",
       "durationSeconds": 788,
-      "viewCount": 15812,
+      "viewCount": 16431,
       "kind": "video"
     },
     {
@@ -1369,7 +1407,7 @@
       "athlete": null,
       "publishedAt": "2026-12-04T15:00:02.000Z",
       "durationSeconds": 531,
-      "viewCount": 30417,
+      "viewCount": 30435,
       "kind": "video"
     },
     {
@@ -1388,7 +1426,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T18:06:57.000Z",
       "durationSeconds": 1167,
-      "viewCount": 39852,
+      "viewCount": 39959,
       "kind": "video"
     },
     {
@@ -1407,7 +1445,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T00:05:49.000Z",
       "durationSeconds": 734,
-      "viewCount": 12694,
+      "viewCount": 12732,
       "kind": "video"
     },
     {
@@ -1426,7 +1464,7 @@
       "athlete": null,
       "publishedAt": "2026-12-15T19:00:23.000Z",
       "durationSeconds": 833,
-      "viewCount": 210538,
+      "viewCount": 211408,
       "kind": "video"
     },
     {
@@ -1445,7 +1483,7 @@
       "athlete": null,
       "publishedAt": "2026-12-17T19:00:19.000Z",
       "durationSeconds": 1435,
-      "viewCount": 323523,
+      "viewCount": 329064,
       "kind": "video"
     },
     {
@@ -1464,7 +1502,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T09:18:23.000Z",
       "durationSeconds": 597,
-      "viewCount": 5765,
+      "viewCount": 5770,
       "kind": "video"
     },
     {
@@ -1483,7 +1521,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T19:59:10.000Z",
       "durationSeconds": 1452,
-      "viewCount": 88140,
+      "viewCount": 88301,
       "kind": "video"
     },
     {
@@ -1502,7 +1540,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T16:00:10.000Z",
       "durationSeconds": 876,
-      "viewCount": 33788,
+      "viewCount": 33837,
       "kind": "video"
     },
     {
@@ -1521,7 +1559,7 @@
       "athlete": null,
       "publishedAt": "2026-12-01T20:00:19.000Z",
       "durationSeconds": 709,
-      "viewCount": 449783,
+      "viewCount": 452465,
       "kind": "video"
     },
     {
@@ -1540,26 +1578,7 @@
       "athlete": null,
       "publishedAt": "2026-11-07T13:58:01.000Z",
       "durationSeconds": 1686,
-      "viewCount": 696851,
-      "kind": "video"
-    },
-    {
-      "id": "wd3mAni5QjI",
-      "videoId": "wd3mAni5QjI",
-      "title": "EPISODE 33 - Belief in Action",
-      "url": "https://www.youtube.com/watch?v=wd3mAni5QjI",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-13T01:01:04.000Z",
-      "durationSeconds": 1466,
-      "viewCount": 98448,
+      "viewCount": 700409,
       "kind": "video"
     },
     {
@@ -1578,7 +1597,7 @@
       "athlete": null,
       "publishedAt": "2026-05-29T15:42:53.000Z",
       "durationSeconds": 903,
-      "viewCount": 23716,
+      "viewCount": 23737,
       "kind": "video"
     },
     {
@@ -1597,7 +1616,7 @@
       "athlete": null,
       "publishedAt": "2026-10-26T19:53:20.000Z",
       "durationSeconds": 3650,
-      "viewCount": 120598,
+      "viewCount": 121091,
       "kind": "video"
     },
     {
@@ -1616,7 +1635,7 @@
       "athlete": null,
       "publishedAt": "2026-11-16T01:27:37.000Z",
       "durationSeconds": 1143,
-      "viewCount": 2790,
+      "viewCount": 2795,
       "kind": "video"
     },
     {
@@ -1635,7 +1654,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T17:19:35.000Z",
       "durationSeconds": 773,
-      "viewCount": 12806,
+      "viewCount": 12809,
       "kind": "video"
     },
     {
@@ -1654,7 +1673,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T22:00:13.000Z",
       "durationSeconds": 345,
-      "viewCount": 95691,
+      "viewCount": 95733,
       "kind": "video"
     },
     {
@@ -1673,7 +1692,7 @@
       "athlete": null,
       "publishedAt": "2026-10-10T07:44:26.000Z",
       "durationSeconds": 2054,
-      "viewCount": 39432,
+      "viewCount": 39468,
       "kind": "video"
     },
     {
@@ -1692,7 +1711,7 @@
       "athlete": null,
       "publishedAt": "2026-09-14T17:01:16.000Z",
       "durationSeconds": 894,
-      "viewCount": 24329,
+      "viewCount": 24334,
       "kind": "video"
     },
     {
@@ -1711,7 +1730,7 @@
       "athlete": null,
       "publishedAt": "2026-09-26T18:27:47.000Z",
       "durationSeconds": 633,
-      "viewCount": 59933,
+      "viewCount": 59946,
       "kind": "video"
     },
     {
@@ -1768,7 +1787,26 @@
       "athlete": null,
       "publishedAt": "2025-06-28T00:42:42.000Z",
       "durationSeconds": 426,
-      "viewCount": 29201,
+      "viewCount": 29206,
+      "kind": "video"
+    },
+    {
+      "id": "wd3mAni5QjI",
+      "videoId": "wd3mAni5QjI",
+      "title": "EPISODE 33 - Belief in Action",
+      "url": "https://www.youtube.com/watch?v=wd3mAni5QjI",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-11-13T01:01:04.000Z",
+      "durationSeconds": 1466,
+      "viewCount": 98533,
       "kind": "video"
     },
     {
@@ -1787,7 +1825,7 @@
       "athlete": null,
       "publishedAt": "2025-09-03T17:13:31.000Z",
       "durationSeconds": 934,
-      "viewCount": 272047,
+      "viewCount": 272411,
       "kind": "video"
     },
     {
@@ -1806,7 +1844,7 @@
       "athlete": null,
       "publishedAt": "2026-12-26T12:30:16.000Z",
       "durationSeconds": 1629,
-      "viewCount": 33004,
+      "viewCount": 33778,
       "kind": "video"
     },
     {
@@ -1825,7 +1863,7 @@
       "athlete": null,
       "publishedAt": "2026-11-26T14:23:10.000Z",
       "durationSeconds": 935,
-      "viewCount": 40874,
+      "viewCount": 40886,
       "kind": "video"
     },
     {
@@ -1844,7 +1882,7 @@
       "athlete": null,
       "publishedAt": "2026-10-16T20:08:03.000Z",
       "durationSeconds": 1425,
-      "viewCount": 70121,
+      "viewCount": 70187,
       "kind": "video"
     },
     {
@@ -1863,7 +1901,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T02:05:20.000Z",
       "durationSeconds": 670,
-      "viewCount": 12086,
+      "viewCount": 12097,
       "kind": "video"
     },
     {
@@ -1882,7 +1920,7 @@
       "athlete": null,
       "publishedAt": "2026-12-10T19:00:02.000Z",
       "durationSeconds": 1308,
-      "viewCount": 199460,
+      "viewCount": 199979,
       "kind": "video"
     },
     {
@@ -1901,7 +1939,7 @@
       "athlete": null,
       "publishedAt": "2026-11-20T16:27:51.000Z",
       "durationSeconds": 671,
-      "viewCount": 10046,
+      "viewCount": 10047,
       "kind": "video"
     },
     {
@@ -1920,7 +1958,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T14:05:02.000Z",
       "durationSeconds": 1314,
-      "viewCount": 47986,
+      "viewCount": 48090,
       "kind": "video"
     },
     {
@@ -1939,7 +1977,7 @@
       "athlete": null,
       "publishedAt": "2026-12-03T16:00:09.000Z",
       "durationSeconds": 854,
-      "viewCount": 105907,
+      "viewCount": 106963,
       "kind": "video"
     },
     {
@@ -1958,7 +1996,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:11:04.000Z",
       "durationSeconds": 831,
-      "viewCount": 298893,
+      "viewCount": 301681,
       "kind": "video"
     },
     {
@@ -1977,26 +2015,7 @@
       "athlete": null,
       "publishedAt": "2026-10-30T13:00:33.000Z",
       "durationSeconds": 1313,
-      "viewCount": 107264,
-      "kind": "video"
-    },
-    {
-      "id": "tbzwnLXRZCw",
-      "videoId": "tbzwnLXRZCw",
-      "title": "EPISODE 32 - Obsessed or Average",
-      "url": "https://www.youtube.com/watch?v=tbzwnLXRZCw",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-31T20:00:32.000Z",
-      "durationSeconds": 1867,
-      "viewCount": 134107,
+      "viewCount": 107377,
       "kind": "video"
     },
     {
@@ -2015,7 +2034,7 @@
       "athlete": null,
       "publishedAt": "2026-01-23T19:01:28.000Z",
       "durationSeconds": 735,
-      "viewCount": 62069,
+      "viewCount": 62102,
       "kind": "video"
     },
     {
@@ -2034,7 +2053,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T02:46:42.000Z",
       "durationSeconds": 1622,
-      "viewCount": 300929,
+      "viewCount": 301950,
       "kind": "video"
     },
     {
@@ -2072,7 +2091,7 @@
       "athlete": null,
       "publishedAt": "2026-10-15T04:50:41.000Z",
       "durationSeconds": 803,
-      "viewCount": 34040,
+      "viewCount": 34047,
       "kind": "video"
     },
     {
@@ -2091,7 +2110,7 @@
       "athlete": null,
       "publishedAt": "2026-10-11T20:45:11.000Z",
       "durationSeconds": 747,
-      "viewCount": 89682,
+      "viewCount": 89763,
       "kind": "video"
     },
     {
@@ -2110,7 +2129,7 @@
       "athlete": null,
       "publishedAt": "2026-10-07T05:36:13.000Z",
       "durationSeconds": 1454,
-      "viewCount": 37881,
+      "viewCount": 37911,
       "kind": "video"
     },
     {
@@ -2129,7 +2148,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T21:06:57.000Z",
       "durationSeconds": 950,
-      "viewCount": 10899,
+      "viewCount": 10901,
       "kind": "video"
     },
     {
@@ -2148,7 +2167,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T17:28:18.000Z",
       "durationSeconds": 1124,
-      "viewCount": 92627,
+      "viewCount": 92648,
       "kind": "video"
     },
     {
@@ -2205,7 +2224,26 @@
       "athlete": null,
       "publishedAt": "2025-02-26T15:14:48.000Z",
       "durationSeconds": 517,
-      "viewCount": 18877,
+      "viewCount": 18881,
+      "kind": "video"
+    },
+    {
+      "id": "tbzwnLXRZCw",
+      "videoId": "tbzwnLXRZCw",
+      "title": "EPISODE 32 - Obsessed or Average",
+      "url": "https://www.youtube.com/watch?v=tbzwnLXRZCw",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-31T20:00:32.000Z",
+      "durationSeconds": 1867,
+      "viewCount": 134184,
       "kind": "video"
     },
     {
@@ -2224,7 +2262,7 @@
       "athlete": null,
       "publishedAt": "2025-06-13T16:41:11.000Z",
       "durationSeconds": 860,
-      "viewCount": 122250,
+      "viewCount": 122341,
       "kind": "video"
     },
     {
@@ -2243,7 +2281,7 @@
       "athlete": null,
       "publishedAt": "2026-12-23T12:30:25.000Z",
       "durationSeconds": 821,
-      "viewCount": 59234,
+      "viewCount": 60333,
       "kind": "video"
     },
     {
@@ -2262,7 +2300,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T14:00:29.000Z",
       "durationSeconds": 952,
-      "viewCount": 54745,
+      "viewCount": 54775,
       "kind": "video"
     },
     {
@@ -2281,7 +2319,7 @@
       "athlete": null,
       "publishedAt": "2026-10-12T16:36:15.000Z",
       "durationSeconds": 1521,
-      "viewCount": 365952,
+      "viewCount": 366572,
       "kind": "video"
     },
     {
@@ -2300,7 +2338,7 @@
       "athlete": null,
       "publishedAt": "2026-10-02T03:03:04.000Z",
       "durationSeconds": 1100,
-      "viewCount": 15947,
+      "viewCount": 15958,
       "kind": "video"
     },
     {
@@ -2319,7 +2357,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T19:00:24.000Z",
       "durationSeconds": 923,
-      "viewCount": 266706,
+      "viewCount": 266900,
       "kind": "video"
     },
     {
@@ -2338,7 +2376,7 @@
       "athlete": null,
       "publishedAt": "2026-11-06T06:24:56.000Z",
       "durationSeconds": 397,
-      "viewCount": 3378,
+      "viewCount": 3383,
       "kind": "video"
     },
     {
@@ -2357,7 +2395,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T16:26:49.000Z",
       "durationSeconds": 1590,
-      "viewCount": 71694,
+      "viewCount": 71768,
       "kind": "video"
     },
     {
@@ -2376,7 +2414,7 @@
       "athlete": null,
       "publishedAt": "2026-11-29T16:00:08.000Z",
       "durationSeconds": 1098,
-      "viewCount": 42021,
+      "viewCount": 42071,
       "kind": "video"
     },
     {
@@ -2395,7 +2433,7 @@
       "athlete": null,
       "publishedAt": "2026-11-27T06:00:03.000Z",
       "durationSeconds": 1979,
-      "viewCount": 401962,
+      "viewCount": 404086,
       "kind": "video"
     },
     {
@@ -2414,26 +2452,7 @@
       "athlete": null,
       "publishedAt": "2026-10-23T13:00:06.000Z",
       "durationSeconds": 1579,
-      "viewCount": 206877,
-      "kind": "video"
-    },
-    {
-      "id": "k2AsPBdCsgc",
-      "videoId": "k2AsPBdCsgc",
-      "title": "EPISODE 31 - THE CHICAGO MARATHON (NEW PR)",
-      "url": "https://www.youtube.com/watch?v=k2AsPBdCsgc",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-16T00:54:43.000Z",
-      "durationSeconds": 1886,
-      "viewCount": 260686,
+      "viewCount": 206997,
       "kind": "video"
     },
     {
@@ -2452,7 +2471,7 @@
       "athlete": null,
       "publishedAt": "2025-10-07T23:55:07.000Z",
       "durationSeconds": 773,
-      "viewCount": 14994,
+      "viewCount": 15006,
       "kind": "video"
     },
     {
@@ -2471,7 +2490,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T19:14:55.000Z",
       "durationSeconds": 3717,
-      "viewCount": 160409,
+      "viewCount": 160710,
       "kind": "video"
     },
     {
@@ -2490,7 +2509,7 @@
       "athlete": null,
       "publishedAt": "2026-10-04T20:14:18.000Z",
       "durationSeconds": 605,
-      "viewCount": 6288,
+      "viewCount": 6293,
       "kind": "video"
     },
     {
@@ -2509,7 +2528,7 @@
       "athlete": null,
       "publishedAt": "2026-10-08T06:59:46.000Z",
       "durationSeconds": 662,
-      "viewCount": 21392,
+      "viewCount": 21395,
       "kind": "video"
     },
     {
@@ -2528,7 +2547,7 @@
       "athlete": null,
       "publishedAt": "2026-09-25T22:30:06.000Z",
       "durationSeconds": 309,
-      "viewCount": 914116,
+      "viewCount": 916197,
       "kind": "video"
     },
     {
@@ -2547,7 +2566,7 @@
       "athlete": null,
       "publishedAt": "2026-09-30T07:08:32.000Z",
       "durationSeconds": 979,
-      "viewCount": 33775,
+      "viewCount": 33822,
       "kind": "video"
     },
     {
@@ -2566,7 +2585,7 @@
       "athlete": null,
       "publishedAt": "2026-07-25T19:57:10.000Z",
       "durationSeconds": 957,
-      "viewCount": 12526,
+      "viewCount": 12528,
       "kind": "video"
     },
     {
@@ -2585,7 +2604,7 @@
       "athlete": null,
       "publishedAt": "2026-08-22T16:44:30.000Z",
       "durationSeconds": 1110,
-      "viewCount": 67388,
+      "viewCount": 67414,
       "kind": "video"
     },
     {
@@ -2604,7 +2623,7 @@
       "athlete": null,
       "publishedAt": "2025-07-08T17:35:39.000Z",
       "durationSeconds": 348,
-      "viewCount": 1605,
+      "viewCount": 1608,
       "kind": "video"
     },
     {
@@ -2627,6 +2646,25 @@
       "kind": "video"
     },
     {
+      "id": "k2AsPBdCsgc",
+      "videoId": "k2AsPBdCsgc",
+      "title": "EPISODE 31 - THE CHICAGO MARATHON (NEW PR)",
+      "url": "https://www.youtube.com/watch?v=k2AsPBdCsgc",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-10-16T00:54:43.000Z",
+      "durationSeconds": 1886,
+      "viewCount": 260829,
+      "kind": "video"
+    },
+    {
       "id": "HR2HMPjCKuU",
       "videoId": "HR2HMPjCKuU",
       "title": "BLACK CANYON 50K",
@@ -2642,7 +2680,7 @@
       "athlete": null,
       "publishedAt": "2025-04-21T16:39:16.000Z",
       "durationSeconds": 947,
-      "viewCount": 317649,
+      "viewCount": 318051,
       "kind": "video"
     },
     {
@@ -2661,7 +2699,7 @@
       "athlete": null,
       "publishedAt": "2026-12-21T12:30:30.000Z",
       "durationSeconds": 707,
-      "viewCount": 17027,
+      "viewCount": 17105,
       "kind": "video"
     },
     {
@@ -2680,7 +2718,7 @@
       "athlete": null,
       "publishedAt": "2026-11-02T01:00:06.000Z",
       "durationSeconds": 1644,
-      "viewCount": 40146,
+      "viewCount": 40150,
       "kind": "video"
     },
     {
@@ -2699,7 +2737,7 @@
       "athlete": null,
       "publishedAt": "2026-10-06T12:00:47.000Z",
       "durationSeconds": 1954,
-      "viewCount": 75261,
+      "viewCount": 75306,
       "kind": "video"
     },
     {
@@ -2718,7 +2756,7 @@
       "athlete": null,
       "publishedAt": "2026-08-21T21:59:57.000Z",
       "durationSeconds": 583,
-      "viewCount": 8929,
+      "viewCount": 8932,
       "kind": "video"
     },
     {
@@ -2737,26 +2775,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T19:00:02.000Z",
       "durationSeconds": 1837,
-      "viewCount": 263935,
-      "kind": "video"
-    },
-    {
-      "id": "-L00OEDww4A",
-      "videoId": "-L00OEDww4A",
-      "title": "My First Backyard Ultra! The Barnyard Backyard at Luvin' Arms #backyardultra",
-      "url": "https://www.youtube.com/watch?v=-L00OEDww4A",
-      "discipline": "Trail",
-      "creator": {
-        "name": "Sage Canaday",
-        "slug": "sage-canaday",
-        "handle": "Vo2maxProductions",
-        "url": "https://www.youtube.com/@Vo2maxProductions",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-11-03T21:34:03.000Z",
-      "durationSeconds": 694,
-      "viewCount": 15880,
+      "viewCount": 264491,
       "kind": "video"
     },
     {
@@ -2775,7 +2794,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:41:18.000Z",
       "durationSeconds": 1702,
-      "viewCount": 46354,
+      "viewCount": 46398,
       "kind": "video"
     },
     {
@@ -2794,7 +2813,7 @@
       "athlete": null,
       "publishedAt": "2026-11-22T16:00:30.000Z",
       "durationSeconds": 1195,
-      "viewCount": 60335,
+      "viewCount": 60380,
       "kind": "video"
     },
     {
@@ -2813,26 +2832,7 @@
       "athlete": null,
       "publishedAt": "2026-11-19T17:00:26.000Z",
       "durationSeconds": 724,
-      "viewCount": 163802,
-      "kind": "video"
-    },
-    {
-      "id": "zbwFpIBnGPM",
-      "videoId": "zbwFpIBnGPM",
-      "title": "EPISODE 30 - RESILIENCY or death",
-      "url": "https://www.youtube.com/watch?v=zbwFpIBnGPM",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-10-02T00:30:08.000Z",
-      "durationSeconds": 2204,
-      "viewCount": 118554,
+      "viewCount": 164694,
       "kind": "video"
     },
     {
@@ -2851,7 +2851,7 @@
       "athlete": null,
       "publishedAt": "2025-09-05T21:51:40.000Z",
       "durationSeconds": 519,
-      "viewCount": 28375,
+      "viewCount": 28395,
       "kind": "video"
     },
     {
@@ -2870,7 +2870,7 @@
       "athlete": null,
       "publishedAt": "2026-07-28T16:01:07.000Z",
       "durationSeconds": 364,
-      "viewCount": 26878,
+      "viewCount": 26973,
       "kind": "video"
     },
     {
@@ -2889,7 +2889,7 @@
       "athlete": null,
       "publishedAt": "2026-09-27T21:39:04.000Z",
       "durationSeconds": 1161,
-      "viewCount": 5445,
+      "viewCount": 5447,
       "kind": "video"
     },
     {
@@ -2908,7 +2908,7 @@
       "athlete": null,
       "publishedAt": "2026-08-27T02:11:28.000Z",
       "durationSeconds": 1191,
-      "viewCount": 47323,
+      "viewCount": 47351,
       "kind": "video"
     },
     {
@@ -2927,7 +2927,7 @@
       "athlete": null,
       "publishedAt": "2026-08-30T21:45:06.000Z",
       "durationSeconds": 739,
-      "viewCount": 117789,
+      "viewCount": 117913,
       "kind": "video"
     },
     {
@@ -2946,7 +2946,7 @@
       "athlete": null,
       "publishedAt": "2026-09-22T16:29:33.000Z",
       "durationSeconds": 706,
-      "viewCount": 31853,
+      "viewCount": 31892,
       "kind": "video"
     },
     {
@@ -2965,7 +2965,7 @@
       "athlete": null,
       "publishedAt": "2026-08-08T19:23:08.000Z",
       "durationSeconds": 1092,
-      "viewCount": 75442,
+      "viewCount": 75469,
       "kind": "video"
     },
     {
@@ -3007,22 +3007,22 @@
       "kind": "video"
     },
     {
-      "id": "euOpy884bgQ",
-      "videoId": "euOpy884bgQ",
-      "title": "KING OF MOAB",
-      "url": "https://www.youtube.com/watch?v=euOpy884bgQ",
-      "discipline": "Trail",
+      "id": "zbwFpIBnGPM",
+      "videoId": "zbwFpIBnGPM",
+      "title": "EPISODE 30 - RESILIENCY or death",
+      "url": "https://www.youtube.com/watch?v=zbwFpIBnGPM",
+      "discipline": "Distance",
       "creator": {
-        "name": "Max Jolliffe",
-        "slug": "max-jolliffe",
-        "handle": "woah_max",
-        "url": "https://www.youtube.com/@woah_max",
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
         "kind": "athlete"
       },
       "athlete": null,
-      "publishedAt": "2025-03-21T16:00:06.000Z",
-      "durationSeconds": 3149,
-      "viewCount": 2305009,
+      "publishedAt": "2026-10-02T00:30:08.000Z",
+      "durationSeconds": 2204,
+      "viewCount": 118578,
       "kind": "video"
     },
     {
@@ -3041,7 +3041,7 @@
       "athlete": null,
       "publishedAt": "2026-12-19T12:30:14.000Z",
       "durationSeconds": 1605,
-      "viewCount": 56585,
+      "viewCount": 56878,
       "kind": "video"
     },
     {
@@ -3060,7 +3060,7 @@
       "athlete": null,
       "publishedAt": "2026-09-16T16:53:34.000Z",
       "durationSeconds": 1396,
-      "viewCount": 47057,
+      "viewCount": 47089,
       "kind": "video"
     },
     {
@@ -3079,7 +3079,7 @@
       "athlete": null,
       "publishedAt": "2026-08-12T19:14:44.000Z",
       "durationSeconds": 509,
-      "viewCount": 6569,
+      "viewCount": 6573,
       "kind": "video"
     },
     {
@@ -3098,7 +3098,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T18:00:07.000Z",
       "durationSeconds": 2122,
-      "viewCount": 362071,
+      "viewCount": 362488,
       "kind": "video"
     },
     {
@@ -3117,7 +3117,7 @@
       "athlete": null,
       "publishedAt": "2026-09-01T12:54:41.000Z",
       "durationSeconds": 940,
-      "viewCount": 81245,
+      "viewCount": 81315,
       "kind": "video"
     },
     {
@@ -3136,7 +3136,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T16:00:20.000Z",
       "durationSeconds": 1205,
-      "viewCount": 49370,
+      "viewCount": 49383,
       "kind": "video"
     },
     {
@@ -3155,26 +3155,7 @@
       "athlete": null,
       "publishedAt": "2026-11-15T17:00:04.000Z",
       "durationSeconds": 924,
-      "viewCount": 219490,
-      "kind": "video"
-    },
-    {
-      "id": "a5fdwFOtCzk",
-      "videoId": "a5fdwFOtCzk",
-      "title": "EPISODE 29 - Hard work, Sacrifice & Sweat",
-      "url": "https://www.youtube.com/watch?v=a5fdwFOtCzk",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-17T01:30:25.000Z",
-      "durationSeconds": 2018,
-      "viewCount": 104227,
+      "viewCount": 220619,
       "kind": "video"
     },
     {
@@ -3193,7 +3174,7 @@
       "athlete": null,
       "publishedAt": "2025-08-23T01:01:58.000Z",
       "durationSeconds": 496,
-      "viewCount": 22911,
+      "viewCount": 22914,
       "kind": "video"
     },
     {
@@ -3212,7 +3193,7 @@
       "athlete": null,
       "publishedAt": "2026-07-18T15:45:00.000Z",
       "durationSeconds": 3212,
-      "viewCount": 101218,
+      "viewCount": 101565,
       "kind": "video"
     },
     {
@@ -3231,7 +3212,7 @@
       "athlete": null,
       "publishedAt": "2026-09-20T18:21:24.000Z",
       "durationSeconds": 948,
-      "viewCount": 7047,
+      "viewCount": 7057,
       "kind": "video"
     },
     {
@@ -3250,7 +3231,7 @@
       "athlete": null,
       "publishedAt": "2026-08-20T03:19:14.000Z",
       "durationSeconds": 1245,
-      "viewCount": 27923,
+      "viewCount": 27952,
       "kind": "video"
     },
     {
@@ -3269,7 +3250,7 @@
       "athlete": null,
       "publishedAt": "2026-08-14T15:00:06.000Z",
       "durationSeconds": 1175,
-      "viewCount": 582803,
+      "viewCount": 584356,
       "kind": "video"
     },
     {
@@ -3288,7 +3269,7 @@
       "athlete": null,
       "publishedAt": "2026-09-12T22:23:02.000Z",
       "durationSeconds": 1002,
-      "viewCount": 41321,
+      "viewCount": 41357,
       "kind": "video"
     },
     {
@@ -3307,7 +3288,7 @@
       "athlete": null,
       "publishedAt": "2026-04-25T15:39:20.000Z",
       "durationSeconds": 1376,
-      "viewCount": 61323,
+      "viewCount": 61343,
       "kind": "video"
     },
     {
@@ -3349,6 +3330,25 @@
       "kind": "video"
     },
     {
+      "id": "a5fdwFOtCzk",
+      "videoId": "a5fdwFOtCzk",
+      "title": "EPISODE 29 - Hard work, Sacrifice & Sweat",
+      "url": "https://www.youtube.com/watch?v=a5fdwFOtCzk",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-17T01:30:25.000Z",
+      "durationSeconds": 2018,
+      "viewCount": 104252,
+      "kind": "video"
+    },
+    {
       "id": "xIzbfYjNK1M",
       "videoId": "xIzbfYjNK1M",
       "title": "adidas evo SL 2",
@@ -3364,7 +3364,7 @@
       "athlete": null,
       "publishedAt": "2026-12-17T12:30:37.000Z",
       "durationSeconds": 880,
-      "viewCount": 114413,
+      "viewCount": 115241,
       "kind": "video"
     },
     {
@@ -3383,7 +3383,7 @@
       "athlete": null,
       "publishedAt": "2026-09-11T13:00:09.000Z",
       "durationSeconds": 1191,
-      "viewCount": 35277,
+      "viewCount": 35290,
       "kind": "video"
     },
     {
@@ -3402,7 +3402,7 @@
       "athlete": null,
       "publishedAt": "2026-07-20T21:48:31.000Z",
       "durationSeconds": 888,
-      "viewCount": 9006,
+      "viewCount": 9011,
       "kind": "video"
     },
     {
@@ -3421,7 +3421,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T17:39:16.000Z",
       "durationSeconds": 1222,
-      "viewCount": 51979,
+      "viewCount": 52044,
       "kind": "video"
     },
     {
@@ -3440,7 +3440,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T16:00:04.000Z",
       "durationSeconds": 1196,
-      "viewCount": 72386,
+      "viewCount": 72429,
       "kind": "video"
     },
     {
@@ -3459,26 +3459,7 @@
       "athlete": null,
       "publishedAt": "2026-11-12T17:00:07.000Z",
       "durationSeconds": 605,
-      "viewCount": 1105432,
-      "kind": "video"
-    },
-    {
-      "id": "d3zgXyA4yMo",
-      "videoId": "d3zgXyA4yMo",
-      "title": "EPISODE 28 - BELIEVE or die trying",
-      "url": "https://www.youtube.com/watch?v=d3zgXyA4yMo",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-09-03T01:00:30.000Z",
-      "durationSeconds": 1759,
-      "viewCount": 164318,
+      "viewCount": 1109136,
       "kind": "video"
     },
     {
@@ -3516,7 +3497,7 @@
       "athlete": null,
       "publishedAt": "2026-07-13T16:00:25.000Z",
       "durationSeconds": 746,
-      "viewCount": 84335,
+      "viewCount": 84568,
       "kind": "video"
     },
     {
@@ -3535,7 +3516,7 @@
       "athlete": null,
       "publishedAt": "2026-09-13T17:51:38.000Z",
       "durationSeconds": 526,
-      "viewCount": 6040,
+      "viewCount": 6042,
       "kind": "video"
     },
     {
@@ -3554,7 +3535,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T10:16:48.000Z",
       "durationSeconds": 1450,
-      "viewCount": 8047,
+      "viewCount": 8058,
       "kind": "video"
     },
     {
@@ -3573,7 +3554,7 @@
       "athlete": null,
       "publishedAt": "2026-07-17T20:00:25.000Z",
       "durationSeconds": 262,
-      "viewCount": 229437,
+      "viewCount": 229668,
       "kind": "video"
     },
     {
@@ -3592,7 +3573,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T08:09:35.000Z",
       "durationSeconds": 1546,
-      "viewCount": 45481,
+      "viewCount": 45554,
       "kind": "video"
     },
     {
@@ -3611,7 +3592,7 @@
       "athlete": null,
       "publishedAt": "2026-04-18T15:42:32.000Z",
       "durationSeconds": 1163,
-      "viewCount": 79732,
+      "viewCount": 79748,
       "kind": "video"
     },
     {
@@ -3653,6 +3634,25 @@
       "kind": "video"
     },
     {
+      "id": "d3zgXyA4yMo",
+      "videoId": "d3zgXyA4yMo",
+      "title": "EPISODE 28 - BELIEVE or die trying",
+      "url": "https://www.youtube.com/watch?v=d3zgXyA4yMo",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-09-03T01:00:30.000Z",
+      "durationSeconds": 1759,
+      "viewCount": 164345,
+      "kind": "video"
+    },
+    {
       "id": "hKQm-Beg0Os",
       "videoId": "hKQm-Beg0Os",
       "title": "Brooks Glycerin Max 3",
@@ -3668,7 +3668,7 @@
       "athlete": null,
       "publishedAt": "2026-12-15T12:30:39.000Z",
       "durationSeconds": 819,
-      "viewCount": 31786,
+      "viewCount": 32056,
       "kind": "video"
     },
     {
@@ -3687,7 +3687,7 @@
       "athlete": null,
       "publishedAt": "2026-09-05T13:00:40.000Z",
       "durationSeconds": 1327,
-      "viewCount": 45071,
+      "viewCount": 45079,
       "kind": "video"
     },
     {
@@ -3725,7 +3725,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T07:59:54.000Z",
       "durationSeconds": 1067,
-      "viewCount": 39078,
+      "viewCount": 39115,
       "kind": "video"
     },
     {
@@ -3744,7 +3744,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T16:00:04.000Z",
       "durationSeconds": 909,
-      "viewCount": 75799,
+      "viewCount": 75902,
       "kind": "video"
     },
     {
@@ -3763,26 +3763,7 @@
       "athlete": null,
       "publishedAt": "2026-11-08T17:00:31.000Z",
       "durationSeconds": 1231,
-      "viewCount": 225650,
-      "kind": "video"
-    },
-    {
-      "id": "ZyZv7mSGjkI",
-      "videoId": "ZyZv7mSGjkI",
-      "title": "EPISODE 27 - Edmonton Half (ish) Marathon",
-      "url": "https://www.youtube.com/watch?v=ZyZv7mSGjkI",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-22T00:45:34.000Z",
-      "durationSeconds": 1629,
-      "viewCount": 94583,
+      "viewCount": 226751,
       "kind": "video"
     },
     {
@@ -3801,7 +3782,7 @@
       "athlete": null,
       "publishedAt": "2025-07-25T22:28:28.000Z",
       "durationSeconds": 668,
-      "viewCount": 25092,
+      "viewCount": 25094,
       "kind": "video"
     },
     {
@@ -3820,7 +3801,7 @@
       "athlete": null,
       "publishedAt": "2026-09-06T18:20:10.000Z",
       "durationSeconds": 809,
-      "viewCount": 11247,
+      "viewCount": 11249,
       "kind": "video"
     },
     {
@@ -3839,7 +3820,7 @@
       "athlete": null,
       "publishedAt": "2026-07-03T00:44:43.000Z",
       "durationSeconds": 1528,
-      "viewCount": 9043,
+      "viewCount": 9050,
       "kind": "video"
     },
     {
@@ -3858,7 +3839,7 @@
       "athlete": null,
       "publishedAt": "2026-07-12T21:30:06.000Z",
       "durationSeconds": 273,
-      "viewCount": 35535,
+      "viewCount": 35543,
       "kind": "video"
     },
     {
@@ -3877,7 +3858,7 @@
       "athlete": null,
       "publishedAt": "2026-08-05T15:21:01.000Z",
       "durationSeconds": 1980,
-      "viewCount": 29341,
+      "viewCount": 29364,
       "kind": "video"
     },
     {
@@ -3896,7 +3877,7 @@
       "athlete": null,
       "publishedAt": "2026-04-04T18:10:11.000Z",
       "durationSeconds": 1215,
-      "viewCount": 94708,
+      "viewCount": 94723,
       "kind": "video"
     },
     {
@@ -3919,6 +3900,25 @@
       "kind": "video"
     },
     {
+      "id": "ZyZv7mSGjkI",
+      "videoId": "ZyZv7mSGjkI",
+      "title": "EPISODE 27 - Edmonton Half (ish) Marathon",
+      "url": "https://www.youtube.com/watch?v=ZyZv7mSGjkI",
+      "discipline": "Distance",
+      "creator": {
+        "name": "Truett Hanes",
+        "slug": "truett-hanes",
+        "handle": "truetthanes",
+        "url": "https://www.youtube.com/@truetthanes",
+        "kind": "athlete"
+      },
+      "athlete": null,
+      "publishedAt": "2026-08-22T00:45:34.000Z",
+      "durationSeconds": 1629,
+      "viewCount": 94606,
+      "kind": "video"
+    },
+    {
       "id": "JrxjWa6cvrI",
       "videoId": "JrxjWa6cvrI",
       "title": "the running event 2026 - TRE",
@@ -3934,7 +3934,7 @@
       "athlete": null,
       "publishedAt": "2026-12-12T20:02:17.000Z",
       "durationSeconds": 4436,
-      "viewCount": 59658,
+      "viewCount": 59822,
       "kind": "video"
     },
     {
@@ -3953,7 +3953,7 @@
       "athlete": null,
       "publishedAt": "2026-08-25T12:45:15.000Z",
       "durationSeconds": 2221,
-      "viewCount": 47963,
+      "viewCount": 47971,
       "kind": "video"
     },
     {
@@ -3972,7 +3972,7 @@
       "athlete": null,
       "publishedAt": "2026-04-15T15:54:48.000Z",
       "durationSeconds": 507,
-      "viewCount": 11781,
+      "viewCount": 11786,
       "kind": "video"
     },
     {
@@ -3991,7 +3991,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T15:51:06.000Z",
       "durationSeconds": 1041,
-      "viewCount": 37235,
+      "viewCount": 37272,
       "kind": "video"
     },
     {
@@ -4010,7 +4010,7 @@
       "athlete": null,
       "publishedAt": "2026-10-24T15:00:06.000Z",
       "durationSeconds": 1127,
-      "viewCount": 97373,
+      "viewCount": 97381,
       "kind": "video"
     },
     {
@@ -4029,26 +4029,7 @@
       "athlete": null,
       "publishedAt": "2026-11-04T17:00:21.000Z",
       "durationSeconds": 792,
-      "viewCount": 237959,
-      "kind": "video"
-    },
-    {
-      "id": "YxLk_CqCSbE",
-      "videoId": "YxLk_CqCSbE",
-      "title": "EPISODE 26 - Flagestan & FORGET.. or die tryin'",
-      "url": "https://www.youtube.com/watch?v=YxLk_CqCSbE",
-      "discipline": "Distance",
-      "creator": {
-        "name": "Truett Hanes",
-        "slug": "truett-hanes",
-        "handle": "truetthanes",
-        "url": "https://www.youtube.com/@truetthanes",
-        "kind": "athlete"
-      },
-      "athlete": null,
-      "publishedAt": "2026-08-07T02:21:01.000Z",
-      "durationSeconds": 1305,
-      "viewCount": 49029,
+      "viewCount": 238380,
       "kind": "video"
     },
     {
@@ -4067,7 +4048,7 @@
       "athlete": null,
       "publishedAt": "2025-07-11T21:14:58.000Z",
       "durationSeconds": 641,
-      "viewCount": 22044,
+      "viewCount": 22047,
       "kind": "video"
     },
     {
@@ -4086,7 +4067,7 @@
       "athlete": null,
       "publishedAt": "2026-09-06T16:38:47.000Z",
       "durationSeconds": 865,
-      "viewCount": 7021,
+      "viewCount": 7022,
       "kind": "video"
     },
     {
@@ -4105,7 +4086,7 @@
       "athlete": null,
       "publishedAt": "2026-07-05T18:15:06.000Z",
       "durationSeconds": 422,
-      "viewCount": 79294,
+      "viewCount": 79379,
       "kind": "video"
     },
     {
@@ -4124,7 +4105,7 @@
       "athlete": null,
       "publishedAt": "2026-06-06T09:00:17.000Z",
       "durationSeconds": 1144,
-      "viewCount": 17315,
+      "viewCount": 17331,
       "kind": "video"
     },
     {
@@ -4143,7 +4124,7 @@
       "athlete": null,
       "publishedAt": "2026-03-21T17:11:32.000Z",
       "durationSeconds": 934,
-      "viewCount": 110610,
+      "viewCount": 110636,
       "kind": "video"
     },
     {
@@ -4181,7 +4162,7 @@
       "athlete": null,
       "publishedAt": "2026-12-08T15:29:25.000Z",
       "durationSeconds": 758,
-      "viewCount": 56722,
+      "viewCount": 57069,
       "kind": "video"
     },
     {
@@ -4200,7 +4181,7 @@
       "athlete": null,
       "publishedAt": "2026-08-17T16:15:39.000Z",
       "durationSeconds": 146,
-      "viewCount": 52709,
+      "viewCount": 52747,
       "kind": "video"
     },
     {
@@ -4238,7 +4219,7 @@
       "athlete": null,
       "publishedAt": "2026-10-18T16:01:46.000Z",
       "durationSeconds": 1057,
-      "viewCount": 89064,
+      "viewCount": 89339,
       "kind": "video"
     },
     {
@@ -4257,7 +4238,7 @@
       "athlete": null,
       "publishedAt": "2026-11-01T17:00:22.000Z",
       "durationSeconds": 891,
-      "viewCount": 167269,
+      "viewCount": 167444,
       "kind": "video"
     },
     {
@@ -4276,7 +4257,7 @@
       "athlete": null,
       "publishedAt": "2025-06-27T21:29:23.000Z",
       "durationSeconds": 683,
-      "viewCount": 46372,
+      "viewCount": 46390,
       "kind": "video"
     },
     {
@@ -4314,7 +4295,7 @@
       "athlete": null,
       "publishedAt": "2026-06-28T18:00:06.000Z",
       "durationSeconds": 812,
-      "viewCount": 81496,
+      "viewCount": 81567,
       "kind": "video"
     },
     {
@@ -4333,7 +4314,7 @@
       "athlete": null,
       "publishedAt": "2026-03-15T13:57:48.000Z",
       "durationSeconds": 715,
-      "viewCount": 48452,
+      "viewCount": 48516,
       "kind": "video"
     },
     {
@@ -4352,7 +4333,7 @@
       "athlete": null,
       "publishedAt": "2025-11-15T18:46:02.000Z",
       "durationSeconds": 1060,
-      "viewCount": 60969,
+      "viewCount": 60970,
       "kind": "video"
     },
     {
@@ -4390,7 +4371,7 @@
       "athlete": null,
       "publishedAt": "2026-12-06T16:43:17.000Z",
       "durationSeconds": 2056,
-      "viewCount": 27850,
+      "viewCount": 27887,
       "kind": "video"
     },
     {
@@ -4409,7 +4390,7 @@
       "athlete": null,
       "publishedAt": "2026-08-16T13:28:02.000Z",
       "durationSeconds": 1442,
-      "viewCount": 27246,
+      "viewCount": 27255,
       "kind": "video"
     },
     {
@@ -4428,7 +4409,7 @@
       "athlete": null,
       "publishedAt": "2026-10-25T17:00:10.000Z",
       "durationSeconds": 892,
-      "viewCount": 192794,
+      "viewCount": 193431,
       "kind": "video"
     },
     {
@@ -4447,7 +4428,7 @@
       "athlete": null,
       "publishedAt": "2025-06-13T19:51:09.000Z",
       "durationSeconds": 642,
-      "viewCount": 28147,
+      "viewCount": 28150,
       "kind": "video"
     },
     {
@@ -4466,7 +4447,7 @@
       "athlete": null,
       "publishedAt": "2026-06-21T18:00:06.000Z",
       "durationSeconds": 567,
-      "viewCount": 44060,
+      "viewCount": 44100,
       "kind": "video"
     },
     {
@@ -4485,7 +4466,7 @@
       "athlete": null,
       "publishedAt": "2026-03-07T13:19:45.000Z",
       "durationSeconds": 834,
-      "viewCount": 15250,
+      "viewCount": 15265,
       "kind": "video"
     },
     {
@@ -4504,7 +4485,7 @@
       "athlete": null,
       "publishedAt": "2025-09-20T16:46:24.000Z",
       "durationSeconds": 1074,
-      "viewCount": 67355,
+      "viewCount": 67361,
       "kind": "video"
     },
     {
